@@ -1,8 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { PrivateHeader } from "./components/private-header";
-import { PrivateSidebar } from "./components/private-sidebar";
+import { PrivateHeader, PrivateSidebar } from "@/components/private-navigation";
 import { cn } from "@/lib/utils";
 
 export default function PrivateLayout({ children }: Readonly<{ children: React.ReactNode }>) {
