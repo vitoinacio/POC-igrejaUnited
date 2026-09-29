@@ -1,12 +1,8 @@
-import { UsersRound, School, HeartHandshake, MapPin } from "lucide-react";
-import { quickLinks, schoolCards, weeklyEvents } from "../home.data";
+import { BookOpen, HeartHandshake, UsersRound } from "lucide-react";
+import { startLinks } from "../home.data";
 
-const icons = { UsersRound, School, HeartHandshake, MapPin };
+const icons = { BookOpen, HeartHandshake, UsersRound };
 
-export function getHomeViewModel() {
-  return {
-    quickLinks: quickLinks.map(item => ({ ...item, icon: icons[item.icon] })),
-    schoolCards,
-    weeklyEvents,
-  };
+export function getStartLinks() {
+  return startLinks.map((item) => ({ ...item, Icon: icons[item.icon] }));
 }

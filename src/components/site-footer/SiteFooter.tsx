@@ -51,11 +51,11 @@ export function SiteFooter() {
         </div>
         <div>
           <p className="eyebrow mb-4">Nos acompanhe</p>
-          <div className="flex gap-2">
-            <span className="grid h-9 w-9 place-items-center rounded-full bg-white">
+          <div className="flex flex-wrap gap-2 lg:flex-nowrap">
+            <span className="grid h-9 min-w-9 place-items-center rounded-full bg-white px-3 lg:w-9 lg:px-0">
               Youtube
             </span>
-            <span className="grid h-9 w-9 place-items-center rounded-full bg-white">
+            <span className="grid h-9 min-w-9 place-items-center rounded-full bg-white px-3 lg:w-9 lg:px-0">
               Instagram
             </span>
           </div>

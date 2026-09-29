@@ -15,7 +15,7 @@ export function PageHero({
   secondary,
 }: PageHeroProps) {
   return (
-    <section className="">
+    <section className="relative">
       <div className="relative min-h-125 rounded-4xl bg-primary px-9 lg:min-h-140">
         <Image
           src={image}
@@ -26,7 +26,7 @@ export function PageHero({
           sizes="(max-width: 768px) 100vw, 1152px"
         />
         <div className="image-overlay absolute inset-0" />
-        <div className="relative z-10 flex min-h-100 max-w-xl flex-col justify-end p-6 pb-2 text-white lg:min-h-115 lg:px-14">
+        <div className="relative z-10 flex min-h-125 max-w-xl flex-col justify-end p-6 pb-8 pt-28 text-white md:min-h-100 md:pb-2 md:pt-6 lg:min-h-115 lg:px-14">
           <p className="mb-4 text-xs font-semibold uppercase tracking-[0.24em] text-white/75">
             {eyebrow}
           </p>
@@ -54,9 +54,9 @@ export function PageHero({
             </div>
           )}
         </div>
-        <div className="absolute bottom-0 px-[6%] left-0 right-0 z-10 h-20">
-          <ScheduleStrip />
-        </div>
+      </div>
+      <div className="relative z-10 px-[6%] md:absolute md:bottom-0 md:left-0 md:right-0 md:h-20">
+        <ScheduleStrip />
       </div>
     </section>
   );

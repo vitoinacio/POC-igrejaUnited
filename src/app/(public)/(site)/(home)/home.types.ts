@@ -1,21 +1,35 @@
-export interface QuickLink {
+export interface StartLink {
+  intent: string;
+  title: string;
+  description: string;
+  href: string;
+  icon: "UsersRound" | "BookOpen" | "HeartHandshake";
+}
+
+export interface JourneyStep {
+  number: string;
+  title: string;
+  description: string;
+  image: string;
+  imageAlt: string;
+}
+
+export interface LifeMoment {
   title: string;
   description: string;
   image: string;
   href: string;
-  icon: "UsersRound" | "School" | "HeartHandshake" | "MapPin";
 }
 
-export interface SchoolCard {
+export interface UpcomingEvent {
+  when: string;
   title: string;
   description: string;
-  image: string;
-  href: string;
 }
 
-export interface EventItem {
-  label: string;
-  title: string;
-  description: string;
+export interface FeaturedLocation {
+  name: string;
+  region: string;
   image: string;
+  imageAlt: string;
 }
