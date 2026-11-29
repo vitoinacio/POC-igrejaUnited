@@ -1,58 +1,40 @@
-import { CalendarPlus } from "lucide-react";
 import { PageHero } from "@/components/page-hero";
-import { SectionHeading } from "@/components/section-heading";
-import { EventCard } from "@/components/event-card";
-import { Button } from "@/components/ui/button";
-import { getEventsViewModel } from "../viewmodels/events.viewmodel";
-
-export function EventosView() {
-  const { schedules, otherEvents } = getEventsViewModel();
+import { Invitation } from "@/components/editorial/Invitation";
+import { AgendaDashboard } from "../components/AgendaDashboard";
+import { PrayerServiceNotice } from "../components/PrayerServiceNotice";
+import "./agenda.css";
+export function EventosView({ initialType }: { initialType?: string }) {
   return (
-    <>
+    <div className="ed-page agenda-view">
       <PageHero
-        eyebrow="Eventos"
-        title="O que está acontecendo"
-        description="Momentos que conectam pessoas, fortalecem a igreja e nos mantêm juntos no propósito de ver vidas transformadas por Jesus."
-        image="/images/hero-events.jpg"
+        eyebrow="AGENDA"
+        title={
+          <>
+            Cada campus,
+            <br />
+            <em>uma agenda única.</em>
+          </>
+        }
+        mobileTitle={
+          <>
+            Agenda da
+            <br />
+            <em>Igreja United.</em>
+          </>
+        }
+        description="Cultos, séries, encontros e eventos de cada campus, com uma programação própria."
+        mobileDescription="Encontros, séries, eventos e tudo o que acontece na sua igreja, em cada campus."
+        image="/images/united-editorial/hero.webp"
+        mobileImage="/images/united-editorial/closing.webp"
       />
-      <section className="page-shell section-space">
-        <SectionHeading eyebrow="Nossa agenda" title="Encontros que constroem" />
-        <div className="grid gap-4 md:grid-cols-3">
-          {schedules.map((item) => (
-            <EventCard
-              key={item.day}
-              label={item.label}
-              title={item.title}
-              description="Venha viver esse momento com a gente."
-              image={item.image}
-              action={
-                <Button asChild className="w-full">
-                  <a href={item.calendar} download>
-                    <CalendarPlus className="h-4 w-4" />
-                    Adicionar à agenda
-                  </a>
-                </Button>
-              }
-            />
-          ))}
-        </div>
-      </section>
-      <section className="bg-secondary/45">
-        <div className="page-shell section-space">
-          <SectionHeading eyebrow="Outros eventos" title="Mais para você se conectar" />
-          <div className="grid gap-4 md:grid-cols-3">
-            {otherEvents.map((event) => (
-              <EventCard
-                key={event.title}
-                label={event.label}
-                title={event.title}
-                description={event.description}
-                image={event.image}
-              />
-            ))}
-          </div>
-        </div>
-      </section>
-    </>
+      <AgendaDashboard initialType={initialType} />
+      <PrayerServiceNotice />
+      <Invitation
+        eyebrow="CADA CAMPUS, UMA COMUNIDADE"
+        title={<em>Encontre seu lugar na agenda.</em>}
+        href="/unidades"
+        label="Conheça todas as unidades"
+      />
+    </div>
   );
 }

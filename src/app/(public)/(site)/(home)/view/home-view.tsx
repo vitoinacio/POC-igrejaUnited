@@ -1,32 +1,23 @@
-import { PageHero } from "@/components/page-hero";
-import { CommunitySection } from "../components/CommunitySection";
-import { FinalCtaSection } from "../components/FinalCtaSection";
-import { GrowthJourneySection } from "../components/GrowthJourneySection";
-import { LocationsSection } from "../components/LocationsSection";
-import { ScriptureSection } from "../components/ScriptureSection";
-import { StartHereSection } from "../components/StartHereSection";
-import { UnitedLifeSection } from "../components/UnitedLifeSection";
+import { HomeHero } from "../components/HomeHero";
+import { WorshipForeground } from "../components/WorshipForeground";
+import { ChurchStory } from "../components/ChurchStory";
+import { NextStepsSection } from "../components/NextStepsSection";
 import { UpcomingEventsSection } from "../components/UpcomingEventsSection";
-
+import { LocationsSection } from "../components/LocationsSection";
+import { FinalCtaSection } from "../components/FinalCtaSection";
+import { HomeMotion } from "../components/HomeMotion";
+import "./home.css";
 export function HomeView() {
   return (
-    <>
-      <PageHero
-        eyebrow="Bem-vindo à"
-        title="Igreja United"
-        description="Alcançar, construir e empoderar vidas através da palavra transformadora de Jesus Cristo."
-        image="/images/hero-home.jpg"
-        primary={{ label: "Encontrar uma unidade", href: "/unidades" }}
-        secondary={{ label: "Conheça mais sobre nós", href: "/sobre-nos" }}
-      />
-      <StartHereSection />
-      <CommunitySection />
-      <ScriptureSection />
-      <GrowthJourneySection />
-      <UnitedLifeSection />
+    <div className="px-home">
+      <HomeHero />
+      <WorshipForeground />
+      <ChurchStory />
+      <NextStepsSection />
       <UpcomingEventsSection />
       <LocationsSection />
       <FinalCtaSection />
-    </>
+      <HomeMotion />
+    </div>
   );
 }

@@ -1,88 +1,45 @@
 import { PageHero } from "@/components/page-hero";
-import { SectionHeading } from "@/components/section-heading";
-import { Card, CardContent } from "@/components/ui/card";
-import { getAboutViewModel } from "../viewmodels/about.viewmodel";
-
-
+import { Invitation } from "@/components/editorial/Invitation";
+import { HistorySection } from "../components/HistorySection";
+import { PurposeSection } from "../components/PurposeSection";
+import { TimelineSection } from "../components/TimelineSection";
+import { LeadershipSection } from "../components/LeadershipSection";
+import "./about.css";
 export function SobreView() {
-  const { timeline, leadership, values } = getAboutViewModel();
   return (
-    <>
+    <div className="ed-page about-view">
       <PageHero
-        eyebrow="Sobre nós"
-        title="Nossa história"
-        description="Uma igreja de pessoas reais, vivendo um propósito real, para um mundo que precisa de Jesus."
-        image="/images/hero-about.jpg"
+        eyebrow="SOBRE NÓS"
+        title={
+          <>
+            Uma história
+            <br />
+            <em>guiada por Deus.</em>
+          </>
+        }
+        description="Somos a Igreja United, uma comunidade de fé que existe para tornar Jesus conhecido, formar discípulos e ver igrejas se multiplicarem."
+        mobileDescription="Conheça a Igreja United, sua origem, propósito e as pessoas que caminham conosco nesta jornada."
+        image="/images/united-editorial/closing.webp"
+        mobileImage="/images/united-editorial/heroMobile.webp"
+        primary={{ href: "#historia", label: "Conheça nossa história" }}
+        words={["FÉ", "DISCIPULADO", "COMUNIDADE", "MULTIPLICAÇÃO"]}
       />
-      <section className="page-shell section-space">
-        <Card>
-          <CardContent className="grid gap-6 p-7 md:grid-cols-[1.3fr_.7fr]">
-            <div>
-              <p className="eyebrow mb-3">Nossa missão</p>
-              <h2 className="font-serif text-3xl leading-tight sm:text-4xl">
-                Alcançar, construir e empoderar vidas através da palavra transformadora de Jesus Cristo.
-              </h2>
-            </div>
-            <div className="flex items-center border-t pt-6 md:border-l md:border-t-0 md:pl-8 md:pt-0">
-              <blockquote className="font-serif text-2xl">
-                "Porque para Deus nada será impossível."
-                <span className="mt-3 block font-sans text-sm text-muted-foreground">Lucas 1:37</span>
-              </blockquote>
-            </div>
-          </CardContent>
-        </Card>
-      </section>
-      <section className="page-shell pb-12">
-        <SectionHeading eyebrow="Nossa trajetória" title="De um chamado a um movimento" />
-        <div className="grid gap-4 md:grid-cols-4">
-          {timeline.map((item, i) => (
-            <Card key={item.title}>
-              <CardContent>
-                <span className="mb-5 grid h-10 w-10 place-items-center rounded-full bg-primary text-sm font-semibold text-white">
-                  {i + 1}
-                </span>
-                <h3 className="font-serif text-2xl">{item.title}</h3>
-                <p className="mt-2 text-sm leading-6 text-muted-foreground">{item.text}</p>
-              </CardContent>
-            </Card>
-          ))}
-        </div>
-      </section>
-      <section className="bg-secondary/45">
-        <div className="page-shell section-space">
-          <SectionHeading eyebrow="Liderança" title="Servindo pessoas, formando uma família." />
-          <div className="grid gap-4 md:grid-cols-2">
-            {leadership.map((leader) => (
-              <Card key={leader.role}>
-                <CardContent>
-                  <p className="eyebrow">{leader.role}</p>
-                  <h3 className="mt-3 font-serif text-3xl">{leader.name}</h3>
-                  <p className="body-copy mt-3">{leader.description}</p>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
-        </div>
-      </section>
-      <section className="page-shell section-space">
-        <SectionHeading eyebrow="Nossos valores" title="O que nos move" />
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {values.map((value) => {
-            const Icon = value.icon;
-            return (
-              <Card key={value.title}>
-                <CardContent>
-                  <span className="grid h-11 w-11 place-items-center rounded-full bg-secondary text-primary">
-                    <Icon className="h-5 w-5" />
-                  </span>
-                  <h3 className="mt-5 font-serif text-2xl">{value.title}</h3>
-                  <p className="mt-2 text-sm leading-6 text-muted-foreground">{value.text}</p>
-                </CardContent>
-              </Card>
-            );
-          })}
-        </div>
-      </section>
-    </>
+      <HistorySection />
+      <PurposeSection />
+      <TimelineSection />
+      <LeadershipSection />
+      <Invitation
+        eyebrow="CAMINHE CONOSCO"
+        title={
+          <>
+            Faça parte
+            <br />
+            <em>da nossa história.</em>
+          </>
+        }
+        href="/unidades"
+        label="Encontre uma unidade"
+      />
+    </div>
   );
 }

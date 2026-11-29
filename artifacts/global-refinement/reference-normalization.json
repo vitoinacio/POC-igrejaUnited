@@ -1,0 +1,194 @@
+[
+  {
+    "route": "home",
+    "filename": "Homedescktop.png",
+    "targetWidth": 1440,
+    "sourceWidth": 1122,
+    "sourceHeight": 1402,
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 1122,
+      "height": 1402
+    },
+    "normalizedHeight": 1799,
+    "actualHeight": 1757,
+    "note": "Width normalization only. Height differences reflect typography, factual data and local empty states; not a pixel-perfect score."
+  },
+  {
+    "route": "home",
+    "filename": "Homemobile.png",
+    "targetWidth": 390,
+    "sourceWidth": 941,
+    "sourceHeight": 1672,
+    "crop": {
+      "left": 170,
+      "top": 0,
+      "width": 601,
+      "height": 1672
+    },
+    "normalizedHeight": 1085,
+    "actualHeight": 2833,
+    "note": "Width normalization only. Height differences reflect typography, factual data and local empty states; not a pixel-perfect score."
+  },
+  {
+    "route": "sobre-nos",
+    "filename": "SobrenosDescktop.png",
+    "targetWidth": 1440,
+    "sourceWidth": 1448,
+    "sourceHeight": 1086,
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 1448,
+      "height": 1086
+    },
+    "normalizedHeight": 1080,
+    "actualHeight": 1726,
+    "note": "Width normalization only. Height differences reflect typography, factual data and local empty states; not a pixel-perfect score."
+  },
+  {
+    "route": "sobre-nos",
+    "filename": "SobrenosMobile.png",
+    "targetWidth": 390,
+    "sourceWidth": 941,
+    "sourceHeight": 1672,
+    "crop": {
+      "left": 246,
+      "top": 0,
+      "width": 449,
+      "height": 1672
+    },
+    "normalizedHeight": 1452,
+    "actualHeight": 2260,
+    "note": "Width normalization only. Height differences reflect typography, factual data and local empty states; not a pixel-perfect score."
+  },
+  {
+    "route": "unidades",
+    "filename": "UnidadesDescktop.png",
+    "targetWidth": 1440,
+    "sourceWidth": 1448,
+    "sourceHeight": 1086,
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 1448,
+      "height": 1086
+    },
+    "normalizedHeight": 1080,
+    "actualHeight": 2292,
+    "note": "Width normalization only. Height differences reflect typography, factual data and local empty states; not a pixel-perfect score."
+  },
+  {
+    "route": "unidades",
+    "filename": "UnidadeMobile.png",
+    "targetWidth": 390,
+    "sourceWidth": 941,
+    "sourceHeight": 1672,
+    "crop": {
+      "left": 141,
+      "top": 0,
+      "width": 659,
+      "height": 1672
+    },
+    "normalizedHeight": 989,
+    "actualHeight": 3253,
+    "note": "Width normalization only. Height differences reflect typography, factual data and local empty states; not a pixel-perfect score."
+  },
+  {
+    "route": "ugroups",
+    "filename": "UgroupsDescktop.png",
+    "targetWidth": 1440,
+    "sourceWidth": 1448,
+    "sourceHeight": 1086,
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 1448,
+      "height": 1086
+    },
+    "normalizedHeight": 1080,
+    "actualHeight": 1743,
+    "note": "Width normalization only. Height differences reflect typography, factual data and local empty states; not a pixel-perfect score."
+  },
+  {
+    "route": "ugroups",
+    "filename": "UgroupsMobile.png",
+    "targetWidth": 390,
+    "sourceWidth": 941,
+    "sourceHeight": 1672,
+    "crop": {
+      "left": 171,
+      "top": 0,
+      "width": 599,
+      "height": 1672
+    },
+    "normalizedHeight": 1089,
+    "actualHeight": 2268,
+    "note": "Width normalization only. Height differences reflect typography, factual data and local empty states; not a pixel-perfect score."
+  },
+  {
+    "route": "escolas",
+    "filename": "EscolasDescktop.png",
+    "targetWidth": 1440,
+    "sourceWidth": 1448,
+    "sourceHeight": 1086,
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 1448,
+      "height": 1086
+    },
+    "normalizedHeight": 1080,
+    "actualHeight": 1973,
+    "note": "Width normalization only. Height differences reflect typography, factual data and local empty states; not a pixel-perfect score."
+  },
+  {
+    "route": "escolas",
+    "filename": "EscolasMobile.png",
+    "targetWidth": 390,
+    "sourceWidth": 941,
+    "sourceHeight": 1672,
+    "crop": {
+      "left": 157,
+      "top": 0,
+      "width": 627,
+      "height": 1672
+    },
+    "normalizedHeight": 1040,
+    "actualHeight": 3226,
+    "note": "Width normalization only. Height differences reflect typography, factual data and local empty states; not a pixel-perfect score."
+  },
+  {
+    "route": "eventos",
+    "filename": "AgendaDescktop.png",
+    "targetWidth": 1440,
+    "sourceWidth": 1448,
+    "sourceHeight": 1086,
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 1448,
+      "height": 1086
+    },
+    "normalizedHeight": 1080,
+    "actualHeight": 1432,
+    "note": "Width normalization only. Height differences reflect typography, factual data and local empty states; not a pixel-perfect score."
+  },
+  {
+    "route": "eventos",
+    "filename": "AgendaMobile.png",
+    "targetWidth": 390,
+    "sourceWidth": 941,
+    "sourceHeight": 1672,
+    "crop": {
+      "left": 147,
+      "top": 0,
+      "width": 647,
+      "height": 1672
+    },
+    "normalizedHeight": 1008,
+    "actualHeight": 1938,
+    "note": "Width normalization only. Height differences reflect typography, factual data and local empty states; not a pixel-perfect score."
+  }
+]

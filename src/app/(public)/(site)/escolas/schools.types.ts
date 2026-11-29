@@ -1,16 +1,11 @@
+import type { SchoolId } from "@/services/campuses/campus.types";
 export interface School {
+  id: SchoolId;
   title: string;
   description: string;
   image: string;
-  href: string;
+  imageAlt: string;
 }
-
-export interface SchoolValue {
-  icon: "Footprints" | "BookOpen" | "UsersRound";
-  title: string;
-  text: string;
-}
-
 export interface FaqItem {
   question: string;
   answer: string;

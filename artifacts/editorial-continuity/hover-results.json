@@ -1,0 +1,43 @@
+[
+  {
+    "name": "eventos photo hover within requested range",
+    "pass": true,
+    "info": {
+      "scale": 1.025,
+      "duration": 0.4
+    }
+  },
+  {
+    "name": "unidades photo hover within requested range",
+    "pass": true,
+    "info": {
+      "scale": 1.025,
+      "duration": 0.4
+    }
+  },
+  {
+    "name": "escolas photo hover within requested range",
+    "pass": true,
+    "info": {
+      "scale": 1.035,
+      "duration": 0.4
+    }
+  },
+  {
+    "name": "voluntariado photo hover within requested range",
+    "pass": true,
+    "info": {
+      "scale": 1.025,
+      "duration": 0.4
+    }
+  },
+  {
+    "name": "Empty directory omits schedule rail and same-paper curve",
+    "pass": true
+  },
+  {
+    "name": "Home existing hover preserved",
+    "pass": true,
+    "homeScale": "1.05"
+  }
+]

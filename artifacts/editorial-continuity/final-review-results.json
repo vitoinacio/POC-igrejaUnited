@@ -1,0 +1,199 @@
+[
+  {
+    "name": "unidades 320 final density/reflow",
+    "pass": true,
+    "info": {
+      "overflow": false,
+      "directoryTitle": "none"
+    }
+  },
+  {
+    "name": "escolas 320 final density/reflow",
+    "pass": true,
+    "info": {
+      "overflow": false,
+      "directoryTitle": null,
+      "faq": "Como começar?"
+    }
+  },
+  {
+    "name": "unidades 360 final density/reflow",
+    "pass": true,
+    "info": {
+      "overflow": false,
+      "directoryTitle": "none"
+    }
+  },
+  {
+    "name": "escolas 360 final density/reflow",
+    "pass": true,
+    "info": {
+      "overflow": false,
+      "directoryTitle": null,
+      "faq": "Como começar?"
+    }
+  },
+  {
+    "name": "unidades 375 final density/reflow",
+    "pass": true,
+    "info": {
+      "overflow": false,
+      "directoryTitle": "none"
+    }
+  },
+  {
+    "name": "escolas 375 final density/reflow",
+    "pass": true,
+    "info": {
+      "overflow": false,
+      "directoryTitle": null,
+      "faq": "Como começar?"
+    }
+  },
+  {
+    "name": "unidades 390 final density/reflow",
+    "pass": true,
+    "info": {
+      "overflow": false,
+      "directoryTitle": "none"
+    }
+  },
+  {
+    "name": "escolas 390 final density/reflow",
+    "pass": true,
+    "info": {
+      "overflow": false,
+      "directoryTitle": null,
+      "faq": "Como começar?"
+    }
+  },
+  {
+    "name": "unidades 430 final density/reflow",
+    "pass": true,
+    "info": {
+      "overflow": false,
+      "directoryTitle": "none"
+    }
+  },
+  {
+    "name": "escolas 430 final density/reflow",
+    "pass": true,
+    "info": {
+      "overflow": false,
+      "directoryTitle": null,
+      "faq": "Como começar?"
+    }
+  },
+  {
+    "name": "unidades 768 final density/reflow",
+    "pass": true,
+    "info": {
+      "overflow": false,
+      "directoryTitle": "block"
+    }
+  },
+  {
+    "name": "escolas 768 final density/reflow",
+    "pass": true,
+    "info": {
+      "overflow": false,
+      "directoryTitle": null,
+      "faq": "Como começar?"
+    }
+  },
+  {
+    "name": "unidades 1024 final density/reflow",
+    "pass": true,
+    "info": {
+      "overflow": false,
+      "directoryTitle": "block"
+    }
+  },
+  {
+    "name": "escolas 1024 final density/reflow",
+    "pass": true,
+    "info": {
+      "overflow": false,
+      "directoryTitle": null,
+      "faq": "Como começar?"
+    }
+  },
+  {
+    "name": "unidades 1280 final density/reflow",
+    "pass": true,
+    "info": {
+      "overflow": false,
+      "directoryTitle": "block"
+    }
+  },
+  {
+    "name": "escolas 1280 final density/reflow",
+    "pass": true,
+    "info": {
+      "overflow": false,
+      "directoryTitle": null,
+      "faq": "Como começar?"
+    }
+  },
+  {
+    "name": "unidades 1432 final density/reflow",
+    "pass": true,
+    "info": {
+      "overflow": false,
+      "directoryTitle": "block"
+    }
+  },
+  {
+    "name": "escolas 1432 final density/reflow",
+    "pass": true,
+    "info": {
+      "overflow": false,
+      "directoryTitle": null,
+      "faq": "Como começar?"
+    }
+  },
+  {
+    "name": "unidades 1440 final density/reflow",
+    "pass": true,
+    "info": {
+      "overflow": false,
+      "directoryTitle": "block"
+    }
+  },
+  {
+    "name": "escolas 1440 final density/reflow",
+    "pass": true,
+    "info": {
+      "overflow": false,
+      "directoryTitle": null,
+      "faq": "Como começar?"
+    }
+  },
+  {
+    "name": "unidades 1920 final density/reflow",
+    "pass": true,
+    "info": {
+      "overflow": false,
+      "directoryTitle": "block"
+    }
+  },
+  {
+    "name": "escolas 1920 final density/reflow",
+    "pass": true,
+    "info": {
+      "overflow": false,
+      "directoryTitle": null,
+      "faq": "Como começar?"
+    }
+  },
+  {
+    "name": "Volunteer mobile dialog fits viewport",
+    "pass": true,
+    "box": {
+      "x": 0,
+      "y": 456.65625,
+      "width": 390,
+      "height": 387.34375
+    }
+  }
+]

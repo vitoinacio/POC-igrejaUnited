@@ -1,21 +1,71 @@
-import type { School, SchoolValue, FaqItem } from "./schools.types";
-
+import type { School, FaqItem } from "./schools.types";
 export const schools: readonly School[] = [
-  { title: "Primeiros Passos", description: "4 domingos para conhecer Jesus, a igreja e seus próximos passos.", image: "/images/church-building.jpg", href: "#faq" },
-  { title: "Escola United", description: "Todo domingo durante 5 meses, aprofundando fundamentos da fé.", image: "/images/bible-study.jpg", href: "#faq" },
-  { title: "Escola de Ministério", description: "Capacitação para quem deseja servir e desenvolver o chamado.", image: "/images/volunteer-team.jpg", href: "#faq" },
+  {
+    id: "primeiros-passos",
+    title: "Primeiros Passos",
+    description:
+      "O ponto de partida na United. Conheça a igreja e os fundamentos da fé.",
+    image: "/images/editorial-official/worship.webp",
+    imageAlt: "Comunidade reunida em adoração",
+  },
+  {
+    id: "escola-united",
+    title: "Escola United (EU)",
+    description:
+      "Aprofunde suas raízes na Palavra, na identidade da igreja e no propósito de Deus para sua vida.",
+    image: "/images/united-editorial/school.webp",
+    imageAlt: "Bíblia aberta, imagem ilustrativa",
+  },
+  {
+    id: "escola-ministerio",
+    title: "Escola de Ministério (EDM)",
+    description:
+      "Desenvolva seus dons e prepare-se para servir nas áreas de ministério da igreja.",
+    image: "/images/editorial-official/placeholder.webp",
+    imageAlt: "Mãos segurando credenciais de voluntários",
+  },
+];
+export const schoolValues = [
+  {
+    title: "Conhecer",
+    text: "Fundamentos bíblicos sólidos e práticos.",
+    icon: "BookOpen",
+  },
+  {
+    title: "Aprofundar",
+    text: "Uma vida de fé e maturidade com Deus.",
+    icon: "Sprout",
+  },
+  {
+    title: "Servir",
+    text: "Capacitação para viver o propósito no Reino.",
+    icon: "UsersRound",
+  },
 ] as const;
-
-
-export const schoolValues: readonly SchoolValue[] = [
-  { icon: "Footprints", title: "Pertencer", text: "Conheça a casa e encontre seus próximos passos." },
-  { icon: "BookOpen", title: "Aprofundar", text: "Cresça no conhecimento bíblico e na prática da fé." },
-  { icon: "UsersRound", title: "Servir", text: "Descubra dons, princípios e ferramentas para o ministério." },
-] as const;
-
-
 export const faqItems: readonly FaqItem[] = [
-  { question: "Preciso ser membro para participar?", answer: "Os detalhes de entrada variam por escola. A equipe pode orientar você no melhor próximo passo." },
-  { question: "Quando as escolas acontecem?", answer: "Primeiros Passos acontece por 4 domingos; a Escola United acontece aos domingos durante cerca de 5 meses." },
-  { question: "Como faço para me inscrever?", answer: "Escolha a escola desejada e procure a equipe da sua unidade para receber a próxima turma e as orientações." },
-] as const;
+  {
+    question: "Qual a sequência recomendada das escolas?",
+    answer:
+      "Primeiros Passos → Escola United (EU) → Escola de Ministério (EDM). Esta é uma sequência recomendada de formação.",
+  },
+  {
+    question: "Preciso ter um pré-requisito para me inscrever?",
+    answer:
+      "Consulte a equipe do seu campus para conhecer os critérios da turma desejada. A sequência recomendada não cria um bloqueio automático de participação.",
+  },
+  {
+    question: "As escolas acontecem em todas as unidades?",
+    answer:
+      "A disponibilidade e as datas variam conforme o campus. Veja as ofertas publicadas ou procure a equipe local.",
+  },
+  {
+    question: "Quanto tempo dura cada escola?",
+    answer:
+      "A duração de cada turma será informada pela equipe da unidade. Não há duração confirmada publicada neste momento.",
+  },
+  {
+    question: "Como e quando me inscrevo?",
+    answer:
+      "Escolha sua unidade e consulte as turmas disponíveis. A equipe local informa o período de inscrição e o canal autorizado.",
+  },
+];

@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Body on paper",
+    "foreground": "#414840",
+    "background": "#f0eae0",
+    "ratio": 7.89,
+    "passesTextAA": true
+  },
+  {
+    "name": "Cream on teal",
+    "foreground": "#f5efe1",
+    "background": "#173c41",
+    "ratio": 10.41,
+    "passesTextAA": true
+  },
+  {
+    "name": "CTA dark on cream",
+    "foreground": "#12373e",
+    "background": "#f5ecda",
+    "ratio": 10.9,
+    "passesTextAA": true
+  },
+  {
+    "name": "Gold icons on teal",
+    "foreground": "#d7b67d",
+    "background": "#173c41",
+    "ratio": 6.18,
+    "passesTextAA": true
+  },
+  {
+    "name": "Footer metadata",
+    "foreground": "#c0ccc6",
+    "background": "#0e2b32",
+    "ratio": 9,
+    "passesTextAA": true
+  }
+]

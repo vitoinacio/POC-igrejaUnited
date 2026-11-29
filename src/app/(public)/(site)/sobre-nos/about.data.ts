@@ -1,22 +1,40 @@
-import type { TimelineItem, Leadership, Value } from "./about.types";
-
-export const timeline: readonly TimelineItem[] = [
-  { title: "O chamado", text: "Joshua Adams e Hannah Adams vieram ao Brasil obedecendo a uma direção do Senhor para alcançar vidas." },
-  { title: "O início", text: "A primeira United nasceu na região da Tijuca, no Rio de Janeiro." },
-  { title: "Crescimento", text: "Depois de mais de 13 anos, a igreja chegou a 14 unidades e continua avançando." },
-  { title: "Hoje", text: "Uma igreja em movimento, formando pessoas e alcançando novas cidades." },
+export const purpose = [
+  {
+    title: "Pregar",
+    text: "Tornar Jesus conhecido e compartilhar o evangelho.",
+    icon: "Target",
+  },
+  {
+    title: "Formar",
+    text: "Construir discípulos e caminhar juntos na fé.",
+    icon: "Eye",
+  },
+  {
+    title: "Espalhar",
+    text: "Levar a igreja e a mensagem de Jesus a mais pessoas.",
+    icon: "Gem",
+  },
 ] as const;
-
-
-export const leadership: readonly Leadership[] = [
-  { role: "Apóstolos", name: "Joshua Adams e Hannah Adams", description: "À frente da visão apostólica da United, conduzindo a igreja em sua missão de alcançar vidas através de Jesus." },
-  { role: "Unidade sede", name: "Felipe Pimentel e Carina Pimentel", description: "Pastores da unidade sede, cuidando da igreja local com amor, Palavra e serviço." },
-] as const;
-
-
-export const values: readonly Value[] = [
-  { icon: "BookOpen", title: "Fé", text: "Vivemos pela Palavra e confiamos em Deus." },
-  { icon: "UsersRound", title: "Comunhão", text: "Caminhamos como família, em relacionamentos reais." },
-  { icon: "Heart", title: "Serviço", text: "Servimos com generosidade e coração disponível." },
-  { icon: "Sprout", title: "Discipulado", text: "Ajudamos pessoas a crescer e amadurecer em Cristo." },
+export const timeline = [
+  {
+    title: "O envio ao Brasil",
+    label: "CHAMADO",
+    text: "Josh e Hanna Adams vieram dos Estados Unidos ao Brasil em resposta ao chamado de Deus.",
+    image: "/images/editorial-official/apostolos.webp",
+    alt: "Josh e Hanna Adams",
+  },
+  {
+    title: "Formação de discípulos",
+    label: "DISCIPULADO",
+    text: "Pregar o evangelho, formar discípulos e construir a igreja fazem parte desse propósito.",
+    image: "/images/editorial-official/worship.webp",
+    alt: "Comunidade reunida em um culto",
+  },
+  {
+    title: "Uma igreja em expansão",
+    label: "COMUNIDADE",
+    text: "Uma igreja em vários lugares, vivendo a fé e construindo relacionamentos.",
+    image: "/images/editorial-official/recreio.webp",
+    alt: "Pessoas da comunidade United Recreio",
+  },
 ] as const;

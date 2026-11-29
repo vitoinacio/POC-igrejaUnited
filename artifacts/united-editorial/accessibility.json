@@ -1,0 +1,131 @@
+{
+  "checks": [
+    {
+      "route": "/",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "route": "/sobre-nos",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "route": "/unidades",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "route": "/ugroups",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "route": "/escolas",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "route": "/voluntariado",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "route": "/eventos",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "route": "/sobre-nos",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "route": "/unidades",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "route": "/ugroups",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "route": "/escolas",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "route": "/voluntariado",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "route": "/eventos",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "route": "/",
+      "width": 741,
+      "pass": true
+    },
+    {
+      "route": "/sobre-nos",
+      "width": 741,
+      "pass": true
+    },
+    {
+      "route": "/unidades",
+      "width": 741,
+      "pass": true
+    },
+    {
+      "route": "/ugroups",
+      "width": 741,
+      "pass": true
+    },
+    {
+      "route": "/escolas",
+      "width": 741,
+      "pass": true
+    },
+    {
+      "route": "/voluntariado",
+      "width": 741,
+      "pass": true
+    },
+    {
+      "route": "/eventos",
+      "width": 741,
+      "pass": true
+    },
+    {
+      "label": "Desktop keyboard open/Escape/focus",
+      "pass": true
+    },
+    {
+      "label": "Mobile keyboard open/Escape/focus",
+      "pass": true
+    },
+    {
+      "label": "FAQ opens",
+      "pass": true
+    },
+    {
+      "label": "/login preserved",
+      "pass": true
+    },
+    {
+      "label": "/dashboard preserved",
+      "pass": true
+    }
+  ],
+  "overflow": [],
+  "errors": []
+}

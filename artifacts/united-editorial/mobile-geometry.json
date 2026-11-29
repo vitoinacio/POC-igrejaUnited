@@ -1,0 +1,76 @@
+{
+  "height": 1957,
+  "width": 390,
+  "boxes": {
+    ".nav": {
+      "x": 19.5,
+      "y": 12,
+      "w": 351,
+      "h": 52,
+      "font": "Inter, Arial, sans-serif"
+    },
+    ".px-hero": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 432,
+      "font": "Arial, sans-serif"
+    },
+    ".px-hero-copy": {
+      "x": 23.390625,
+      "y": 89,
+      "w": 327.59375,
+      "h": 303.234375,
+      "font": "Arial, sans-serif"
+    },
+    ".px-story": {
+      "x": 0,
+      "y": 430,
+      "w": 390,
+      "h": 318.375,
+      "font": "Arial, sans-serif"
+    },
+    ".px-story-copy": {
+      "x": 23.390625,
+      "y": 437,
+      "w": 181.890625,
+      "h": 279.375,
+      "font": "Arial, sans-serif"
+    },
+    ".px-journey": {
+      "x": 0,
+      "y": 746.375,
+      "w": 390,
+      "h": 372.1875,
+      "font": "Arial, sans-serif"
+    },
+    ".px-agenda": {
+      "x": 0,
+      "y": 1118.5625,
+      "w": 390,
+      "h": 220.03125,
+      "font": "Arial, sans-serif"
+    },
+    ".px-units": {
+      "x": 0,
+      "y": 1338.59375,
+      "w": 390,
+      "h": 271.796875,
+      "font": "Arial, sans-serif"
+    },
+    ".px-closing": {
+      "x": 0,
+      "y": 1610.390625,
+      "w": 390,
+      "h": 182,
+      "font": "Arial, sans-serif"
+    },
+    ".footer": {
+      "x": 0,
+      "y": 1792.390625,
+      "w": 390,
+      "h": 164.4375,
+      "font": "Inter, Arial, sans-serif"
+    }
+  }
+}

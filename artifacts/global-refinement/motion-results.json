@@ -1,0 +1,390 @@
+{
+  "results": [
+    {
+      "name": "1440 motion 0",
+      "pass": true,
+      "details": {
+        "frame-y": 0,
+        "frame-x": 0,
+        "hand-y": 17,
+        "hand-x": 0,
+        "hand-rot": 10,
+        "hero-y": 0,
+        "copy-y": 0,
+        "frame-zoom": 1.05
+      }
+    },
+    {
+      "name": "1440 motion 0.22",
+      "pass": true,
+      "details": {
+        "frame-y": 8.64,
+        "frame-x": -1.62,
+        "hand-y": 13.94,
+        "hand-x": 1.08,
+        "hand-rot": 8.2,
+        "hero-y": 5.27815,
+        "copy-y": 1.97931,
+        "frame-zoom": 1.0644
+      }
+    },
+    {
+      "name": "1440 motion 0.68",
+      "pass": true,
+      "details": {
+        "frame-y": 44.15997,
+        "frame-x": -8.27999,
+        "hand-y": 1.36001,
+        "hand-x": 5.52,
+        "hand-rot": 0.80001,
+        "hero-y": 16.31429,
+        "copy-y": 6.11786,
+        "frame-zoom": 1.1236
+      }
+    },
+    {
+      "name": "1440 motion 1",
+      "pass": true,
+      "details": {
+        "frame-y": 47.99999,
+        "frame-x": -9,
+        "hand-y": 0,
+        "hand-x": 6,
+        "hand-rot": 0,
+        "hero-y": 23.9916,
+        "copy-y": 8.99685,
+        "frame-zoom": 1.13
+      }
+    },
+    {
+      "name": "1440 motion 0",
+      "pass": true,
+      "details": {
+        "frame-y": 0,
+        "frame-x": 0,
+        "hand-y": 17,
+        "hand-x": 0,
+        "hand-rot": 10,
+        "hero-y": 0,
+        "copy-y": 0,
+        "frame-zoom": 1.05
+      }
+    },
+    {
+      "name": "1440 five card drift capped at 8px amplitude",
+      "pass": true
+    },
+    {
+      "name": "1440 simulated hidden tab pauses motion writes",
+      "pass": true
+    },
+    {
+      "name": "1440 visibility resume recalculates pose",
+      "pass": true
+    },
+    {
+      "name": "390 motion 0",
+      "pass": true,
+      "details": {
+        "frame-y": 0,
+        "frame-x": 0,
+        "hand-y": 10.71,
+        "hand-x": 0,
+        "hand-rot": 10,
+        "hero-y": 0,
+        "copy-y": 0,
+        "frame-zoom": 1.05
+      }
+    },
+    {
+      "name": "390 motion 0.22",
+      "pass": true,
+      "details": {
+        "frame-y": 5.44315,
+        "frame-x": -1.02059,
+        "hand-y": 8.78222,
+        "hand-x": 0.68039,
+        "hand-rot": 8.20002,
+        "hero-y": 3.32051,
+        "copy-y": 1.24519,
+        "frame-zoom": 1.0644
+      }
+    },
+    {
+      "name": "390 motion 0.68",
+      "pass": true,
+      "details": {
+        "frame-y": 27.82075,
+        "frame-x": -5.21639,
+        "hand-y": 0.85682,
+        "hand-x": 3.47759,
+        "hand-rot": 0.80002,
+        "hero-y": 10.27564,
+        "copy-y": 3.85337,
+        "frame-zoom": 1.1236
+      }
+    },
+    {
+      "name": "390 motion 1",
+      "pass": true,
+      "details": {
+        "frame-y": 30.24,
+        "frame-x": -5.67,
+        "hand-y": 0,
+        "hand-x": 3.78,
+        "hand-rot": 0,
+        "hero-y": 15.12,
+        "copy-y": 5.67,
+        "frame-zoom": 1.13
+      }
+    },
+    {
+      "name": "390 motion 0",
+      "pass": true,
+      "details": {
+        "frame-y": 0,
+        "frame-x": 0,
+        "hand-y": 10.71,
+        "hand-x": 0,
+        "hand-rot": 10,
+        "hero-y": 0,
+        "copy-y": 0,
+        "frame-zoom": 1.05
+      }
+    },
+    {
+      "name": "390 five card drift capped at 8px amplitude",
+      "pass": true
+    },
+    {
+      "name": "390 simulated hidden tab pauses motion writes",
+      "pass": true
+    },
+    {
+      "name": "390 visibility resume recalculates pose",
+      "pass": true
+    },
+    {
+      "name": "/ valid static navigation anchors",
+      "pass": true
+    },
+    {
+      "name": "/ complete motto and current copyright",
+      "pass": true
+    },
+    {
+      "name": "/sobre-nos valid static navigation anchors",
+      "pass": true
+    },
+    {
+      "name": "/sobre-nos complete motto and current copyright",
+      "pass": true
+    },
+    {
+      "name": "/unidades valid static navigation anchors",
+      "pass": true
+    },
+    {
+      "name": "/unidades complete motto and current copyright",
+      "pass": true
+    },
+    {
+      "name": "/ugroups valid static navigation anchors",
+      "pass": true
+    },
+    {
+      "name": "/ugroups complete motto and current copyright",
+      "pass": true
+    },
+    {
+      "name": "/escolas valid static navigation anchors",
+      "pass": true
+    },
+    {
+      "name": "/escolas complete motto and current copyright",
+      "pass": true
+    },
+    {
+      "name": "/eventos valid static navigation anchors",
+      "pass": true
+    },
+    {
+      "name": "/eventos complete motto and current copyright",
+      "pass": true
+    },
+    {
+      "name": "/voluntariado valid static navigation anchors",
+      "pass": true
+    },
+    {
+      "name": "/voluntariado complete motto and current copyright",
+      "pass": true
+    },
+    {
+      "name": "Desktop participation menu has three routes",
+      "pass": true
+    },
+    {
+      "name": "Desktop dropdown restores focus",
+      "pass": true
+    },
+    {
+      "name": "Browser back restores Home",
+      "pass": true
+    },
+    {
+      "name": "Browser forward restores About",
+      "pass": true
+    },
+    {
+      "name": "/ 200% reflow equivalent (720CSSpx DPR2)",
+      "pass": true
+    },
+    {
+      "name": "/sobre-nos 200% reflow equivalent (720CSSpx DPR2)",
+      "pass": true
+    },
+    {
+      "name": "/unidades 200% reflow equivalent (720CSSpx DPR2)",
+      "pass": true
+    },
+    {
+      "name": "/ugroups 200% reflow equivalent (720CSSpx DPR2)",
+      "pass": true
+    },
+    {
+      "name": "/escolas 200% reflow equivalent (720CSSpx DPR2)",
+      "pass": true
+    },
+    {
+      "name": "/eventos 200% reflow equivalent (720CSSpx DPR2)",
+      "pass": true
+    },
+    {
+      "name": "/voluntariado 200% reflow equivalent (720CSSpx DPR2)",
+      "pass": true
+    }
+  ],
+  "states": [
+    {
+      "width": 1440,
+      "p": 0,
+      "frame-y": 0,
+      "frame-x": 0,
+      "hand-y": 17,
+      "hand-x": 0,
+      "hand-rot": 10,
+      "hero-y": 0,
+      "copy-y": 0,
+      "frame-zoom": 1.05
+    },
+    {
+      "width": 1440,
+      "p": 0.22,
+      "frame-y": 8.64,
+      "frame-x": -1.62,
+      "hand-y": 13.94,
+      "hand-x": 1.08,
+      "hand-rot": 8.2,
+      "hero-y": 5.27815,
+      "copy-y": 1.97931,
+      "frame-zoom": 1.0644
+    },
+    {
+      "width": 1440,
+      "p": 0.68,
+      "frame-y": 44.15997,
+      "frame-x": -8.27999,
+      "hand-y": 1.36001,
+      "hand-x": 5.52,
+      "hand-rot": 0.80001,
+      "hero-y": 16.31429,
+      "copy-y": 6.11786,
+      "frame-zoom": 1.1236
+    },
+    {
+      "width": 1440,
+      "p": 1,
+      "frame-y": 47.99999,
+      "frame-x": -9,
+      "hand-y": 0,
+      "hand-x": 6,
+      "hand-rot": 0,
+      "hero-y": 23.9916,
+      "copy-y": 8.99685,
+      "frame-zoom": 1.13
+    },
+    {
+      "width": 1440,
+      "p": 0,
+      "frame-y": 0,
+      "frame-x": 0,
+      "hand-y": 17,
+      "hand-x": 0,
+      "hand-rot": 10,
+      "hero-y": 0,
+      "copy-y": 0,
+      "frame-zoom": 1.05
+    },
+    {
+      "width": 390,
+      "p": 0,
+      "frame-y": 0,
+      "frame-x": 0,
+      "hand-y": 10.71,
+      "hand-x": 0,
+      "hand-rot": 10,
+      "hero-y": 0,
+      "copy-y": 0,
+      "frame-zoom": 1.05
+    },
+    {
+      "width": 390,
+      "p": 0.22,
+      "frame-y": 5.44315,
+      "frame-x": -1.02059,
+      "hand-y": 8.78222,
+      "hand-x": 0.68039,
+      "hand-rot": 8.20002,
+      "hero-y": 3.32051,
+      "copy-y": 1.24519,
+      "frame-zoom": 1.0644
+    },
+    {
+      "width": 390,
+      "p": 0.68,
+      "frame-y": 27.82075,
+      "frame-x": -5.21639,
+      "hand-y": 0.85682,
+      "hand-x": 3.47759,
+      "hand-rot": 0.80002,
+      "hero-y": 10.27564,
+      "copy-y": 3.85337,
+      "frame-zoom": 1.1236
+    },
+    {
+      "width": 390,
+      "p": 1,
+      "frame-y": 30.24,
+      "frame-x": -5.67,
+      "hand-y": 0,
+      "hand-x": 3.78,
+      "hand-rot": 0,
+      "hero-y": 15.12,
+      "copy-y": 5.67,
+      "frame-zoom": 1.13
+    },
+    {
+      "width": 390,
+      "p": 0,
+      "frame-y": 0,
+      "frame-x": 0,
+      "hand-y": 10.71,
+      "hand-x": 0,
+      "hand-rot": 10,
+      "hero-y": 0,
+      "copy-y": 0,
+      "frame-zoom": 1.05
+    }
+  ]
+}

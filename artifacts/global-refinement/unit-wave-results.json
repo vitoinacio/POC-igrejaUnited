@@ -1,0 +1,79 @@
+[
+  {
+    "width": 320,
+    "pass": true,
+    "box": {
+      "wave": 24,
+      "waveY": 2884.078125,
+      "textBottom": 2855.984375,
+      "fill": "rgb(16, 45, 50)",
+      "z": "-1"
+    }
+  },
+  {
+    "width": 375,
+    "pass": true,
+    "box": {
+      "wave": 24,
+      "waveY": 2837.734375,
+      "textBottom": 2809.640625,
+      "fill": "rgb(16, 45, 50)",
+      "z": "-1"
+    }
+  },
+  {
+    "width": 390,
+    "pass": true,
+    "box": {
+      "wave": 24,
+      "waveY": 2809.734375,
+      "textBottom": 2781.640625,
+      "fill": "rgb(16, 45, 50)",
+      "z": "-1"
+    }
+  },
+  {
+    "width": 430,
+    "pass": true,
+    "box": {
+      "wave": 24,
+      "waveY": 2817.171875,
+      "textBottom": 2779.28125,
+      "fill": "rgb(16, 45, 50)",
+      "z": "-1"
+    }
+  },
+  {
+    "width": 740,
+    "pass": true,
+    "box": {
+      "wave": 24,
+      "waveY": 2723.609375,
+      "textBottom": 2700.0625,
+      "fill": "rgb(16, 45, 50)",
+      "z": "-1"
+    }
+  },
+  {
+    "width": 768,
+    "pass": true,
+    "box": {
+      "wave": 28,
+      "waveY": 2071.28125,
+      "textBottom": 2046.890625,
+      "fill": "rgb(238, 233, 223)",
+      "z": "-1"
+    }
+  },
+  {
+    "width": 1440,
+    "pass": true,
+    "box": {
+      "wave": 28,
+      "waveY": 1764.953125,
+      "textBottom": 1726.84375,
+      "fill": "rgb(238, 233, 223)",
+      "z": "-1"
+    }
+  }
+]

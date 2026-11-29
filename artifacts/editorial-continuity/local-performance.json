@@ -1,0 +1,51 @@
+{
+  "environment": "Local production Edge, warm machine, not production metrics; no INP claim",
+  "performance": [
+    {
+      "route": "/",
+      "lcpMs": 112,
+      "cls": 0,
+      "navigationMs": 71.69999980926514
+    },
+    {
+      "route": "/sobre-nos",
+      "lcpMs": 80,
+      "cls": 0,
+      "navigationMs": 45.89999985694885
+    },
+    {
+      "route": "/unidades",
+      "lcpMs": 100,
+      "cls": 0,
+      "navigationMs": 54.299999952316284
+    },
+    {
+      "route": "/ugroups",
+      "lcpMs": 96,
+      "cls": 0,
+      "navigationMs": 57.39999985694885
+    },
+    {
+      "route": "/escolas",
+      "lcpMs": 76,
+      "cls": 0,
+      "navigationMs": 64.70000004768372
+    },
+    {
+      "route": "/eventos",
+      "lcpMs": 80,
+      "cls": 0,
+      "navigationMs": 48.700000047683716
+    },
+    {
+      "route": "/voluntariado",
+      "lcpMs": 120,
+      "cls": 0,
+      "navigationMs": 66.5
+    }
+  ],
+  "otherEngines": {
+    "firefox": "not installed",
+    "webkit": "not installed"
+  }
+}

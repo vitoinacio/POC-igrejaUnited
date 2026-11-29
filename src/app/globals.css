@@ -36,9 +36,13 @@
   --color-muted-foreground: hsl(var(--muted-foreground));
   --color-accent: hsl(var(--accent));
   --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-primary-hover: #14474f;
+  --color-primary-dark: #102f38;
+  --color-primary-light: #e1eff1;
   --radius-xl: 1.25rem;
   --radius-2xl: 1.75rem;
   --shadow-soft: 0 18px 55px rgba(16, 58, 67, 0.10);
+  --shadow-gathering: 0 16px 40px rgba(16, 47, 56, 0.08);
 }
 
 /* =========================================================
@@ -92,4 +96,54 @@
       rgba(7, 28, 35, 0.08) 100%
     );
   }
+  .public-container {
+    @apply mx-auto w-full max-w-[1264px] px-5 sm:px-8;
+  }
+  .public-focus {
+    @apply outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-4;
+  }
+  .public-nav-link {
+    @apply inline-flex min-h-11 items-center rounded-sm text-sm font-medium text-foreground outline-none transition-colors hover:text-primary focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-4;
+  }
+  .public-nav-link[aria-current="page"], .public-nav-link[data-active] {
+    @apply text-primary underline decoration-primary/40 underline-offset-8;
+  }
+  .public-text-link {
+    @apply inline-flex min-h-11 items-center gap-2 rounded-sm font-semibold text-primary underline-offset-4 outline-none hover:underline focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-4;
+  }
+  .public-skip-link {
+    @apply fixed left-4 top-4 z-[100] -translate-y-24 rounded-lg bg-white px-5 py-3 font-medium text-primary shadow-soft outline-none focus:translate-y-0 focus:ring-2 focus:ring-primary;
+  }
+}
+
+/* These compositions override the utility-based variants of the Button primitive. */
+.public-button {
+  @apply h-auto min-h-12 whitespace-normal px-6 py-3 text-center text-sm leading-5 transition-[color,background-color,box-shadow] duration-200;
+}
+.public-button:hover {
+  @apply bg-primary-hover text-white;
+}
+.public-button:active {
+  @apply bg-primary-dark;
+}
+.public-button-inverse {
+  @apply border-white/70 bg-transparent text-white focus-visible:ring-white;
+}
+.public-button-inverse:hover {
+  @apply border-white bg-white/15 text-white;
+}
+.public-button-white {
+  @apply bg-white text-primary focus-visible:ring-white;
+}
+.public-button-white:hover {
+  @apply bg-primary-light text-primary;
+}
+.public-site :target { scroll-margin-top: 120px; }
+@media (prefers-reduced-motion: reduce) {
+  .public-site *, .public-site *::before, .public-site *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0s !important;
+    animation-duration: 0s !important;
+  }
+  html:has(.public-site) { scroll-behavior: auto; }
 }

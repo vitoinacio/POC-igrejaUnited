@@ -1,0 +1,452 @@
+[
+  {
+    "path": "src/app/(public)/(site)//(home)/components/ChurchStory.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 28
+  },
+  {
+    "path": "src/app/(public)/(site)//(home)/components/FinalCtaSection.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 31
+  },
+  {
+    "path": "src/app/(public)/(site)//(home)/components/HomeHero.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 64
+  },
+  {
+    "path": "src/app/(public)/(site)//(home)/components/HomeMotion.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 13
+  },
+  {
+    "path": "src/app/(public)/(site)//(home)/components/LocationsSection.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 47
+  },
+  {
+    "path": "src/app/(public)/(site)//(home)/components/NextStepsSection.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 33
+  },
+  {
+    "path": "src/app/(public)/(site)//(home)/components/ParticipationCard.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 41
+  },
+  {
+    "path": "src/app/(public)/(site)//(home)/components/UpcomingEventsSection.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 55
+  },
+  {
+    "path": "src/app/(public)/(site)//(home)/components/WorshipForeground.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 25
+  },
+  {
+    "path": "src/app/(public)/(site)//(home)/home.data.ts",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 38
+  },
+  {
+    "path": "src/app/(public)/(site)//(home)/page.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 18
+  },
+  {
+    "path": "src/app/(public)/(site)//(home)/utils/home-motion.ts",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 184
+  },
+  {
+    "path": "src/app/(public)/(site)//(home)/view/home-view.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 24
+  },
+  {
+    "path": "src/app/(public)/(site)//(home)/view/home.css",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 1091
+  },
+  {
+    "path": "src/app/(public)/(site)//escolas/components/PrayerServiceBanner.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 22
+  },
+  {
+    "path": "src/app/(public)/(site)//escolas/components/SchoolAvailability.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 58
+  },
+  {
+    "path": "src/app/(public)/(site)//escolas/components/SchoolBenefits.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 30
+  },
+  {
+    "path": "src/app/(public)/(site)//escolas/components/SchoolCard.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 51
+  },
+  {
+    "path": "src/app/(public)/(site)//escolas/components/SchoolFaq.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 33
+  },
+  {
+    "path": "src/app/(public)/(site)//escolas/components/SchoolTrail.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 43
+  },
+  {
+    "path": "src/app/(public)/(site)//escolas/page.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 23
+  },
+  {
+    "path": "src/app/(public)/(site)//escolas/schools.data.ts",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 72
+  },
+  {
+    "path": "src/app/(public)/(site)//escolas/schools.types.ts",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 13
+  },
+  {
+    "path": "src/app/(public)/(site)//escolas/view/escolas-view.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 77
+  },
+  {
+    "path": "src/app/(public)/(site)//escolas/view/schools.css",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 558
+  },
+  {
+    "path": "src/app/(public)/(site)//eventos/components/AgendaDashboard.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 65
+  },
+  {
+    "path": "src/app/(public)/(site)//eventos/components/AgendaResults.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 137
+  },
+  {
+    "path": "src/app/(public)/(site)//eventos/components/PrayerServiceNotice.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 38
+  },
+  {
+    "path": "src/app/(public)/(site)//eventos/page.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 25
+  },
+  {
+    "path": "src/app/(public)/(site)//eventos/view/agenda.css",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 274
+  },
+  {
+    "path": "src/app/(public)/(site)//eventos/view/eventos-view.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 41
+  },
+  {
+    "path": "src/app/(public)/(site)//layout.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 22
+  },
+  {
+    "path": "src/app/(public)/(site)//sobre-nos/about.data.ts",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 41
+  },
+  {
+    "path": "src/app/(public)/(site)//sobre-nos/components/HistorySection.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 23
+  },
+  {
+    "path": "src/app/(public)/(site)//sobre-nos/components/LeadershipSection.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 33
+  },
+  {
+    "path": "src/app/(public)/(site)//sobre-nos/components/PurposeSection.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 31
+  },
+  {
+    "path": "src/app/(public)/(site)//sobre-nos/components/TimelineSection.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 42
+  },
+  {
+    "path": "src/app/(public)/(site)//sobre-nos/page.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 23
+  },
+  {
+    "path": "src/app/(public)/(site)//sobre-nos/view/about.css",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 314
+  },
+  {
+    "path": "src/app/(public)/(site)//sobre-nos/view/sobre-view.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 46
+  },
+  {
+    "path": "src/app/(public)/(site)//ugroups/components/CommunitySection.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 32
+  },
+  {
+    "path": "src/app/(public)/(site)//ugroups/components/GroupCard.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 67
+  },
+  {
+    "path": "src/app/(public)/(site)//ugroups/components/GroupProcess.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 34
+  },
+  {
+    "path": "src/app/(public)/(site)//ugroups/components/GroupResults.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 91
+  },
+  {
+    "path": "src/app/(public)/(site)//ugroups/components/ugroup-explorer.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 20
+  },
+  {
+    "path": "src/app/(public)/(site)//ugroups/page.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 23
+  },
+  {
+    "path": "src/app/(public)/(site)//ugroups/ugroups.data.ts",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 18
+  },
+  {
+    "path": "src/app/(public)/(site)//ugroups/view/ugroups-view.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 74
+  },
+  {
+    "path": "src/app/(public)/(site)//ugroups/view/ugroups.css",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 457
+  },
+  {
+    "path": "src/app/(public)/(site)//unidades/components/ExpansionSection.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 36
+  },
+  {
+    "path": "src/app/(public)/(site)//unidades/components/UnitCard.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 46
+  },
+  {
+    "path": "src/app/(public)/(site)//unidades/components/UnitExplorer.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 114
+  },
+  {
+    "path": "src/app/(public)/(site)//unidades/components/UnitSchedules.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 36
+  },
+  {
+    "path": "src/app/(public)/(site)//unidades/components/UnitSpotlight.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 76
+  },
+  {
+    "path": "src/app/(public)/(site)//unidades/page.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 23
+  },
+  {
+    "path": "src/app/(public)/(site)//unidades/view/unidades-view.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 36
+  },
+  {
+    "path": "src/app/(public)/(site)//unidades/view/units.css",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 449
+  },
+  {
+    "path": "src/app/(public)/(site)//voluntariado/components/VolunteerCatalog.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 107
+  },
+  {
+    "path": "src/app/(public)/(site)//voluntariado/components/VolunteerProcess.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 30
+  },
+  {
+    "path": "src/app/(public)/(site)//voluntariado/page.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 23
+  },
+  {
+    "path": "src/app/(public)/(site)//voluntariado/view/voluntariado-view.tsx",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 43
+  },
+  {
+    "path": "src/app/(public)/(site)//voluntariado/view/volunteer.css",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 185
+  },
+  {
+    "path": "src/app/(public)/(site)//voluntariado/volunteer.data.ts",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 45
+  },
+  {
+    "path": "src/app/(public)/(site)//voluntariado/volunteer.types.ts",
+    "owner": "src/app/(public)/(site)/",
+    "lines": 18
+  },
+  {
+    "path": "src/components/campuses/campus-context.ts",
+    "owner": "src/components/campuses",
+    "lines": 15
+  },
+  {
+    "path": "src/components/campuses/CampusDetails.tsx",
+    "owner": "src/components/campuses",
+    "lines": 66
+  },
+  {
+    "path": "src/components/campuses/campuses.css",
+    "owner": "src/components/campuses",
+    "lines": 458
+  },
+  {
+    "path": "src/components/campuses/CampusFeature.tsx",
+    "owner": "src/components/campuses",
+    "lines": 34
+  },
+  {
+    "path": "src/components/campuses/CampusPage.tsx",
+    "owner": "src/components/campuses",
+    "lines": 32
+  },
+  {
+    "path": "src/components/campuses/CampusPicker.tsx",
+    "owner": "src/components/campuses",
+    "lines": 81
+  },
+  {
+    "path": "src/components/campuses/CampusProvider.tsx",
+    "owner": "src/components/campuses",
+    "lines": 73
+  },
+  {
+    "path": "src/components/campuses/CampusSelector.tsx",
+    "owner": "src/components/campuses",
+    "lines": 49
+  },
+  {
+    "path": "src/components/campuses/SeriesCarousel.tsx",
+    "owner": "src/components/campuses",
+    "lines": 142
+  },
+  {
+    "path": "src/components/campuses/WeeklySchedule.tsx",
+    "owner": "src/components/campuses",
+    "lines": 76
+  },
+  {
+    "path": "src/components/editorial/editorial.css",
+    "owner": "src/components/editorial",
+    "lines": 1270
+  },
+  {
+    "path": "src/components/editorial/EmptyState.tsx",
+    "owner": "src/components/editorial",
+    "lines": 35
+  },
+  {
+    "path": "src/components/editorial/GoldOrbit.tsx",
+    "owner": "src/components/editorial",
+    "lines": 24
+  },
+  {
+    "path": "src/components/editorial/IntroMotion.tsx",
+    "owner": "src/components/editorial",
+    "lines": 66
+  },
+  {
+    "path": "src/components/editorial/Invitation.tsx",
+    "owner": "src/components/editorial",
+    "lines": 41
+  },
+  {
+    "path": "src/components/editorial/MotionToggle.tsx",
+    "owner": "src/components/editorial",
+    "lines": 16
+  },
+  {
+    "path": "src/components/editorial/PaperWave.tsx",
+    "owner": "src/components/editorial",
+    "lines": 26
+  },
+  {
+    "path": "src/components/editorial/use-motion-preference.ts",
+    "owner": "src/components/editorial",
+    "lines": 47
+  },
+  {
+    "path": "src/components/apostles-story/ApostlesCollage.tsx",
+    "owner": "src/components/apostles-story",
+    "lines": 32
+  },
+  {
+    "path": "src/components/apostles-story/RioBackdrop.tsx",
+    "owner": "src/components/apostles-story",
+    "lines": 16
+  },
+  {
+    "path": "src/components/page-hero/index.ts",
+    "owner": "src/components/page-hero",
+    "lines": 2
+  },
+  {
+    "path": "src/components/page-hero/page-hero.types.ts",
+    "owner": "src/components/page-hero",
+    "lines": 17
+  },
+  {
+    "path": "src/components/page-hero/PageHero.tsx",
+    "owner": "src/components/page-hero",
+    "lines": 81
+  },
+  {
+    "path": "src/services/campuses/campus.data.ts",
+    "owner": "src/services/campuses",
+    "lines": 404
+  },
+  {
+    "path": "src/services/campuses/campus.service.ts",
+    "owner": "src/services/campuses",
+    "lines": 135
+  },
+  {
+    "path": "src/services/campuses/campus.types.ts",
+    "owner": "src/services/campuses",
+    "lines": 86
+  }
+]

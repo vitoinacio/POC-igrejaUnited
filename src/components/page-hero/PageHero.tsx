@@ -1,63 +1,79 @@
-import Image from "next/image";
+import { photoStyle } from "@/components/editorial/photo-treatment";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
-import { Button } from "@/components/ui/button";
-import { ScheduleStrip } from "./ScheduleStrip";
-
+import { IntroMotion } from "@/components/editorial/IntroMotion";
+import { GoldOrbit } from "@/components/editorial/GoldOrbit";
 import type { PageHeroProps } from "./page-hero.types";
-
 export function PageHero({
   eyebrow,
   title,
+  mobileTitle,
   description,
+  mobileDescription,
   image,
+  mobileImage,
+  imageAlt = "",
+  focalPoint = "center",
+  words,
   primary,
   secondary,
+  className = "",
 }: PageHeroProps) {
   return (
-    <section className="relative">
-      <div className="relative min-h-125 rounded-4xl bg-primary px-9 lg:min-h-140">
-        <Image
+    <section className={"ed-hero " + className}>
+      <picture className="ed-hero-photo intro-photo">
+        {mobileImage && (
+          <source media="(max-width:740px)" srcSet={mobileImage} />
+        )}
+        <img
           src={image}
-          alt="Comunidade Igreja United"
-          fill
-          priority
-          className="object-cover"
-          sizes="(max-width: 768px) 100vw, 1152px"
+          alt={imageAlt}
+          width="1440"
+          height="430"
+          fetchPriority="high"
+          style={photoStyle(image, focalPoint)}
         />
-        <div className="image-overlay absolute inset-0" />
-        <div className="relative z-10 flex min-h-125 max-w-xl flex-col justify-end p-6 pb-8 pt-28 text-white md:min-h-100 md:pb-2 md:pt-6 lg:min-h-115 lg:px-14">
-          <p className="mb-4 text-xs font-semibold uppercase tracking-[0.24em] text-white/75">
-            {eyebrow}
-          </p>
-          <h1 className="font-serif text-5xl leading-[.92] tracking-[-.04em] sm:text-6xl lg:text-7xl">
+      </picture>
+      <div className="ed-hero-shade" />
+      <div className="ed-hero-copy">
+        <p className="px-eyebrow">{eyebrow}</p>
+        <h1>
+          <span className={mobileTitle ? "ed-desktop-copy" : undefined}>
             {title}
-          </h1>
-          <p className="mt-5 max-w-md text-sm leading-6 text-white/85 sm:text-base">
-            {description}
-          </p>
-          {(primary || secondary) && (
-            <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-              {primary && (
-                <Button asChild size="lg">
-                  <Link href={primary.href}>
-                    {primary.label}
-                    <ArrowRight className="h-4 w-4" />
-                  </Link>
-                </Button>
-              )}
-              {secondary && (
-                <Button asChild size="lg" variant="outline" className="border-white/40 bg-white/10 text-white hover:bg-white/20">
-                  <Link href={secondary.href}>{secondary.label}</Link>
-                </Button>
-              )}
-            </div>
-          )}
-        </div>
+          </span>
+          {mobileTitle && <span className="ed-mobile-copy">{mobileTitle}</span>}
+        </h1>
+        <p className={mobileDescription ? "ed-desktop-copy" : undefined}>
+          {description}
+        </p>
+        {mobileDescription && (
+          <p className="ed-mobile-copy">{mobileDescription}</p>
+        )}
+        {(primary || secondary) && (
+          <div className="ed-hero-actions">
+            {primary && (
+              <Link href={primary.href} className="px-btn px-btn-pale">
+                {primary.label}
+                <span aria-hidden="true">→</span>
+              </Link>
+            )}
+            {secondary && (
+              <Link href={secondary.href} className="px-btn px-btn-outline">
+                {secondary.label}
+                <span aria-hidden="true">→</span>
+              </Link>
+            )}
+          </div>
+        )}
       </div>
-      <div className="relative z-10 px-[6%] md:absolute md:bottom-0 md:left-0 md:right-0 md:h-20">
-        <ScheduleStrip />
-      </div>
+      {words && (
+        <p className="ed-hero-words" aria-hidden="true">
+          {words.map((word) => (
+            <span key={word}>{word}</span>
+          ))}
+        </p>
+      )}
+      <GoldOrbit />
+      <IntroMotion />
     </section>
   );
 }

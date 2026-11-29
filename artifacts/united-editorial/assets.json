@@ -1,0 +1,155 @@
+[
+  {
+    "name": "agenda.webp",
+    "width": 622,
+    "height": 306,
+    "alpha": false,
+    "bytes": 8960,
+    "sha256": "2409875605090f43ddb684ddcf9311ec41fbe0a215edcf9a6a4ca46d7cc83a33",
+    "provenance": "Recorte fotográfico P&B da referência desktop."
+  },
+  {
+    "name": "closing.webp",
+    "width": 1122,
+    "height": 151,
+    "alpha": false,
+    "bytes": 8226,
+    "sha256": "40ac1f7f7e9f0c7a5a254258122f0b486a41ae686999c0a6fd1579a7c333dc0e",
+    "provenance": "Reconstrução limpa do segundo culto da referência, com remoção de textos, botões e ouro; letterbox descartado."
+  },
+  {
+    "name": "frameBg.webp",
+    "width": 360,
+    "height": 498,
+    "alpha": false,
+    "bytes": 1522,
+    "sha256": "755d93da88a25b55cd9eb9ee31852a55a2da1fd9b8f329a245aa7d2a0395776f",
+    "provenance": "Placa fotográfica cinza reconstruída de uma região sem mão, ampliada e desfocada; sem silhueta duplicada."
+  },
+  {
+    "name": "group.webp",
+    "width": 576,
+    "height": 362,
+    "alpha": false,
+    "bytes": 32476,
+    "sha256": "b837224630301ae16d83ded64784c8fe7f8e969182324668da970257f2848f22",
+    "provenance": "Recorte da fotografia de estudo bíblico já existente no repositório."
+  },
+  {
+    "name": "hand.webp",
+    "width": 360,
+    "height": 498,
+    "alpha": true,
+    "bytes": 18992,
+    "sha256": "c76b78b3bc0b8608055dff684eb1b3b8448c78ada5af71580833587f33e3c369",
+    "provenance": "Mão da referência isolada por edição com transparência real, canvas preservado e independente do fundo."
+  },
+  {
+    "name": "hero.webp",
+    "width": 1122,
+    "height": 410,
+    "alpha": false,
+    "bytes": 26764,
+    "sha256": "9a3dbb3e43544e75377cb51a46abe1a711acc9b790f13685df2bebbf3f02ae6f",
+    "provenance": "Reconstrução fotográfica do hero desktop por inpainting da referência, removendo toda a interface."
+  },
+  {
+    "name": "heroMobile.webp",
+    "width": 578,
+    "height": 401,
+    "alpha": false,
+    "bytes": 18424,
+    "sha256": "9e0f569eef2fc4f199a3f6c3c12be9989d1f3c49521b0970875e451a4a652e63",
+    "provenance": "Art direction separada, recortada da reconstrução limpa do hero."
+  },
+  {
+    "name": "outreach.webp",
+    "width": 1000,
+    "height": 563,
+    "alpha": false,
+    "bytes": 70916,
+    "sha256": "c14af2b6a73deb05abd440c6f66bcc003bfa37a0a7dea9a45f4b11095f66895b",
+    "provenance": "Fotografia de distribuição de alimentos já existente no repositório."
+  },
+  {
+    "name": "paper.webp",
+    "width": 512,
+    "height": 512,
+    "alpha": false,
+    "bytes": 3526,
+    "sha256": "3096315b29a0c52214c3fb023e32680c5bcaed5071ad8f10a3ae634807785896",
+    "provenance": "Ruído monocromático determinístico de baixa amplitude, sem vinheta."
+  },
+  {
+    "name": "rio.webp",
+    "width": 217,
+    "height": 211,
+    "alpha": false,
+    "bytes": 2002,
+    "sha256": "9664fe17872ec2c5ae93a1931a7f88e5088362b3c6e71ce14829046e4b323cdd",
+    "provenance": "Recorte da paisagem da referência desktop; dissolução e deslocamento em CSS."
+  },
+  {
+    "name": "school.webp",
+    "width": 464,
+    "height": 366,
+    "alpha": false,
+    "bytes": 10272,
+    "sha256": "895c0cfaa4b67e037d5810222f3db5455a2833d443d65ab91a850be041a7551d",
+    "provenance": "Reconstrução limpa por inpainting do recorte da Bíblia da referência; interface removida."
+  },
+  {
+    "name": "serve.webp",
+    "width": 572,
+    "height": 364,
+    "alpha": false,
+    "bytes": 20844,
+    "sha256": "2235e366776700e9cc4a92597d018ff08da13605f140c0e35b55876dc8b40c8c",
+    "provenance": "Recorte distinto da fotografia reconstruída do hero."
+  },
+  {
+    "name": "story.webp",
+    "width": 339,
+    "height": 204,
+    "alpha": false,
+    "bytes": 23040,
+    "sha256": "8d38b468155b80c348507794aa9ac227b5ea6dd9f99cb002a8b72bb86ae22522",
+    "provenance": "Variante RGB da fotografia de comunhão existente, usada nas páginas internas."
+  },
+  {
+    "name": "storyFull.webp",
+    "width": 412,
+    "height": 226,
+    "alpha": true,
+    "bytes": 26378,
+    "sha256": "1184aefe25b6547513f7def97c2f4e5186db43a72d25ba6afad2098376993c23",
+    "provenance": "Fotografia de comunhão já no repositório; recorte e máscara alpha editorial, sem duplicação de pessoas."
+  },
+  {
+    "name": "storyInset.webp",
+    "width": 270,
+    "height": 214,
+    "alpha": false,
+    "bytes": 4238,
+    "sha256": "38adf4f60b29a0375a08f174b38f291a39caf3516484ff43f63ca873c6ef6202",
+    "provenance": "Recorte da região fotográfica P&B da referência desktop; borda adicionada por CSS."
+  },
+  {
+    "name": "unit.webp",
+    "width": 888,
+    "height": 308,
+    "alpha": false,
+    "bytes": 24436,
+    "sha256": "c89f55e903f11be9816a7bac3eda929483661033d046f9b8c3cefe9d8ec89c3e",
+    "provenance": "Fachada ilustrativa de Andaraí já no repositório, sem associá-la a outras unidades."
+  },
+  {
+    "name": "worship.webp",
+    "width": 1600,
+    "height": 533,
+    "alpha": false,
+    "bytes": 41044,
+    "sha256": "593bd1762bedbf9975d94dc416dd3466b9f3f4df584181cd75455114cd8adfca",
+    "provenance": "Variante da reconstrução fotográfica para uso interno."
+  }
+]

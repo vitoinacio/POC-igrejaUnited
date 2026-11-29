@@ -1,0 +1,269 @@
+{
+  "checks": [
+    {
+      "name": "/escolas 320 after photo framing review",
+      "pass": true,
+      "result": {
+        "width": 320,
+        "scroll": 320,
+        "position": "right bottom"
+      }
+    },
+    {
+      "name": "/ugroups 320 after photo framing review",
+      "pass": true,
+      "result": {
+        "width": 320,
+        "scroll": 320,
+        "position": "center 30%"
+      }
+    },
+    {
+      "name": "/escolas 375 after photo framing review",
+      "pass": true,
+      "result": {
+        "width": 375,
+        "scroll": 375,
+        "position": "right bottom"
+      }
+    },
+    {
+      "name": "/ugroups 375 after photo framing review",
+      "pass": true,
+      "result": {
+        "width": 375,
+        "scroll": 375,
+        "position": "center 30%"
+      }
+    },
+    {
+      "name": "/escolas 390 after photo framing review",
+      "pass": true,
+      "result": {
+        "width": 390,
+        "scroll": 390,
+        "position": "right bottom"
+      }
+    },
+    {
+      "name": "/ugroups 390 after photo framing review",
+      "pass": true,
+      "result": {
+        "width": 390,
+        "scroll": 390,
+        "position": "center 30%"
+      }
+    },
+    {
+      "name": "/escolas 430 after photo framing review",
+      "pass": true,
+      "result": {
+        "width": 430,
+        "scroll": 430,
+        "position": "right bottom"
+      }
+    },
+    {
+      "name": "/ugroups 430 after photo framing review",
+      "pass": true,
+      "result": {
+        "width": 430,
+        "scroll": 430,
+        "position": "center 30%"
+      }
+    },
+    {
+      "name": "/escolas 740 after photo framing review",
+      "pass": true,
+      "result": {
+        "width": 740,
+        "scroll": 740,
+        "position": "right bottom"
+      }
+    },
+    {
+      "name": "/ugroups 740 after photo framing review",
+      "pass": true,
+      "result": {
+        "width": 740,
+        "scroll": 740,
+        "position": "center 30%"
+      }
+    },
+    {
+      "name": "/escolas 741 after photo framing review",
+      "pass": true,
+      "result": {
+        "width": 741,
+        "scroll": 741,
+        "position": "right bottom"
+      }
+    },
+    {
+      "name": "/ugroups 741 after photo framing review",
+      "pass": true,
+      "result": {
+        "width": 741,
+        "scroll": 741,
+        "position": "center 30%"
+      }
+    },
+    {
+      "name": "/escolas 768 after photo framing review",
+      "pass": true,
+      "result": {
+        "width": 768,
+        "scroll": 768,
+        "position": "right bottom"
+      }
+    },
+    {
+      "name": "/ugroups 768 after photo framing review",
+      "pass": true,
+      "result": {
+        "width": 768,
+        "scroll": 768,
+        "position": "center 30%"
+      }
+    },
+    {
+      "name": "/escolas 1024 after photo framing review",
+      "pass": true,
+      "result": {
+        "width": 1024,
+        "scroll": 1024,
+        "position": "right bottom"
+      }
+    },
+    {
+      "name": "/ugroups 1024 after photo framing review",
+      "pass": true,
+      "result": {
+        "width": 1024,
+        "scroll": 1024,
+        "position": "center 30%"
+      }
+    },
+    {
+      "name": "/escolas 1280 after photo framing review",
+      "pass": true,
+      "result": {
+        "width": 1280,
+        "scroll": 1280,
+        "position": "right bottom"
+      }
+    },
+    {
+      "name": "/ugroups 1280 after photo framing review",
+      "pass": true,
+      "result": {
+        "width": 1280,
+        "scroll": 1280,
+        "position": "center 30%"
+      }
+    },
+    {
+      "name": "/escolas 1440 after photo framing review",
+      "pass": true,
+      "result": {
+        "width": 1440,
+        "scroll": 1440,
+        "position": "right bottom"
+      }
+    },
+    {
+      "name": "/ugroups 1440 after photo framing review",
+      "pass": true,
+      "result": {
+        "width": 1440,
+        "scroll": 1440,
+        "position": "center 30%"
+      }
+    },
+    {
+      "name": "/escolas 1920 after photo framing review",
+      "pass": true,
+      "result": {
+        "width": 1920,
+        "scroll": 1920,
+        "position": "right bottom"
+      }
+    },
+    {
+      "name": "/ugroups 1920 after photo framing review",
+      "pass": true,
+      "result": {
+        "width": 1920,
+        "scroll": 1920,
+        "position": "center 30%"
+      }
+    }
+  ],
+  "fonts": [
+    {
+      "route": "/",
+      "selector": "h1",
+      "fonts": []
+    },
+    {
+      "route": "/",
+      "selector": "h1 em",
+      "fonts": [
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-ItalicMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        }
+      ]
+    },
+    {
+      "route": "/",
+      "selector": ".footer-identity p",
+      "fonts": [
+        {
+          "familyName": "Arial",
+          "postScriptName": "ArialMT",
+          "isCustomFont": false,
+          "glyphCount": 87
+        }
+      ]
+    },
+    {
+      "route": "/escolas",
+      "selector": "h1",
+      "fonts": [
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 13
+        }
+      ]
+    },
+    {
+      "route": "/escolas",
+      "selector": "h1 em",
+      "fonts": [
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-ItalicMT",
+          "isCustomFont": false,
+          "glyphCount": 26
+        }
+      ]
+    },
+    {
+      "route": "/escolas",
+      "selector": ".footer-identity p",
+      "fonts": [
+        {
+          "familyName": "Arial",
+          "postScriptName": "ArialMT",
+          "isCustomFont": false,
+          "glyphCount": 87
+        }
+      ]
+    }
+  ]
+}

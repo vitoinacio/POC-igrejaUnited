@@ -1,0 +1,37 @@
+[
+  {
+    "width": 1432,
+    "height": 1751,
+    "changedChannels": 0,
+    "maxChannelDelta": 0,
+    "differenceBounds": null,
+    "allSectionBoxesEqual": true,
+    "protectedBoxesEqual": true,
+    "headerBoxEqual": true
+  },
+  {
+    "width": 1440,
+    "height": 1757,
+    "changedChannels": 55,
+    "maxChannelDelta": 1,
+    "differenceBounds": {
+      "minX": 989,
+      "minY": 318,
+      "maxX": 1342,
+      "maxY": 1053
+    },
+    "allSectionBoxesEqual": true,
+    "protectedBoxesEqual": true,
+    "headerBoxEqual": true
+  },
+  {
+    "width": 390,
+    "height": 2833,
+    "changedChannels": 0,
+    "maxChannelDelta": 0,
+    "differenceBounds": null,
+    "allSectionBoxesEqual": true,
+    "protectedBoxesEqual": true,
+    "headerBoxEqual": true
+  }
+]

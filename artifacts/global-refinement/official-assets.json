@@ -1,0 +1,697 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-29T00:13:31.772Z",
+  "sourceDirectory": "C:/Users/victor.oliveira/Meus Projetos/imagens",
+  "outputDirectory": "public/images/editorial-official",
+  "processing": {
+    "engine": "sharp",
+    "format": "webp",
+    "quality": 88,
+    "effort": 6,
+    "originalsModified": false,
+    "faceEditing": false,
+    "generativeAIUsed": false,
+    "focalPointUnits": "percentage of extracted image; x is horizontal and y is vertical",
+    "method": "Visual inspection of every source; manual photographic bounds; RGB extraction and WebP encoding only. No reused campus façade and no campaign reconstruction."
+  },
+  "assets": [
+    {
+      "slug": "apostolos",
+      "path": "/images/editorial-official/apostolos.webp",
+      "width": 1080,
+      "height": 932,
+      "bytes": 87326,
+      "alt": "Josh e Hanna Adams, apóstolos da Igreja United.",
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/Apostolos.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1080,
+        "height": 932
+      },
+      "illustrative": false,
+      "focalPoint": {
+        "x": 50,
+        "y": 43
+      },
+      "role": "official-person-photo",
+      "objectPosition": "50% 43%",
+      "visuallyInspected": true
+    },
+    {
+      "slug": "ugroups",
+      "path": "/images/editorial-official/ugroups.webp",
+      "width": 739,
+      "height": 739,
+      "bytes": 89456,
+      "alt": "Identidade oficial dos UGroups sobre a fotografia de um sofá marrom.",
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/Ugroups.jpg",
+      "crop": {
+        "left": 170,
+        "top": 306,
+        "width": 739,
+        "height": 739
+      },
+      "illustrative": false,
+      "focalPoint": {
+        "x": 50,
+        "y": 50
+      },
+      "role": "official-campaign-art",
+      "objectPosition": "50% 50%",
+      "visuallyInspected": true
+    },
+    {
+      "slug": "placeholder",
+      "path": "/images/editorial-official/placeholder.webp",
+      "width": 1600,
+      "height": 2001,
+      "bytes": 174806,
+      "alt": "Mãos segurando cartões da United com a pergunta: Como posso te servir?",
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/Areasquenaopossuemfotos.jpg",
+      "crop": null,
+      "illustrative": false,
+      "focalPoint": {
+        "x": 50,
+        "y": 47
+      },
+      "role": "official-neutral-photo",
+      "objectPosition": "50% 47%",
+      "visuallyInspected": true
+    },
+    {
+      "slug": "worship",
+      "path": "/images/editorial-official/worship.webp",
+      "width": 1600,
+      "height": 1066,
+      "bytes": 98798,
+      "alt": "Comunidade da Igreja United reunida em um momento de adoração.",
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/headline igreja.jpg",
+      "crop": null,
+      "illustrative": false,
+      "focalPoint": {
+        "x": 64,
+        "y": 50
+      },
+      "role": "official-worship-photo",
+      "objectPosition": "64% 50%",
+      "visuallyInspected": true
+    },
+    {
+      "slug": "prayer-school",
+      "path": "/images/editorial-official/prayer-school.webp",
+      "width": 1080,
+      "height": 795,
+      "bytes": 88974,
+      "alt": "Comunidade em oração no espaço de culto da Igreja United.",
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/escola de oração.jpg",
+      "crop": {
+        "left": 0,
+        "top": 440,
+        "width": 1080,
+        "height": 795
+      },
+      "illustrative": false,
+      "focalPoint": {
+        "x": 50,
+        "y": 42
+      },
+      "role": "official-prayer-photo",
+      "objectPosition": "50% 42%",
+      "visuallyInspected": true
+    },
+    {
+      "slug": "pinheiros",
+      "path": "/images/editorial-official/pinheiros.webp",
+      "width": 410,
+      "height": 561,
+      "bytes": 87868,
+      "alt": "Pessoas conversando em um encontro do campus Pinheiros.",
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/Igrejas.jpg",
+      "crop": {
+        "left": 74,
+        "top": 74,
+        "width": 410,
+        "height": 561
+      },
+      "illustrative": false,
+      "focalPoint": {
+        "x": 49,
+        "y": 42
+      },
+      "role": "official-campus-photo",
+      "officialDataTranscribedFromSource": {
+        "instagram": "igrejaunitedpinheiros",
+        "schedule": [
+          "Domingo: 10h"
+        ],
+        "address": "R. Teodoro Sampaio, 1248, Pinheiros, SP"
+      },
+      "objectPosition": "49% 42%",
+      "visuallyInspected": true
+    },
+    {
+      "slug": "portugal",
+      "path": "/images/editorial-official/portugal.webp",
+      "width": 410,
+      "height": 561,
+      "bytes": 69372,
+      "alt": "Comunidade reunida em um encontro do campus Portugal.",
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/Igrejas.jpg",
+      "crop": {
+        "left": 596,
+        "top": 713,
+        "width": 410,
+        "height": 561
+      },
+      "illustrative": false,
+      "focalPoint": {
+        "x": 48,
+        "y": 43
+      },
+      "role": "official-campus-photo",
+      "officialDataTranscribedFromSource": {
+        "instagram": "igrejaunitedportugal",
+        "schedule": [
+          "Domingo: 10h"
+        ],
+        "address": "Rua do Bolhão, 221B, 1º andar, Terrarium Café, Porto, Portugal"
+      },
+      "objectPosition": "48% 43%",
+      "visuallyInspected": true
+    },
+    {
+      "slug": "sao-joao-de-meriti",
+      "path": "/images/editorial-official/sao-joao-de-meriti.webp",
+      "width": 410,
+      "height": 562,
+      "bytes": 67172,
+      "alt": "Duas pessoas sorrindo em um encontro do campus São João de Meriti.",
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/Igrejas1.jpg",
+      "crop": {
+        "left": 74,
+        "top": 74,
+        "width": 410,
+        "height": 562
+      },
+      "illustrative": false,
+      "focalPoint": {
+        "x": 50,
+        "y": 36
+      },
+      "role": "official-campus-photo",
+      "officialDataTranscribedFromSource": {
+        "instagram": "igrejaunitedsjm",
+        "schedule": [
+          "Quinta: 20h",
+          "Domingo: 18h"
+        ],
+        "address": "Rua Deputado Flores da Cunha, 265, São João de Meriti"
+      },
+      "objectPosition": "50% 36%",
+      "visuallyInspected": true
+    },
+    {
+      "slug": "recreio",
+      "path": "/images/editorial-official/recreio.webp",
+      "width": 932,
+      "height": 391,
+      "bytes": 103488,
+      "alt": "Mulheres conversando com alegria em um encontro do campus Recreio.",
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/Igrejas1.jpg",
+      "crop": {
+        "left": 74,
+        "top": 713,
+        "width": 932,
+        "height": 391
+      },
+      "illustrative": false,
+      "focalPoint": {
+        "x": 50,
+        "y": 49
+      },
+      "role": "official-campus-photo",
+      "officialDataTranscribedFromSource": {
+        "instagram": "igrejaunitedrecreio",
+        "schedule": [
+          "Domingo: 18h"
+        ],
+        "address": "Av. Lúcio Costa, 17700, Recreio"
+      },
+      "objectPosition": "50% 49%",
+      "visuallyInspected": true
+    },
+    {
+      "slug": "vila-da-penha",
+      "path": "/images/editorial-official/vila-da-penha.webp",
+      "width": 410,
+      "height": 561,
+      "bytes": 73582,
+      "alt": "Comunidade do campus Vila da Penha em adoração.",
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/igrejas2.jpg",
+      "crop": {
+        "left": 596,
+        "top": 73,
+        "width": 410,
+        "height": 561
+      },
+      "illustrative": false,
+      "focalPoint": {
+        "x": 62,
+        "y": 41
+      },
+      "role": "official-campus-photo",
+      "officialDataTranscribedFromSource": {
+        "instagram": "igrejaunitedvp",
+        "schedule": [
+          "Quinta: 20h",
+          "Domingo: 18h"
+        ],
+        "address": "Rua Engenheiro Lafaiete Stockler, 17, Vila da Penha"
+      },
+      "objectPosition": "62% 41%",
+      "visuallyInspected": true
+    },
+    {
+      "slug": "caxias",
+      "path": "/images/editorial-official/caxias.webp",
+      "width": 410,
+      "height": 560,
+      "bytes": 75918,
+      "alt": "Comunidade do campus Caxias em um momento de adoração.",
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/igrejas2.jpg",
+      "crop": {
+        "left": 74,
+        "top": 712,
+        "width": 410,
+        "height": 560
+      },
+      "illustrative": false,
+      "focalPoint": {
+        "x": 57,
+        "y": 45
+      },
+      "role": "official-campus-photo",
+      "officialDataTranscribedFromSource": {
+        "instagram": "igrejaunitedcaxias",
+        "schedule": [
+          "Quinta: 20h",
+          "Domingo: 18h"
+        ],
+        "address": "Rua Ferreira Viana, 422, Parque Duque, Duque de Caxias"
+      },
+      "objectPosition": "57% 45%",
+      "visuallyInspected": true
+    },
+    {
+      "slug": "zona-sul",
+      "path": "/images/editorial-official/zona-sul.webp",
+      "width": 410,
+      "height": 560,
+      "bytes": 62718,
+      "alt": "Duas mulheres se abraçando na comunidade do campus Zona Sul.",
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/Igrejas3.jpg",
+      "crop": {
+        "left": 74,
+        "top": 74,
+        "width": 410,
+        "height": 560
+      },
+      "illustrative": false,
+      "focalPoint": {
+        "x": 50,
+        "y": 35
+      },
+      "role": "official-campus-photo",
+      "officialDataTranscribedFromSource": {
+        "instagram": "igrejaunitedzs",
+        "schedule": [
+          "Quinta: 20h",
+          "Domingo: 18h"
+        ],
+        "address": "R. Real Grandeza, 36, Botafogo"
+      },
+      "objectPosition": "50% 35%",
+      "visuallyInspected": true
+    },
+    {
+      "slug": "sao-goncalo",
+      "path": "/images/editorial-official/sao-goncalo.webp",
+      "width": 410,
+      "height": 561,
+      "bytes": 72256,
+      "alt": "Pessoas servindo juntas em um encontro do campus São Gonçalo.",
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/Igrejas3.jpg",
+      "crop": {
+        "left": 596,
+        "top": 713,
+        "width": 410,
+        "height": 561
+      },
+      "illustrative": false,
+      "focalPoint": {
+        "x": 50,
+        "y": 43
+      },
+      "role": "official-campus-photo",
+      "officialDataTranscribedFromSource": {
+        "instagram": "igrejaunitedsg",
+        "schedule": [
+          "Quinta: 20h",
+          "Domingo: 18h"
+        ],
+        "address": "Rua Doutor Francisco Portela, 2408, São Gonçalo"
+      },
+      "objectPosition": "50% 43%",
+      "visuallyInspected": true
+    },
+    {
+      "slug": "campos",
+      "path": "/images/editorial-official/campos.webp",
+      "width": 410,
+      "height": 561,
+      "bytes": 60914,
+      "alt": "Comunidade do campus Campos em um momento de oração.",
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/igrejas4.jpg",
+      "crop": {
+        "left": 76,
+        "top": 73,
+        "width": 410,
+        "height": 561
+      },
+      "illustrative": false,
+      "focalPoint": {
+        "x": 60,
+        "y": 44
+      },
+      "role": "official-campus-photo",
+      "officialDataTranscribedFromSource": {
+        "instagram": "igrejaunitedcampos",
+        "schedule": [
+          "Quinta: 20h",
+          "Domingo: 19h"
+        ],
+        "address": "Rua Voluntários da Pátria, 486, Campos dos Goytacazes"
+      },
+      "objectPosition": "60% 44%",
+      "visuallyInspected": true
+    },
+    {
+      "slug": "curicica",
+      "path": "/images/editorial-official/curicica.webp",
+      "width": 410,
+      "height": 560,
+      "bytes": 67250,
+      "alt": "Uma mulher em oração com a comunidade do campus Curicica.",
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/igrejas4.jpg",
+      "crop": {
+        "left": 74,
+        "top": 712,
+        "width": 410,
+        "height": 560
+      },
+      "illustrative": false,
+      "focalPoint": {
+        "x": 56,
+        "y": 44
+      },
+      "role": "official-campus-photo",
+      "officialDataTranscribedFromSource": {
+        "instagram": "igrejaunitedcuricica",
+        "schedule": [
+          "Domingo: 18h"
+        ],
+        "address": "Estrada dos Bandeirantes, 7618, Camorim, Rio de Janeiro, RJ"
+      },
+      "objectPosition": "56% 44%",
+      "visuallyInspected": true
+    },
+    {
+      "slug": "andarai",
+      "path": "/images/editorial-official/andarai.webp",
+      "width": 410,
+      "height": 562,
+      "bytes": 71394,
+      "alt": "Pessoas se abraçando no campus Andaraí, sede da Igreja United.",
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/igrejas5.jpg",
+      "crop": {
+        "left": 74,
+        "top": 74,
+        "width": 410,
+        "height": 562
+      },
+      "illustrative": false,
+      "focalPoint": {
+        "x": 27,
+        "y": 39
+      },
+      "role": "official-campus-photo",
+      "officialDataTranscribedFromSource": {
+        "instagram": "igrejaunitedsede",
+        "schedule": [
+          "Quinta: 20h",
+          "Domingo: 18h"
+        ],
+        "address": "Rua Barão de Mesquita, 736, Andaraí"
+      },
+      "objectPosition": "27% 39%",
+      "visuallyInspected": true
+    },
+    {
+      "slug": "campo-grande",
+      "path": "/images/editorial-official/campo-grande.webp",
+      "width": 930,
+      "height": 391,
+      "bytes": 70174,
+      "alt": "Pessoas da comunidade do campus Campo Grande conversando e sorrindo.",
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/igrejas5.jpg",
+      "crop": {
+        "left": 75,
+        "top": 713,
+        "width": 930,
+        "height": 391
+      },
+      "illustrative": false,
+      "focalPoint": {
+        "x": 54,
+        "y": 45
+      },
+      "role": "official-campus-photo",
+      "officialDataTranscribedFromSource": {
+        "instagram": "igrejaunitedcg",
+        "schedule": [
+          "Quinta: 20h",
+          "Domingo: 18h"
+        ],
+        "address": "Estr. Rio do A, 1104, Campo Grande"
+      },
+      "objectPosition": "54% 45%",
+      "visuallyInspected": true
+    },
+    {
+      "slug": "pechincha",
+      "path": "/images/editorial-official/pechincha.webp",
+      "width": 930,
+      "height": 389,
+      "bytes": 117694,
+      "alt": "Quatro mulheres sorrindo em um encontro do campus Pechincha.",
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/igrejas6.jpg",
+      "crop": {
+        "left": 75,
+        "top": 71,
+        "width": 930,
+        "height": 389
+      },
+      "illustrative": false,
+      "focalPoint": {
+        "x": 52,
+        "y": 47
+      },
+      "role": "official-campus-photo",
+      "officialDataTranscribedFromSource": {
+        "instagram": "igrejaunitedpechincha",
+        "schedule": [
+          "Terça: 10h",
+          "Quinta: 20h",
+          "Domingo: 10h"
+        ],
+        "address": "Estrada do Tindiba, 570, Taquara"
+      },
+      "objectPosition": "52% 47%",
+      "visuallyInspected": true
+    },
+    {
+      "slug": "bela-vista",
+      "path": "/images/editorial-official/bela-vista.webp",
+      "width": 410,
+      "height": 560,
+      "bytes": 67260,
+      "alt": "Mulheres e uma criança reunidas no campus Bela Vista.",
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/igrejas6.jpg",
+      "crop": {
+        "left": 74,
+        "top": 712,
+        "width": 410,
+        "height": 560
+      },
+      "illustrative": false,
+      "focalPoint": {
+        "x": 57,
+        "y": 42
+      },
+      "role": "official-campus-photo",
+      "officialDataTranscribedFromSource": {
+        "instagram": "igrejaunitedbelavista",
+        "schedule": [
+          "Quinta: 20h",
+          "Domingo: 10h"
+        ],
+        "address": "Rua Conselheiro Ramalho, 624, Bela Vista"
+      },
+      "objectPosition": "57% 42%",
+      "visuallyInspected": true
+    }
+  ],
+  "discrepancies": [
+    {
+      "area": "Hero and closing photography",
+      "finding": "Official worship source has the real congregation indoors in daylight. It differs from the cinematic, golden light mockup photographs.",
+      "action": "Use the official photograph when communicating actual community; do not claim exact photographic match to references."
+    },
+    {
+      "area": "Campus photographs",
+      "finding": "The official campus arts contain people and community scenes, not exterior building photographs.",
+      "action": "Each of the 14 campus images retains its own identity. Do not substitute the illustrated Andaraí façade for other campuses."
+    },
+    {
+      "area": "Campus list and schedules",
+      "finding": "Mockup campus names, counts and schedules differ from the source arts. The arts list 14 campus identities and several different worship times.",
+      "action": "Official data visible in the supplied arts is transcribed per asset; dates of validity are not supplied. Keep UI data centralized and do not infer missing events."
+    },
+    {
+      "area": "Apostles photo",
+      "finding": "The lower area of Apostolos.jpg is an overlaid testimonial and campus credit.",
+      "action": "Extracted y0–931 only; no generated or altered faces and no overlaid caption."
+    },
+    {
+      "area": "Prayer school",
+      "finding": "Source has an overlaid Escola de Oração / hoje às 20h title and bottom church credit.",
+      "action": "Extracted y440–1234. Photographic-only area remains and no temporary hoje message or time is baked into the asset."
+    },
+    {
+      "area": "UGroups",
+      "finding": "Ugroups.jpg is official branded campaign artwork rather than an unlettered photograph.",
+      "action": "Extracted the internal square artwork, preserving its real UGroups identity and removing the empty surrounding paper area."
+    },
+    {
+      "area": "Placeholder",
+      "finding": "Areasquenaopossuemfotos.jpg is official neutral imagery with hands holding serving cards. It does not identify a specific campus or person.",
+      "action": "Retained the entire photo and physical printed cards. Use only where no specific official image exists; do not label it as a campus façade."
+    }
+  ],
+  "limitations": [
+    "Portrait campus crops are about 410 pixels wide in the supplied arts. No upscaling was performed; avoid oversized, tightly cropped display.",
+    "Exact exterior photos for mockup-only campuses, and photographic campaign artwork for the mockup sermon series, were not included in this extraction.",
+    "Official source arts are undated. Transcription establishes supplied-source provenance, not a live schedule verification."
+  ],
+  "visualQA": {
+    "sourceContactSheet": "artifacts/global-refinement/official-source-inventory.png",
+    "finalContactSheet": "artifacts/global-refinement/official-assets-contact-sheet.png",
+    "allCampusPhotosOpenedAtFullResolution": true,
+    "allFinalAssetsViewed": true,
+    "noOutsideLetteringOrScheduleInCampusCrops": true,
+    "noUncertainCampusCrop": true
+  },
+  "inventory": [
+    {
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/Apostolos.jpg",
+      "width": 1080,
+      "height": 1350,
+      "used": true
+    },
+    {
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/Areasquenaopossuemfotos.jpg",
+      "width": 2667,
+      "height": 3336,
+      "used": true
+    },
+    {
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/escola de oração.jpg",
+      "width": 1080,
+      "height": 1350,
+      "used": true
+    },
+    {
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/headline igreja.jpg",
+      "width": 2048,
+      "height": 1364,
+      "used": true
+    },
+    {
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/Igrejas.jpg",
+      "width": 1080,
+      "height": 1350,
+      "used": true
+    },
+    {
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/Igrejas1.jpg",
+      "width": 1080,
+      "height": 1350,
+      "used": true
+    },
+    {
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/igrejas2.jpg",
+      "width": 1080,
+      "height": 1350,
+      "used": true
+    },
+    {
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/Igrejas3.jpg",
+      "width": 1080,
+      "height": 1350,
+      "used": true
+    },
+    {
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/igrejas4.jpg",
+      "width": 1080,
+      "height": 1350,
+      "used": true
+    },
+    {
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/igrejas5.jpg",
+      "width": 1080,
+      "height": 1350,
+      "used": true
+    },
+    {
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/igrejas6.jpg",
+      "width": 1080,
+      "height": 1350,
+      "used": true
+    },
+    {
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/Menbresia.jpg",
+      "width": 1080,
+      "height": 1350,
+      "used": false
+    },
+    {
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/Midweek.jpg",
+      "width": 1080,
+      "height": 1350,
+      "used": false
+    },
+    {
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/tem lugar para voce.jpg",
+      "width": 1080,
+      "height": 1350,
+      "used": false
+    },
+    {
+      "source": "C:/Users/victor.oliveira/Meus Projetos/imagens/Ugroups.jpg",
+      "width": 1080,
+      "height": 1350,
+      "used": true
+    }
+  ]
+}

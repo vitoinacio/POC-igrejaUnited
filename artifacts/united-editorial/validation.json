@@ -1,0 +1,2914 @@
+{
+  "base": "http://127.0.0.1:3002",
+  "checks": [
+    {
+      "label": "desktop has no horizontal overflow",
+      "pass": true
+    },
+    {
+      "label": "desktop document height within 1%",
+      "pass": true
+    },
+    {
+      "label": "desktop animation stops writing while idle",
+      "pass": true
+    },
+    {
+      "label": "desktop motion restores at scroll 0",
+      "pass": true
+    },
+    {
+      "label": "desktop hand moves independently from frame",
+      "pass": true
+    },
+    {
+      "label": "mobile has no horizontal overflow",
+      "pass": true
+    },
+    {
+      "label": "mobile document height within 1%",
+      "pass": true
+    },
+    {
+      "label": "mobile animation stops writing while idle",
+      "pass": true
+    },
+    {
+      "label": "mobile motion restores at scroll 0",
+      "pass": true
+    },
+    {
+      "label": "mobile hand moves independently from frame",
+      "pass": true
+    },
+    {
+      "label": "No overflow at 320",
+      "pass": true
+    },
+    {
+      "label": "Header fits at 320",
+      "pass": true
+    },
+    {
+      "label": "No overflow at 360",
+      "pass": true
+    },
+    {
+      "label": "Header fits at 360",
+      "pass": true
+    },
+    {
+      "label": "No overflow at 375",
+      "pass": true
+    },
+    {
+      "label": "Header fits at 375",
+      "pass": true
+    },
+    {
+      "label": "No overflow at 430",
+      "pass": true
+    },
+    {
+      "label": "Header fits at 430",
+      "pass": true
+    },
+    {
+      "label": "No overflow at 740",
+      "pass": true
+    },
+    {
+      "label": "Header fits at 740",
+      "pass": true
+    },
+    {
+      "label": "No overflow at 741",
+      "pass": true
+    },
+    {
+      "label": "Header fits at 741",
+      "pass": true
+    },
+    {
+      "label": "No overflow at 768",
+      "pass": true
+    },
+    {
+      "label": "Header fits at 768",
+      "pass": true
+    },
+    {
+      "label": "No overflow at 1000",
+      "pass": true
+    },
+    {
+      "label": "Header fits at 1000",
+      "pass": true
+    },
+    {
+      "label": "No overflow at 1001",
+      "pass": true
+    },
+    {
+      "label": "Header fits at 1001",
+      "pass": true
+    },
+    {
+      "label": "No overflow at 1024",
+      "pass": true
+    },
+    {
+      "label": "Header fits at 1024",
+      "pass": true
+    },
+    {
+      "label": "No overflow at 1280",
+      "pass": true
+    },
+    {
+      "label": "Header fits at 1280",
+      "pass": true
+    },
+    {
+      "label": "No overflow at 1600",
+      "pass": true
+    },
+    {
+      "label": "Header fits at 1600",
+      "pass": true
+    },
+    {
+      "label": "No overflow at 1920",
+      "pass": true
+    },
+    {
+      "label": "Header fits at 1920",
+      "pass": true
+    },
+    {
+      "label": "Desktop dropdown opens",
+      "pass": true
+    },
+    {
+      "label": "Dropdown closes with Escape",
+      "pass": true
+    },
+    {
+      "label": "Dropdown closes outside",
+      "pass": true
+    },
+    {
+      "label": "Dropdown navigates",
+      "pass": true
+    },
+    {
+      "label": "UGroups filters use AND and show empty state",
+      "pass": true
+    },
+    {
+      "label": "UGroups reset restores six groups and three steps",
+      "pass": true
+    },
+    {
+      "label": "UGroups combined match",
+      "pass": true
+    },
+    {
+      "label": "UGroup details",
+      "pass": true
+    },
+    {
+      "label": "Dialog restores focus",
+      "pass": true
+    },
+    {
+      "label": "Unit search ignores accents",
+      "pass": true
+    },
+    {
+      "label": "Unit search empty state",
+      "pass": true
+    },
+    {
+      "label": "Unit search clear",
+      "pass": true
+    },
+    {
+      "label": "/ loads with one H1",
+      "pass": true
+    },
+    {
+      "label": "/ images loaded",
+      "pass": true
+    },
+    {
+      "label": "/ detail dialog opens",
+      "pass": true
+    },
+    {
+      "label": "/ close restores focus",
+      "pass": true
+    },
+    {
+      "label": "/sobre-nos loads with one H1",
+      "pass": true
+    },
+    {
+      "label": "/sobre-nos images loaded",
+      "pass": true
+    },
+    {
+      "label": "/unidades loads with one H1",
+      "pass": true
+    },
+    {
+      "label": "/unidades images loaded",
+      "pass": true
+    },
+    {
+      "label": "/unidades detail dialog opens",
+      "pass": true
+    },
+    {
+      "label": "/unidades close restores focus",
+      "pass": true
+    },
+    {
+      "label": "/ugroups loads with one H1",
+      "pass": true
+    },
+    {
+      "label": "/ugroups images loaded",
+      "pass": true
+    },
+    {
+      "label": "/ugroups detail dialog opens",
+      "pass": true
+    },
+    {
+      "label": "/ugroups close restores focus",
+      "pass": true
+    },
+    {
+      "label": "/escolas loads with one H1",
+      "pass": true
+    },
+    {
+      "label": "/escolas images loaded",
+      "pass": true
+    },
+    {
+      "label": "/escolas detail dialog opens",
+      "pass": true
+    },
+    {
+      "label": "/escolas close restores focus",
+      "pass": true
+    },
+    {
+      "label": "/voluntariado loads with one H1",
+      "pass": true
+    },
+    {
+      "label": "/voluntariado images loaded",
+      "pass": true
+    },
+    {
+      "label": "/voluntariado detail dialog opens",
+      "pass": true
+    },
+    {
+      "label": "/voluntariado close restores focus",
+      "pass": true
+    },
+    {
+      "label": "/eventos loads with one H1",
+      "pass": true
+    },
+    {
+      "label": "/eventos images loaded",
+      "pass": true
+    },
+    {
+      "label": "/eventos detail dialog opens",
+      "pass": true
+    },
+    {
+      "label": "/eventos close restores focus",
+      "pass": true
+    },
+    {
+      "label": "Valid calendar /calendar/domingo.ics",
+      "pass": true
+    },
+    {
+      "label": "Valid calendar /calendar/quarta.ics",
+      "pass": true
+    },
+    {
+      "label": "Valid calendar /calendar/quinta.ics",
+      "pass": true
+    },
+    {
+      "label": "Mobile menu opens",
+      "pass": true
+    },
+    {
+      "label": "Mobile menu closes on navigation",
+      "pass": true
+    },
+    {
+      "label": "Browser back and forward",
+      "pass": true
+    },
+    {
+      "label": "Explore scrolls to history",
+      "pass": true
+    },
+    {
+      "label": "Motion preference toggle",
+      "pass": true
+    },
+    {
+      "label": "Reduced motion resets hand transform",
+      "pass": true
+    },
+    {
+      "label": "Motion preference persists after reload",
+      "pass": true
+    },
+    {
+      "label": "System reduced motion honored",
+      "pass": true
+    },
+    {
+      "label": "No browser runtime errors",
+      "pass": true
+    }
+  ],
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "viewportHeight": 900,
+      "height": 1838,
+      "boxes": {
+        ".nav": {
+          "x": 154.796875,
+          "y": 15.109375,
+          "w": 1130.390625,
+          "h": 56.875,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 513.359375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero-copy": {
+          "x": 106.546875,
+          "y": 103.671875,
+          "w": 676.796875,
+          "h": 347.078125,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story": {
+          "x": 0,
+          "y": 504.734375,
+          "w": 1440,
+          "h": 316.796875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-copy": {
+          "x": 732.3125,
+          "y": 504.734375,
+          "w": 480.734375,
+          "h": 265.8125,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-art": {
+          "x": 103.671875,
+          "y": 487.98321533203125,
+          "w": 591.671875,
+          "h": 304.125,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey": {
+          "x": 0,
+          "y": 820.53125,
+          "w": 1440,
+          "h": 276.46875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey-cards": {
+          "x": 349.34375,
+          "y": 832.96875,
+          "w": 1047.46875,
+          "h": 251.578125,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-agenda": {
+          "x": 0,
+          "y": 1097,
+          "w": 1440,
+          "h": 231.828125,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-event-list": {
+          "x": 802.5625,
+          "y": 1123.6875,
+          "w": 533.765625,
+          "h": 170.53125,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-units": {
+          "x": 0,
+          "y": 1328.828125,
+          "w": 1440,
+          "h": 223.1875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-feature": {
+          "x": 381,
+          "y": 1346.359375,
+          "w": 567.015625,
+          "h": 180.21875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-unit-list": {
+          "x": 966.5,
+          "y": 1337.453125,
+          "w": 369.828125,
+          "h": 198.046875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-closing": {
+          "x": 0,
+          "y": 1552.015625,
+          "w": 1440,
+          "h": 197.265625,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".footer": {
+          "x": 0,
+          "y": 1749.28125,
+          "w": 1440,
+          "h": 88.828125,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        }
+      }
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "viewportHeight": 844,
+      "height": 1957,
+      "boxes": {
+        ".nav": {
+          "x": 19.5,
+          "y": 12,
+          "w": 351,
+          "h": 52,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 432,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero-copy": {
+          "x": 23.390625,
+          "y": 89,
+          "w": 327.59375,
+          "h": 303.234375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story": {
+          "x": 0,
+          "y": 430,
+          "w": 390,
+          "h": 318.375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-copy": {
+          "x": 23.390625,
+          "y": 437,
+          "w": 181.890625,
+          "h": 279.375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-art": {
+          "x": 215.5625,
+          "y": 436.26025390625,
+          "w": 151.015625,
+          "h": 212,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey": {
+          "x": 0,
+          "y": 746.375,
+          "w": 390,
+          "h": 372.1875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey-cards": {
+          "x": 0,
+          "y": 770.5625,
+          "w": 390,
+          "h": 348,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-agenda": {
+          "x": 0,
+          "y": 1118.5625,
+          "w": 390,
+          "h": 220.03125,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-event-list": {
+          "x": 151.828125,
+          "y": 1155.5625,
+          "w": 215.5625,
+          "h": 169.03125,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-units": {
+          "x": 0,
+          "y": 1338.59375,
+          "w": 390,
+          "h": 271.796875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-feature": {
+          "x": 11.6875,
+          "y": 1365.78125,
+          "w": 366.625,
+          "h": 115,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-unit-list": {
+          "x": 11.6875,
+          "y": 1487.78125,
+          "w": 366.625,
+          "h": 94.609375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-closing": {
+          "x": 0,
+          "y": 1610.390625,
+          "w": 390,
+          "h": 182,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".footer": {
+          "x": 0,
+          "y": 1792.390625,
+          "w": 390,
+          "h": 164.4375,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        }
+      }
+    },
+    {
+      "width": 320,
+      "viewportHeight": 720,
+      "height": 1996,
+      "boxes": {
+        ".nav": {
+          "x": 16,
+          "y": 12,
+          "w": 288,
+          "h": 52,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero": {
+          "x": 0,
+          "y": 0,
+          "w": 320,
+          "h": 430,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero-copy": {
+          "x": 19.1875,
+          "y": 87,
+          "w": 268.796875,
+          "h": 293.390625,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story": {
+          "x": 0,
+          "y": 428,
+          "w": 320,
+          "h": 328.59375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-copy": {
+          "x": 16,
+          "y": 435,
+          "w": 158.390625,
+          "h": 289.59375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-art": {
+          "x": 183.015625,
+          "y": 434.2103576660156,
+          "w": 120.953125,
+          "h": 211.99996948242188,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey": {
+          "x": 0,
+          "y": 754.59375,
+          "w": 320,
+          "h": 372.1875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey-cards": {
+          "x": 0,
+          "y": 778.78125,
+          "w": 320,
+          "h": 348,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-agenda": {
+          "x": 0,
+          "y": 1126.78125,
+          "w": 320,
+          "h": 228.640625,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-event-list": {
+          "x": 112.578125,
+          "y": 1163.78125,
+          "w": 188.875,
+          "h": 177.640625,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-units": {
+          "x": 0,
+          "y": 1355.421875,
+          "w": 320,
+          "h": 280.40625,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-feature": {
+          "x": 9.59375,
+          "y": 1382.609375,
+          "w": 300.8125,
+          "h": 115,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-unit-list": {
+          "x": 9.59375,
+          "y": 1504.609375,
+          "w": 300.8125,
+          "h": 103.21875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-closing": {
+          "x": 0,
+          "y": 1635.828125,
+          "w": 320,
+          "h": 182,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".footer": {
+          "x": 0,
+          "y": 1817.828125,
+          "w": 320,
+          "h": 178.234375,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        }
+      }
+    },
+    {
+      "width": 360,
+      "viewportHeight": 800,
+      "height": 1944,
+      "boxes": {
+        ".nav": {
+          "x": 18,
+          "y": 12,
+          "w": 324,
+          "h": 52,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero": {
+          "x": 0,
+          "y": 0,
+          "w": 360,
+          "h": 430,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero-copy": {
+          "x": 21.59375,
+          "y": 87,
+          "w": 302.390625,
+          "h": 293.390625,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story": {
+          "x": 0,
+          "y": 428,
+          "w": 360,
+          "h": 312.515625,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-copy": {
+          "x": 18,
+          "y": 435,
+          "w": 178.1875,
+          "h": 273.515625,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-art": {
+          "x": 205.90625,
+          "y": 434.3896789550781,
+          "w": 136.078125,
+          "h": 211.99996948242188,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey": {
+          "x": 0,
+          "y": 738.515625,
+          "w": 360,
+          "h": 372.1875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey-cards": {
+          "x": 0,
+          "y": 762.703125,
+          "w": 360,
+          "h": 348,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-agenda": {
+          "x": 0,
+          "y": 1110.703125,
+          "w": 360,
+          "h": 216.84375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-event-list": {
+          "x": 125.15625,
+          "y": 1147.703125,
+          "w": 213.96875,
+          "h": 165.84375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-units": {
+          "x": 0,
+          "y": 1327.546875,
+          "w": 360,
+          "h": 269.796875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-feature": {
+          "x": 10.796875,
+          "y": 1354.734375,
+          "w": 338.40625,
+          "h": 115,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-unit-list": {
+          "x": 10.796875,
+          "y": 1476.734375,
+          "w": 338.40625,
+          "h": 92.609375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-closing": {
+          "x": 0,
+          "y": 1597.34375,
+          "w": 360,
+          "h": 182,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".footer": {
+          "x": 0,
+          "y": 1779.34375,
+          "w": 360,
+          "h": 164.4375,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        }
+      }
+    },
+    {
+      "width": 375,
+      "viewportHeight": 812,
+      "height": 1969,
+      "boxes": {
+        ".nav": {
+          "x": 18.75,
+          "y": 12,
+          "w": 337.5,
+          "h": 52,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero": {
+          "x": 0,
+          "y": 0,
+          "w": 375,
+          "h": 432,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero-copy": {
+          "x": 22.5,
+          "y": 89,
+          "w": 315,
+          "h": 303.234375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story": {
+          "x": 0,
+          "y": 430,
+          "w": 375,
+          "h": 318.375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-copy": {
+          "x": 22.5,
+          "y": 437,
+          "w": 174.890625,
+          "h": 279.375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-art": {
+          "x": 207.28125,
+          "y": 436.37420654296875,
+          "w": 145.1875,
+          "h": 212,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey": {
+          "x": 0,
+          "y": 746.375,
+          "w": 375,
+          "h": 372.1875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey-cards": {
+          "x": 0,
+          "y": 770.5625,
+          "w": 375,
+          "h": 348,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-agenda": {
+          "x": 0,
+          "y": 1118.5625,
+          "w": 375,
+          "h": 231.828125,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-event-list": {
+          "x": 146.453125,
+          "y": 1155.5625,
+          "w": 206.796875,
+          "h": 180.828125,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-units": {
+          "x": 0,
+          "y": 1350.390625,
+          "w": 375,
+          "h": 271.796875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-feature": {
+          "x": 11.25,
+          "y": 1377.578125,
+          "w": 352.5,
+          "h": 115,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-unit-list": {
+          "x": 11.25,
+          "y": 1499.578125,
+          "w": 352.5,
+          "h": 94.609375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-closing": {
+          "x": 0,
+          "y": 1622.1875,
+          "w": 375,
+          "h": 182,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".footer": {
+          "x": 0,
+          "y": 1804.1875,
+          "w": 375,
+          "h": 164.4375,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        }
+      }
+    },
+    {
+      "width": 430,
+      "viewportHeight": 932,
+      "height": 1926,
+      "boxes": {
+        ".nav": {
+          "x": 21.5,
+          "y": 12,
+          "w": 387,
+          "h": 52,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero": {
+          "x": 0,
+          "y": 0,
+          "w": 430,
+          "h": 432,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero-copy": {
+          "x": 25.796875,
+          "y": 89,
+          "w": 361.1875,
+          "h": 303.234375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story": {
+          "x": 0,
+          "y": 430,
+          "w": 430,
+          "h": 287.71875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-copy": {
+          "x": 25.796875,
+          "y": 437,
+          "w": 200.546875,
+          "h": 248.71875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-art": {
+          "x": 237.6875,
+          "y": 435.5464782714844,
+          "w": 166.484375,
+          "h": 212.00003051757812,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey": {
+          "x": 0,
+          "y": 715.71875,
+          "w": 430,
+          "h": 372.1875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey-cards": {
+          "x": 0,
+          "y": 739.90625,
+          "w": 430,
+          "h": 348,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-agenda": {
+          "x": 0,
+          "y": 1087.90625,
+          "w": 430,
+          "h": 220.03125,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-event-list": {
+          "x": 166.171875,
+          "y": 1124.90625,
+          "w": 238.890625,
+          "h": 169.03125,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-units": {
+          "x": 0,
+          "y": 1307.9375,
+          "w": 430,
+          "h": 271.796875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-feature": {
+          "x": 12.890625,
+          "y": 1335.125,
+          "w": 404.21875,
+          "h": 115,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-unit-list": {
+          "x": 12.890625,
+          "y": 1457.125,
+          "w": 404.21875,
+          "h": 94.609375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-closing": {
+          "x": 0,
+          "y": 1579.734375,
+          "w": 430,
+          "h": 182,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".footer": {
+          "x": 0,
+          "y": 1761.734375,
+          "w": 430,
+          "h": 164.4375,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        }
+      }
+    },
+    {
+      "width": 740,
+      "viewportHeight": 900,
+      "height": 1859,
+      "boxes": {
+        ".nav": {
+          "x": 37,
+          "y": 12,
+          "w": 666,
+          "h": 52,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero": {
+          "x": 0,
+          "y": 0,
+          "w": 740,
+          "h": 432,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero-copy": {
+          "x": 44.390625,
+          "y": 89,
+          "w": 621.59375,
+          "h": 345.671875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story": {
+          "x": 0,
+          "y": 430,
+          "w": 740,
+          "h": 267.21875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-copy": {
+          "x": 44.390625,
+          "y": 437,
+          "w": 345.140625,
+          "h": 228.21875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-art": {
+          "x": 409.0625,
+          "y": 435.7545471191406,
+          "w": 286.53125,
+          "h": 211.99996948242188,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey": {
+          "x": 0,
+          "y": 695.21875,
+          "w": 740,
+          "h": 372.1875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey-cards": {
+          "x": 0,
+          "y": 719.40625,
+          "w": 740,
+          "h": 348,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-agenda": {
+          "x": 0,
+          "y": 1067.40625,
+          "w": 740,
+          "h": 189,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-event-list": {
+          "x": 277.328125,
+          "y": 1104.40625,
+          "w": 419.765625,
+          "h": 138,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-units": {
+          "x": 0,
+          "y": 1256.40625,
+          "w": 740,
+          "h": 264.1875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-feature": {
+          "x": 22.1875,
+          "y": 1283.59375,
+          "w": 695.625,
+          "h": 115,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-unit-list": {
+          "x": 22.1875,
+          "y": 1405.59375,
+          "w": 695.625,
+          "h": 87,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-closing": {
+          "x": 0,
+          "y": 1520.59375,
+          "w": 740,
+          "h": 182,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".footer": {
+          "x": 0,
+          "y": 1702.59375,
+          "w": 740,
+          "h": 155.9375,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        }
+      }
+    },
+    {
+      "width": 741,
+      "viewportHeight": 900,
+      "height": 1577,
+      "boxes": {
+        ".nav": {
+          "x": 37.046875,
+          "y": 7.765625,
+          "w": 666.890625,
+          "h": 52,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero": {
+          "x": 0,
+          "y": 0,
+          "w": 741,
+          "h": 390,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero-copy": {
+          "x": 54.828125,
+          "y": 91,
+          "w": 348.265625,
+          "h": 246.90625,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story": {
+          "x": 0,
+          "y": 385.5625,
+          "w": 741,
+          "h": 275,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-copy": {
+          "x": 377.15625,
+          "y": 385.5625,
+          "w": 260.078125,
+          "h": 222.265625,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-art": {
+          "x": 37.046875,
+          "y": 377.9913024902344,
+          "w": 320.109375,
+          "h": 264.0000305175781,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey": {
+          "x": 0,
+          "y": 659.5625,
+          "w": 741,
+          "h": 250,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey-cards": {
+          "x": 166.5625,
+          "y": 670.8125,
+          "w": 552.21875,
+          "h": 227.5,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-agenda": {
+          "x": 0,
+          "y": 909.5625,
+          "w": 741,
+          "h": 205,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-event-list": {
+          "x": 415.140625,
+          "y": 935.734375,
+          "w": 288.8125,
+          "h": 148.578125,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-units": {
+          "x": 0,
+          "y": 1114.5625,
+          "w": 741,
+          "h": 212,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-feature": {
+          "x": 187.09375,
+          "y": 1127.9375,
+          "w": 306.765625,
+          "h": 180.78125,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-unit-list": {
+          "x": 503.859375,
+          "y": 1142.546875,
+          "w": 200.09375,
+          "h": 151.5625,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-closing": {
+          "x": 0,
+          "y": 1326.5625,
+          "w": 741,
+          "h": 180,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".footer": {
+          "x": 0,
+          "y": 1506.5625,
+          "w": 741,
+          "h": 70.640625,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        }
+      }
+    },
+    {
+      "width": 768,
+      "viewportHeight": 1024,
+      "height": 1577,
+      "boxes": {
+        ".nav": {
+          "x": 38.40625,
+          "y": 8.0625,
+          "w": 691.1875,
+          "h": 52,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero": {
+          "x": 0,
+          "y": 0,
+          "w": 768,
+          "h": 390,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero-copy": {
+          "x": 56.828125,
+          "y": 91,
+          "w": 360.953125,
+          "h": 250.90625,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story": {
+          "x": 0,
+          "y": 385.40625,
+          "w": 768,
+          "h": 275,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-copy": {
+          "x": 390.90625,
+          "y": 385.40625,
+          "w": 269.5625,
+          "h": 222.828125,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-art": {
+          "x": 38.390625,
+          "y": 375.0619201660156,
+          "w": 331.78125,
+          "h": 263.9999694824219,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey": {
+          "x": 0,
+          "y": 659.40625,
+          "w": 768,
+          "h": 250,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey-cards": {
+          "x": 172.625,
+          "y": 670.65625,
+          "w": 572.34375,
+          "h": 227.5,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-agenda": {
+          "x": 0,
+          "y": 909.40625,
+          "w": 768,
+          "h": 205,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-event-list": {
+          "x": 430.265625,
+          "y": 935.5,
+          "w": 299.34375,
+          "h": 148.578125,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-units": {
+          "x": 0,
+          "y": 1114.40625,
+          "w": 768,
+          "h": 212,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-feature": {
+          "x": 193.890625,
+          "y": 1127.921875,
+          "w": 317.953125,
+          "h": 180.359375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-unit-list": {
+          "x": 522.203125,
+          "y": 1141.75,
+          "w": 207.40625,
+          "h": 152.703125,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-closing": {
+          "x": 0,
+          "y": 1326.40625,
+          "w": 768,
+          "h": 180,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".footer": {
+          "x": 0,
+          "y": 1506.40625,
+          "w": 768,
+          "h": 71.078125,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        }
+      }
+    },
+    {
+      "width": 1000,
+      "viewportHeight": 900,
+      "height": 1580,
+      "boxes": {
+        ".nav": {
+          "x": 50,
+          "y": 10.5,
+          "w": 900,
+          "h": 52,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero": {
+          "x": 0,
+          "y": 0,
+          "w": 1000,
+          "h": 390,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero-copy": {
+          "x": 74,
+          "y": 91,
+          "w": 470,
+          "h": 268.75,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story": {
+          "x": 0,
+          "y": 384,
+          "w": 1000,
+          "h": 275,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-copy": {
+          "x": 509,
+          "y": 384,
+          "w": 351,
+          "h": 212.34375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-art": {
+          "x": 50,
+          "y": 372.0912170410156,
+          "w": 432,
+          "h": 264.0000305175781,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey": {
+          "x": 0,
+          "y": 658,
+          "w": 1000,
+          "h": 250,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey-cards": {
+          "x": 224.78125,
+          "y": 669.25,
+          "w": 745.21875,
+          "h": 227.5,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-agenda": {
+          "x": 0,
+          "y": 908,
+          "w": 1000,
+          "h": 205,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-event-list": {
+          "x": 560.28125,
+          "y": 939.359375,
+          "w": 389.71875,
+          "h": 136.78125,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-units": {
+          "x": 0,
+          "y": 1113,
+          "w": 1000,
+          "h": 212,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-feature": {
+          "x": 252.5,
+          "y": 1127.734375,
+          "w": 414,
+          "h": 176.53125,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-unit-list": {
+          "x": 680,
+          "y": 1134.546875,
+          "w": 270,
+          "h": 162.890625,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-closing": {
+          "x": 0,
+          "y": 1325,
+          "w": 1000,
+          "h": 180,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".footer": {
+          "x": 0,
+          "y": 1505,
+          "w": 1000,
+          "h": 74.796875,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        }
+      }
+    },
+    {
+      "width": 1001,
+      "viewportHeight": 900,
+      "height": 1556,
+      "boxes": {
+        ".nav": {
+          "x": 107.609375,
+          "y": 10.5,
+          "w": 785.78125,
+          "h": 48,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero": {
+          "x": 0,
+          "y": 0,
+          "w": 1001,
+          "h": 410,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero-copy": {
+          "x": 74.0625,
+          "y": 72.0625,
+          "w": 470.46875,
+          "h": 265.046875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story": {
+          "x": 0,
+          "y": 404,
+          "w": 1001,
+          "h": 250,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-copy": {
+          "x": 509.0625,
+          "y": 404,
+          "w": 334.171875,
+          "h": 216,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-art": {
+          "x": 72.0625,
+          "y": 392.559814453125,
+          "w": 411.296875,
+          "h": 240,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey": {
+          "x": 0,
+          "y": 653,
+          "w": 1001,
+          "h": 235,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey-cards": {
+          "x": 242.84375,
+          "y": 663.578125,
+          "w": 728.140625,
+          "h": 213.84375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-agenda": {
+          "x": 0,
+          "y": 888,
+          "w": 1001,
+          "h": 213,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-event-list": {
+          "x": 557.890625,
+          "y": 923.171875,
+          "w": 371.046875,
+          "h": 137.15625,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-units": {
+          "x": 0,
+          "y": 1101,
+          "w": 1001,
+          "h": 200,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-feature": {
+          "x": 264.84375,
+          "y": 1115.1875,
+          "w": 394.15625,
+          "h": 165.609375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-unit-list": {
+          "x": 671.84375,
+          "y": 1116.546875,
+          "w": 257.09375,
+          "h": 162.890625,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-closing": {
+          "x": 0,
+          "y": 1301,
+          "w": 1001,
+          "h": 180,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".footer": {
+          "x": 0,
+          "y": 1481,
+          "w": 1001,
+          "h": 74.796875,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        }
+      }
+    },
+    {
+      "width": 1024,
+      "viewportHeight": 768,
+      "height": 1556,
+      "boxes": {
+        ".nav": {
+          "x": 110.078125,
+          "y": 10.75,
+          "w": 803.828125,
+          "h": 48,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero": {
+          "x": 0,
+          "y": 0,
+          "w": 1024,
+          "h": 410,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero-copy": {
+          "x": 75.765625,
+          "y": 73.71875,
+          "w": 481.265625,
+          "h": 266.109375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story": {
+          "x": 0,
+          "y": 403.859375,
+          "w": 1024,
+          "h": 250,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-copy": {
+          "x": 520.765625,
+          "y": 403.859375,
+          "w": 341.859375,
+          "h": 217.421875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-art": {
+          "x": 73.71875,
+          "y": 393.7988586425781,
+          "w": 420.75,
+          "h": 240.00003051757812,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey": {
+          "x": 0,
+          "y": 652.859375,
+          "w": 1024,
+          "h": 235,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey-cards": {
+          "x": 248.421875,
+          "y": 663.4375,
+          "w": 744.859375,
+          "h": 213.84375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-agenda": {
+          "x": 0,
+          "y": 887.859375,
+          "w": 1024,
+          "h": 213,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-event-list": {
+          "x": 570.703125,
+          "y": 922.5,
+          "w": 379.578125,
+          "h": 138.09375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-units": {
+          "x": 0,
+          "y": 1100.859375,
+          "w": 1024,
+          "h": 200,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-feature": {
+          "x": 270.9375,
+          "y": 1115.171875,
+          "w": 403.21875,
+          "h": 165.234375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-unit-list": {
+          "x": 687.296875,
+          "y": 1115.828125,
+          "w": 262.984375,
+          "h": 163.90625,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-closing": {
+          "x": 0,
+          "y": 1300.859375,
+          "w": 1024,
+          "h": 180,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".footer": {
+          "x": 0,
+          "y": 1480.859375,
+          "w": 1024,
+          "h": 75.171875,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        }
+      }
+    },
+    {
+      "width": 1280,
+      "viewportHeight": 800,
+      "height": 1647,
+      "boxes": {
+        ".nav": {
+          "x": 137.59375,
+          "y": 13.4375,
+          "w": 1004.796875,
+          "h": 50.546875,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 456.3125,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero-copy": {
+          "x": 94.71875,
+          "y": 92.15625,
+          "w": 601.59375,
+          "h": 308.984375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story": {
+          "x": 0,
+          "y": 448.640625,
+          "w": 1280,
+          "h": 281.59375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-copy": {
+          "x": 650.9375,
+          "y": 448.640625,
+          "w": 427.3125,
+          "h": 240.390625,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-art": {
+          "x": 92.15625,
+          "y": 434.5300598144531,
+          "w": 525.921875,
+          "h": 270.3280944824219,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey": {
+          "x": 0,
+          "y": 729.234375,
+          "w": 1280,
+          "h": 245.75,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey-cards": {
+          "x": 310.53125,
+          "y": 740.296875,
+          "w": 931.078125,
+          "h": 223.625,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-agenda": {
+          "x": 0,
+          "y": 974.984375,
+          "w": 1280,
+          "h": 213,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-event-list": {
+          "x": 713.375,
+          "y": 999.53125,
+          "w": 474.46875,
+          "h": 156.84375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-units": {
+          "x": 0,
+          "y": 1187.984375,
+          "w": 1280,
+          "h": 200,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-feature": {
+          "x": 338.671875,
+          "y": 1203.6875,
+          "w": 504.015625,
+          "h": 162.359375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-unit-list": {
+          "x": 859.109375,
+          "y": 1195.65625,
+          "w": 328.734375,
+          "h": 178.421875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-closing": {
+          "x": 0,
+          "y": 1387.984375,
+          "w": 1280,
+          "h": 180,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".footer": {
+          "x": 0,
+          "y": 1567.984375,
+          "w": 1280,
+          "h": 79.265625,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        }
+      }
+    },
+    {
+      "width": 1600,
+      "viewportHeight": 900,
+      "height": 2042,
+      "boxes": {
+        ".nav": {
+          "x": 172,
+          "y": 16.796875,
+          "w": 1256,
+          "h": 63.1875,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero": {
+          "x": 0,
+          "y": 0,
+          "w": 1600,
+          "h": 570.390625,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero-copy": {
+          "x": 118.390625,
+          "y": 115.1875,
+          "w": 752,
+          "h": 385.640625,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story": {
+          "x": 0,
+          "y": 560.796875,
+          "w": 1600,
+          "h": 352,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-copy": {
+          "x": 813.671875,
+          "y": 560.796875,
+          "w": 534.140625,
+          "h": 292.34375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-art": {
+          "x": 115.1875,
+          "y": 540.8002319335938,
+          "w": 657.40625,
+          "h": 337.90631103515625,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey": {
+          "x": 0,
+          "y": 911.796875,
+          "w": 1600,
+          "h": 307.1875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey-cards": {
+          "x": 388.171875,
+          "y": 925.625,
+          "w": 1163.828125,
+          "h": 279.53125,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-agenda": {
+          "x": 0,
+          "y": 1218.984375,
+          "w": 1600,
+          "h": 257.59375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-event-list": {
+          "x": 891.734375,
+          "y": 1249.28125,
+          "w": 593.078125,
+          "h": 188.203125,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-units": {
+          "x": 0,
+          "y": 1476.578125,
+          "w": 1600,
+          "h": 248,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-feature": {
+          "x": 423.328125,
+          "y": 1496.03125,
+          "w": 630.015625,
+          "h": 199.484375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-unit-list": {
+          "x": 1073.875,
+          "y": 1486.375,
+          "w": 410.9375,
+          "h": 218.8125,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-closing": {
+          "x": 0,
+          "y": 1724.578125,
+          "w": 1600,
+          "h": 219.1875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".footer": {
+          "x": 0,
+          "y": 1943.765625,
+          "w": 1600,
+          "h": 98.59375,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        }
+      }
+    },
+    {
+      "width": 1920,
+      "viewportHeight": 1080,
+      "height": 2448,
+      "boxes": {
+        ".nav": {
+          "x": 210,
+          "y": 20.15625,
+          "w": 1500,
+          "h": 66,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero": {
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 684.46875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-hero-copy": {
+          "x": 142.078125,
+          "y": 138.234375,
+          "w": 902.390625,
+          "h": 433.765625,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story": {
+          "x": 0,
+          "y": 672.953125,
+          "w": 1920,
+          "h": 420,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-copy": {
+          "x": 976.421875,
+          "y": 672.953125,
+          "w": 640.96875,
+          "h": 278.1875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-story-art": {
+          "x": 138.234375,
+          "y": 647.6797485351562,
+          "w": 788.890625,
+          "h": 403.18743896484375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey": {
+          "x": 0,
+          "y": 1091.953125,
+          "w": 1920,
+          "h": 368.625,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-journey-cards": {
+          "x": 465.8125,
+          "y": 1108.546875,
+          "w": 1396.59375,
+          "h": 335.4375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-agenda": {
+          "x": 0,
+          "y": 1460.578125,
+          "w": 1920,
+          "h": 309.109375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-event-list": {
+          "x": 1070.078125,
+          "y": 1505.84375,
+          "w": 711.6875,
+          "h": 208.03125,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-units": {
+          "x": 0,
+          "y": 1769.6875,
+          "w": 1920,
+          "h": 297.59375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-feature": {
+          "x": 508.015625,
+          "y": 1793.046875,
+          "w": 756.015625,
+          "h": 239.359375,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-unit-list": {
+          "x": 1288.671875,
+          "y": 1791.984375,
+          "w": 493.09375,
+          "h": 241.46875,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".px-closing": {
+          "x": 0,
+          "y": 2067.28125,
+          "w": 1920,
+          "h": 263.03125,
+          "font": "Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        },
+        ".footer": {
+          "x": 0,
+          "y": 2330.3125,
+          "w": 1920,
+          "h": 118.109375,
+          "font": "Inter, Arial, sans-serif",
+          "size": "16px",
+          "lineHeight": "24px"
+        }
+      }
+    }
+  ],
+  "motion": {
+    "desktop": [
+      {
+        "scrollY": 0,
+        "variables": {
+          "hero-y": "0.00000px",
+          "hero-scale": "1.01500",
+          "copy-y": "0.00000px",
+          "frame-x": "0.00000px",
+          "frame-y": "0.00000px",
+          "frame-rot": "0.00000deg",
+          "hand-x": "0.00000px",
+          "hand-y": "17.00000px",
+          "hand-rot": "10.00000deg",
+          "hand-scale": "0.98000",
+          "draw": "0.16000",
+          "progress": "0.00000"
+        },
+        "frame": "matrix(1, 0, 0, 1, 0, 0)",
+        "hand": "matrix(0.965112, 0.170175, -0.170175, 0.965112, 0, 17)",
+        "bg": "matrix(1.05, 0, 0, 1.05, 0, 0)"
+      },
+      {
+        "scrollY": 50,
+        "variables": {
+          "hero-y": "2.99895px",
+          "hero-scale": "1.02287",
+          "copy-y": "1.12461px",
+          "frame-x": "-0.97418px",
+          "frame-y": "5.19563px",
+          "frame-rot": "-0.23813deg",
+          "hand-x": "0.64945px",
+          "hand-y": "15.15988px",
+          "hand-rot": "8.91758deg",
+          "hand-scale": "0.98487",
+          "draw": "0.04754",
+          "progress": "0.05330"
+        },
+        "frame": "matrix(0.999991, -0.00415614, 0.00415614, 0.999991, -0.97418, 5.19563)",
+        "hand": "matrix(0.972965, 0.152668, -0.152668, 0.972965, 0.64945, 15.1599)",
+        "bg": "matrix(1.05866, 0, 0, 1.05866, 0, 1.03133)"
+      },
+      {
+        "scrollY": 100,
+        "variables": {
+          "hero-y": "5.99790px",
+          "hero-scale": "1.03074",
+          "copy-y": "2.24921px",
+          "frame-x": "-1.70082px",
+          "frame-y": "9.07106px",
+          "frame-rot": "-0.41576deg",
+          "hand-x": "1.13388px",
+          "hand-y": "13.78733px",
+          "hand-rot": "8.11020deg",
+          "hand-scale": "0.98850",
+          "draw": "0.00000",
+          "progress": "0.10661"
+        },
+        "frame": "matrix(0.999974, -0.00725632, 0.00725632, 0.999974, -1.70082, 9.07106)",
+        "hand": "matrix(0.978614, 0.139455, -0.139455, 0.978614, 1.13388, 13.7873)",
+        "bg": "matrix(1.06512, 0, 0, 1.06512, 0, 1.81158)"
+      },
+      {
+        "scrollY": 150,
+        "variables": {
+          "hero-y": "8.99685px",
+          "hero-scale": "1.03862",
+          "copy-y": "3.37382px",
+          "frame-x": "-3.37638px",
+          "frame-y": "18.00737px",
+          "frame-rot": "-0.82534deg",
+          "hand-x": "2.25092px",
+          "hand-y": "10.62239px",
+          "hand-rot": "6.24847deg",
+          "hand-scale": "0.99688",
+          "draw": "0.00000",
+          "progress": "0.15991"
+        },
+        "frame": "matrix(0.999896, -0.0144044, 0.0144044, 0.999896, -3.37638, 18.0074)",
+        "hand": "matrix(0.990958, 0.108501, -0.108501, 0.990958, 2.25092, 10.6224)",
+        "bg": "matrix(1.08001, 0, 0, 1.08001, 0, 3.64652)"
+      },
+      {
+        "scrollY": 230,
+        "variables": {
+          "hero-y": "13.79517px",
+          "hero-scale": "1.05121",
+          "copy-y": "5.17319px",
+          "frame-x": "-7.39432px",
+          "frame-y": "39.43636px",
+          "frame-rot": "-1.80750deg",
+          "hand-x": "4.92954px",
+          "hand-y": "3.03296px",
+          "hand-rot": "1.78409deg",
+          "hand-scale": "1.01697",
+          "draw": "0.00000",
+          "progress": "0.24520"
+        },
+        "frame": "matrix(0.999502, -0.0315416, 0.0315416, 0.999502, -7.39432, 39.4364)",
+        "hand": "matrix(1.01648, 0.0316615, -0.0316615, 1.01648, 4.92954, 3.03296)",
+        "bg": "matrix(1.11573, 0, 0, 1.11573, 0, 8.25006)"
+      },
+      {
+        "scrollY": 300,
+        "variables": {
+          "hero-y": "17.99370px",
+          "hero-scale": "1.06223",
+          "copy-y": "6.74764px",
+          "frame-x": "-8.36768px",
+          "frame-y": "44.62763px",
+          "frame-rot": "-2.04543deg",
+          "hand-x": "5.57845px",
+          "hand-y": "1.19438px",
+          "hand-rot": "0.70258deg",
+          "hand-scale": "1.02184",
+          "draw": "0.00000",
+          "progress": "0.31983"
+        },
+        "frame": "matrix(0.999363, -0.0356919, 0.0356919, 0.999363, -8.36768, 44.6276)",
+        "hand": "matrix(1.02176, 0.0125298, -0.0125298, 1.02176, 5.57845, 1.19438)",
+        "bg": "matrix(1.12438, 0, 0, 1.12438, 0, 9.40845)"
+      },
+      {
+        "scrollY": 400,
+        "variables": {
+          "hero-y": "23.99160px",
+          "hero-scale": "1.07798",
+          "copy-y": "8.99685px",
+          "frame-x": "-9.00000px",
+          "frame-y": "47.99999px",
+          "frame-rot": "-2.20000deg",
+          "hand-x": "6.00000px",
+          "hand-y": "0.00000px",
+          "hand-rot": "0.00000deg",
+          "hand-scale": "1.02500",
+          "draw": "0.00000",
+          "progress": "0.42644"
+        },
+        "frame": "matrix(0.999263, -0.0383878, 0.0383878, 0.999263, -9, 48)",
+        "hand": "matrix(1.025, 0, 0, 1.025, 6, 0)",
+        "bg": "matrix(1.13, 0, 0, 1.13, 0, 10.17)"
+      },
+      {
+        "scrollY": 0,
+        "variables": {
+          "hero-y": "0.00000px",
+          "hero-scale": "1.01500",
+          "copy-y": "0.00000px",
+          "frame-x": "0.00000px",
+          "frame-y": "0.00000px",
+          "frame-rot": "0.00000deg",
+          "hand-x": "0.00000px",
+          "hand-y": "17.00000px",
+          "hand-rot": "10.00000deg",
+          "hand-scale": "0.98000",
+          "draw": "0.16000",
+          "progress": "0.00000"
+        },
+        "frame": "matrix(1, 0, 0, 1, 0, 0)",
+        "hand": "matrix(0.965112, 0.170175, -0.170175, 0.965112, 0, 17)",
+        "bg": "matrix(1.05, 0, 0, 1.05, 0, 0)"
+      }
+    ],
+    "mobile": [
+      {
+        "scrollY": 0,
+        "variables": {
+          "hero-y": "0.00000px",
+          "hero-scale": "1.01500",
+          "copy-y": "0.00000px",
+          "frame-x": "0.00000px",
+          "frame-y": "0.00000px",
+          "frame-rot": "0.00000deg",
+          "hand-x": "0.00000px",
+          "hand-y": "10.71000px",
+          "hand-rot": "10.00000deg",
+          "hand-scale": "0.98000",
+          "draw": "0.16000",
+          "progress": "0.00000"
+        },
+        "frame": "matrix(1, 0, 0, 1, 0, 0)",
+        "hand": "matrix(0.965112, 0.170175, -0.170175, 0.965112, 0, 10.71)",
+        "bg": "matrix(1.05, 0, 0, 1.05, 0, 0)"
+      },
+      {
+        "scrollY": 50,
+        "variables": {
+          "hero-y": "2.24359px",
+          "hero-scale": "1.02435",
+          "copy-y": "0.84135px",
+          "frame-x": "-0.76657px",
+          "frame-y": "4.08837px",
+          "frame-rot": "-0.29743deg",
+          "hand-x": "0.51105px",
+          "hand-y": "9.26204px",
+          "hand-rot": "8.64803deg",
+          "hand-scale": "0.98608",
+          "draw": "0.02645",
+          "progress": "0.04492"
+        },
+        "frame": "matrix(0.999987, -0.00519111, 0.00519111, 0.999987, -0.76657, 4.08837)",
+        "hand": "matrix(0.974869, 0.148271, -0.148271, 0.974869, 0.51105, 9.26204)",
+        "bg": "matrix(1.06082, 0, 0, 1.06082, 0, 1.29078)"
+      },
+      {
+        "scrollY": 100,
+        "variables": {
+          "hero-y": "4.48718px",
+          "hero-scale": "1.03370",
+          "copy-y": "1.68269px",
+          "frame-x": "-1.33219px",
+          "frame-y": "7.10504px",
+          "frame-rot": "-0.51690deg",
+          "hand-x": "0.88813px",
+          "hand-y": "8.19363px",
+          "hand-rot": "7.65045deg",
+          "hand-scale": "0.99057",
+          "draw": "0.00000",
+          "progress": "0.08985"
+        },
+        "frame": "matrix(0.999959, -0.00902148, 0.00902148, 0.999959, -1.33219, 7.10504)",
+        "hand": "matrix(0.981753, 0.131874, -0.131874, 0.981753, 0.88813, 8.19363)",
+        "bg": "matrix(1.0688, 0, 0, 1.0688, 0, 2.26007)"
+      },
+      {
+        "scrollY": 150,
+        "variables": {
+          "hero-y": "6.73077px",
+          "hero-scale": "1.04304",
+          "copy-y": "2.52404px",
+          "frame-x": "-3.05224px",
+          "frame-y": "16.27863px",
+          "frame-rot": "-1.18429deg",
+          "hand-x": "2.03483px",
+          "hand-y": "4.94465px",
+          "hand-rot": "4.61685deg",
+          "hand-scale": "1.00422",
+          "draw": "0.00000",
+          "progress": "0.13477"
+        },
+        "frame": "matrix(0.999786, -0.0206683, 0.0206683, 0.999786, -3.05224, 16.2786)",
+        "hand": "matrix(1.00096, 0.0808317, -0.0808317, 1.00096, 2.03483, 4.94465)",
+        "bg": "matrix(1.09307, 0, 0, 1.09307, 0, 5.29574)"
+      },
+      {
+        "scrollY": 230,
+        "variables": {
+          "hero-y": "10.32051px",
+          "hero-scale": "1.05800",
+          "copy-y": "3.87019px",
+          "frame-x": "-5.21649px",
+          "frame-y": "27.82127px",
+          "frame-rot": "-2.02403deg",
+          "hand-x": "3.47766px",
+          "hand-y": "0.85663px",
+          "hand-rot": "0.79985deg",
+          "hand-scale": "1.02140",
+          "draw": "0.00000",
+          "progress": "0.20665"
+        },
+        "frame": "matrix(0.999376, -0.0353186, 0.0353186, 0.999376, -5.21649, 27.8213)",
+        "hand": "matrix(1.0213, 0.0142583, -0.0142583, 1.0213, 3.47766, 0.85663)",
+        "bg": "matrix(1.1236, 0, 0, 1.1236, 0, 9.30357)"
+      },
+      {
+        "scrollY": 300,
+        "variables": {
+          "hero-y": "13.46154px",
+          "hero-scale": "1.07109",
+          "copy-y": "5.04808px",
+          "frame-x": "-5.54665px",
+          "frame-y": "29.58215px",
+          "frame-rot": "-2.15214deg",
+          "hand-x": "3.69777px",
+          "hand-y": "0.23299px",
+          "hand-rot": "0.21754deg",
+          "hand-scale": "1.02402",
+          "draw": "0.00000",
+          "progress": "0.26954"
+        },
+        "frame": "matrix(0.999295, -0.0375531, 0.0375531, 0.999295, -5.54665, 29.5821)",
+        "hand": "matrix(1.02401, 0.00388798, -0.00388798, 1.02401, 3.69777, 0.23299)",
+        "bg": "matrix(1.12826, 0, 0, 1.12826, 0, 9.93344)"
+      },
+      {
+        "scrollY": 337,
+        "variables": {
+          "hero-y": "15.12000px",
+          "hero-scale": "1.07800",
+          "copy-y": "5.67000px",
+          "frame-x": "-5.67000px",
+          "frame-y": "30.24000px",
+          "frame-rot": "-2.20000deg",
+          "hand-x": "3.78000px",
+          "hand-y": "0.00000px",
+          "hand-rot": "0.00000deg",
+          "hand-scale": "1.02500",
+          "draw": "0.00000",
+          "progress": "0.30279"
+        },
+        "frame": "matrix(0.999263, -0.0383878, 0.0383878, 0.999263, -5.67, 30.24)",
+        "hand": "matrix(1.025, 0, 0, 1.025, 3.78, 0)",
+        "bg": "matrix(1.13, 0, 0, 1.13, 0, 10.17)"
+      },
+      {
+        "scrollY": 0,
+        "variables": {
+          "hero-y": "0.00000px",
+          "hero-scale": "1.01500",
+          "copy-y": "0.00000px",
+          "frame-x": "0.00000px",
+          "frame-y": "0.00000px",
+          "frame-rot": "0.00000deg",
+          "hand-x": "0.00000px",
+          "hand-y": "10.71000px",
+          "hand-rot": "10.00000deg",
+          "hand-scale": "0.98000",
+          "draw": "0.16000",
+          "progress": "0.00000"
+        },
+        "frame": "matrix(1, 0, 0, 1, 0, 0)",
+        "hand": "matrix(0.965112, 0.170175, -0.170175, 0.965112, 0, 10.71)",
+        "bg": "matrix(1.05, 0, 0, 1.05, 0, 0)"
+      }
+    ],
+    "reduced": "matrix(1, 0, 0, 1, 0, 0)"
+  },
+  "errors": [],
+  "comparisons": {
+    "desktop": {
+      "width": 1440,
+      "height": 1838,
+      "referenceHeight": 1838,
+      "actualHeight": 1838,
+      "differingPixels": 431580,
+      "differencePercent": 16.306220529561116,
+      "threshold": 0.1,
+      "includeAA": false,
+      "heightNormalization": "Bottom padding only; no scaling or excluded regions"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 1964,
+      "referenceHeight": 1964,
+      "actualHeight": 1957,
+      "differingPixels": 173001,
+      "differencePercent": 22.5861663794454,
+      "threshold": 0.1,
+      "includeAA": false,
+      "heightNormalization": "Bottom padding only; no scaling or excluded regions"
+    }
+  },
+  "fonts": {
+    "desktop": {
+      ".px-title-line>span": [
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 13
+        }
+      ],
+      ".px-hero h1 em": [
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-ItalicMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        }
+      ],
+      ".px-hero-copy>p:not(.px-eyebrow)": [
+        {
+          "familyName": "Arial",
+          "postScriptName": "ArialMT",
+          "isCustomFont": false,
+          "glyphCount": 87
+        }
+      ],
+      ".desktop-nav": [
+        {
+          "familyName": "Arial",
+          "postScriptName": "Arial-BoldMT",
+          "isCustomFont": false,
+          "glyphCount": 23
+        }
+      ],
+      ".footer-meta": [
+        {
+          "familyName": "Arial",
+          "postScriptName": "ArialMT",
+          "isCustomFont": false,
+          "glyphCount": 59
+        }
+      ]
+    },
+    "mobile": {
+      ".px-title-line>span": [
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 13
+        }
+      ],
+      ".px-hero h1 em": [
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPS-ItalicMT",
+          "isCustomFont": false,
+          "glyphCount": 15
+        }
+      ],
+      ".px-hero-copy>p:not(.px-eyebrow)": [
+        {
+          "familyName": "Arial",
+          "postScriptName": "ArialMT",
+          "isCustomFont": false,
+          "glyphCount": 86
+        }
+      ],
+      ".desktop-nav": [],
+      ".footer-meta": [
+        {
+          "familyName": "Arial",
+          "postScriptName": "ArialMT",
+          "isCustomFont": false,
+          "glyphCount": 59
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,65 @@
+name: "Desenvolvimento de Componente"
+description: "Spec do componente → implementação → review. Ideal para componentes de design system ou reutilizáveis."
+version: "2.0.0"
+
+steps:
+  - id: 01-gate-integridade
+    name: "Verificação de Integridade"
+    execution: checkpoint
+    gate: GATE-0
+    file: pipeline/steps/01-gate-integridade.md
+
+  - id: cd-01b-ui-discovery
+    name: "Descoberta de Padrões de UI"
+    agent: ursula-ui
+    execution: inline
+    model_tier: powerful
+    file: ../../core/shared-steps/pattern-discovery.md
+    depends_on: [01-gate-integridade]
+
+  - id: cd-02-spec
+    name: "Spec do Componente"
+    agent: ursula-ui
+    execution: subagent
+    model_tier: powerful
+    file: pipeline/steps/cd-02-spec.md
+    depends_on: [cd-01b-ui-discovery]
+    output_files:
+      - component-spec.md
+    veto_conditions:
+      - "Spec sem todos os estados (default, hover, focus, disabled)"
+      - "Sem especificação de acessibilidade"
+      - "Token, cor ou tamanho que não existe no design system do projeto"
+      - "Componente duplicando um existente do catálogo de reuso sem justificativa"
+
+  - id: cd-03-implementacao
+    name: "Implementação do Componente"
+    agent: rodrigo-react
+    execution: subagent
+    model_tier: powerful
+    file: pipeline/steps/04-implementacao.md
+    depends_on: [cd-02-spec]
+    skills: [playwright-browser]
+    veto_conditions:
+      - "Tela entregue sem validação visual (browser ou revisão estrutural) ou sem o registro `Skills: playwright-browser — usada | indisponível: {motivo}`"
+      - "Componente sem todos os estados visuais implementados"
+      - "Props sem tipagem no padrão do projeto"
+      - "API/estrutura do componente diverge dos componentes irmãos do design system"
+      - "Sem acessibilidade (aria, keyboard)"
+      - "Alteração de frontend sem o Relatório de Qualidade Frontend (SEO, acessibilidade, performance, keywords, schema, social) ou com número de métrica sem medição"
+      - "Alteração de frontend sem verificar integridade visual (texto quebrando layout, scroll desnecessário, container quebrado, texto escapando de container/botão, desalinhamento) em vários viewports e com texto de pior caso"
+    on_reject: cd-03-implementacao
+
+  - id: cd-04-review
+    name: "Review do Componente"
+    agent: renata-revisao-fe
+    execution: inline
+    model_tier: powerful
+    needs_history: true
+    file: pipeline/steps/05-review.md
+    depends_on: [cd-03-implementacao]
+    output_files:
+      - review-notes.md
+    gate: GATE-5
+    veto_conditions:
+      - "Review sem verificar SEO, acessibilidade, performance e integridade visual (Camada 3) ou sem exigir o Relatório de Qualidade Frontend"

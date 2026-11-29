@@ -1,0 +1,334 @@
+[
+  {
+    "width": 1440,
+    "selector": ".nav",
+    "delta": {
+      "x": 0,
+      "w": 0,
+      "h": 0,
+      "y": 0
+    },
+    "within2px": true
+  },
+  {
+    "width": 1440,
+    "selector": ".px-hero",
+    "delta": {
+      "x": 0,
+      "w": 0,
+      "h": 0,
+      "y": 0
+    },
+    "within2px": true
+  },
+  {
+    "width": 1440,
+    "selector": ".px-hero-copy",
+    "delta": {
+      "x": 0,
+      "w": 0,
+      "h": 0,
+      "y": 0
+    },
+    "within2px": true
+  },
+  {
+    "width": 1440,
+    "selector": ".px-worship",
+    "delta": {
+      "x": 0,
+      "w": 0,
+      "h": -0.156,
+      "y": -0.156
+    },
+    "within2px": true
+  },
+  {
+    "width": 1440,
+    "selector": ".px-closing",
+    "delta": {
+      "x": 0,
+      "w": 0,
+      "h": 0
+    },
+    "within2px": true
+  },
+  {
+    "width": 1440,
+    "selector": ".footer",
+    "delta": {
+      "x": 0,
+      "w": 0,
+      "h": 12.172
+    },
+    "within2px": false,
+    "note": "Readability refinements intentionally change footer height"
+  },
+  {
+    "width": 1440,
+    "region": "hero",
+    "differingPixelPercent": 0.87,
+    "threshold": 0.1
+  },
+  {
+    "width": 1440,
+    "region": "header",
+    "differingPixelPercent": 0,
+    "threshold": 0.1
+  },
+  {
+    "width": 1440,
+    "region": "closing",
+    "differingPixelPercent": 0.829,
+    "threshold": 0.1
+  },
+  {
+    "width": 390,
+    "selector": ".nav",
+    "delta": {
+      "x": 0,
+      "w": 0,
+      "h": 0,
+      "y": 0
+    },
+    "within2px": true
+  },
+  {
+    "width": 390,
+    "selector": ".px-hero",
+    "delta": {
+      "x": 0,
+      "w": 0,
+      "h": 0,
+      "y": 0
+    },
+    "within2px": true
+  },
+  {
+    "width": 390,
+    "selector": ".px-hero-copy",
+    "delta": {
+      "x": 0,
+      "w": 0,
+      "h": 0,
+      "y": 0
+    },
+    "within2px": true
+  },
+  {
+    "width": 390,
+    "selector": ".px-worship",
+    "delta": {
+      "x": 0,
+      "w": 0,
+      "h": 0,
+      "y": 0
+    },
+    "within2px": true
+  },
+  {
+    "width": 390,
+    "selector": ".px-closing",
+    "delta": {
+      "x": 0,
+      "w": 0,
+      "h": 0
+    },
+    "within2px": true
+  },
+  {
+    "width": 390,
+    "selector": ".footer",
+    "delta": {
+      "x": 0,
+      "w": 0,
+      "h": 61.313
+    },
+    "within2px": false,
+    "note": "Readability refinements intentionally change footer height"
+  },
+  {
+    "width": 390,
+    "region": "hero",
+    "differingPixelPercent": 0,
+    "threshold": 0.1
+  },
+  {
+    "width": 390,
+    "region": "header",
+    "differingPixelPercent": 0,
+    "threshold": 0.1
+  },
+  {
+    "width": 390,
+    "region": "closing",
+    "differingPixelPercent": 0,
+    "threshold": 0.1
+  },
+  {
+    "width": 320,
+    "selector": ".nav",
+    "delta": {
+      "x": 0,
+      "w": 0,
+      "h": 0,
+      "y": 0
+    },
+    "within2px": true
+  },
+  {
+    "width": 320,
+    "selector": ".px-hero",
+    "delta": {
+      "x": 0,
+      "w": 0,
+      "h": 0,
+      "y": 0
+    },
+    "within2px": true
+  },
+  {
+    "width": 320,
+    "selector": ".px-hero-copy",
+    "delta": {
+      "x": 0,
+      "w": 0,
+      "h": 0,
+      "y": 0
+    },
+    "within2px": true
+  },
+  {
+    "width": 320,
+    "selector": ".px-worship",
+    "delta": {
+      "x": 0,
+      "w": 0,
+      "h": 0,
+      "y": 0
+    },
+    "within2px": true
+  },
+  {
+    "width": 320,
+    "selector": ".px-closing",
+    "delta": {
+      "x": 0,
+      "w": 0,
+      "h": 0
+    },
+    "within2px": true
+  },
+  {
+    "width": 320,
+    "selector": ".footer",
+    "delta": {
+      "x": 0,
+      "w": 0,
+      "h": 84.203
+    },
+    "within2px": false,
+    "note": "Readability refinements intentionally change footer height"
+  },
+  {
+    "width": 320,
+    "region": "hero",
+    "differingPixelPercent": 0,
+    "threshold": 0.1
+  },
+  {
+    "width": 320,
+    "region": "header",
+    "differingPixelPercent": 0,
+    "threshold": 0.1
+  },
+  {
+    "width": 320,
+    "region": "closing",
+    "differingPixelPercent": 2.438,
+    "threshold": 0.1
+  },
+  {
+    "width": 768,
+    "selector": ".nav",
+    "delta": {
+      "x": 0,
+      "w": 0,
+      "h": 0,
+      "y": 0
+    },
+    "within2px": true
+  },
+  {
+    "width": 768,
+    "selector": ".px-hero",
+    "delta": {
+      "x": 0,
+      "w": 0,
+      "h": 0,
+      "y": 0
+    },
+    "within2px": true
+  },
+  {
+    "width": 768,
+    "selector": ".px-hero-copy",
+    "delta": {
+      "x": 0,
+      "w": 0,
+      "h": 0,
+      "y": 0
+    },
+    "within2px": true
+  },
+  {
+    "width": 768,
+    "selector": ".px-worship",
+    "delta": {
+      "x": 0,
+      "w": 0,
+      "h": 0,
+      "y": 0
+    },
+    "within2px": true
+  },
+  {
+    "width": 768,
+    "selector": ".px-closing",
+    "delta": {
+      "x": 0,
+      "w": 0,
+      "h": 0
+    },
+    "within2px": true
+  },
+  {
+    "width": 768,
+    "selector": ".footer",
+    "delta": {
+      "x": 0,
+      "w": 0,
+      "h": 29.922
+    },
+    "within2px": false,
+    "note": "Readability refinements intentionally change footer height"
+  },
+  {
+    "width": 768,
+    "region": "hero",
+    "differingPixelPercent": 0.498,
+    "threshold": 0.1
+  },
+  {
+    "width": 768,
+    "region": "header",
+    "differingPixelPercent": 0,
+    "threshold": 0.1
+  },
+  {
+    "width": 768,
+    "region": "closing",
+    "differingPixelPercent": 2.13,
+    "threshold": 0.1
+  }
+]

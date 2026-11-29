@@ -1,0 +1,1201 @@
+[
+  {
+    "name": "/ 320 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/ 320 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/ 320 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/sobre-nos 320 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/sobre-nos 320 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/sobre-nos 320 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/unidades 320 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/unidades 320 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/unidades 320 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/ugroups 320 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/ugroups 320 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/ugroups 320 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/escolas 320 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/escolas 320 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/escolas 320 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/eventos 320 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/eventos 320 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/eventos 320 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/voluntariado 320 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/voluntariado 320 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/voluntariado 320 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/ 360 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/ 360 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/ 360 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/sobre-nos 360 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/sobre-nos 360 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/sobre-nos 360 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/unidades 360 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/unidades 360 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/unidades 360 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/ugroups 360 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/ugroups 360 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/ugroups 360 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/escolas 360 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/escolas 360 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/escolas 360 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/eventos 360 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/eventos 360 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/eventos 360 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/voluntariado 360 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/voluntariado 360 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/voluntariado 360 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/ 375 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/ 375 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/ 375 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/sobre-nos 375 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/sobre-nos 375 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/sobre-nos 375 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/unidades 375 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/unidades 375 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/unidades 375 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/ugroups 375 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/ugroups 375 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/ugroups 375 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/escolas 375 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/escolas 375 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/escolas 375 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/eventos 375 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/eventos 375 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/eventos 375 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/voluntariado 375 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/voluntariado 375 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/voluntariado 375 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/ 390 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/ 390 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/ 390 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/sobre-nos 390 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/sobre-nos 390 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/sobre-nos 390 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/unidades 390 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/unidades 390 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/unidades 390 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/ugroups 390 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/ugroups 390 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/ugroups 390 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/escolas 390 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/escolas 390 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/escolas 390 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/eventos 390 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/eventos 390 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/eventos 390 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/voluntariado 390 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/voluntariado 390 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/voluntariado 390 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/ 430 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/ 430 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/ 430 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/sobre-nos 430 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/sobre-nos 430 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/sobre-nos 430 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/unidades 430 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/unidades 430 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/unidades 430 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/ugroups 430 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/ugroups 430 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/ugroups 430 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/escolas 430 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/escolas 430 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/escolas 430 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/eventos 430 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/eventos 430 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/eventos 430 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/voluntariado 430 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/voluntariado 430 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/voluntariado 430 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/ 768 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/ 768 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/ 768 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/sobre-nos 768 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/sobre-nos 768 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/sobre-nos 768 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/unidades 768 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/unidades 768 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/unidades 768 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/ugroups 768 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/ugroups 768 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/ugroups 768 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/escolas 768 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/escolas 768 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/escolas 768 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/eventos 768 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/eventos 768 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/eventos 768 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/voluntariado 768 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/voluntariado 768 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/voluntariado 768 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/ 1024 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/ 1024 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/ 1024 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/sobre-nos 1024 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/sobre-nos 1024 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/sobre-nos 1024 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/unidades 1024 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/unidades 1024 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/unidades 1024 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/ugroups 1024 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/ugroups 1024 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/ugroups 1024 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/escolas 1024 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/escolas 1024 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/escolas 1024 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/eventos 1024 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/eventos 1024 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/eventos 1024 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/voluntariado 1024 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/voluntariado 1024 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/voluntariado 1024 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/ 1280 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/ 1280 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/ 1280 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/sobre-nos 1280 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/sobre-nos 1280 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/sobre-nos 1280 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/unidades 1280 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/unidades 1280 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/unidades 1280 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/ugroups 1280 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/ugroups 1280 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/ugroups 1280 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/escolas 1280 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/escolas 1280 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/escolas 1280 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/eventos 1280 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/eventos 1280 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/eventos 1280 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/voluntariado 1280 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/voluntariado 1280 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/voluntariado 1280 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/ 1432 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/ 1432 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/ 1432 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/sobre-nos 1432 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/sobre-nos 1432 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/sobre-nos 1432 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/unidades 1432 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/unidades 1432 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/unidades 1432 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/ugroups 1432 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/ugroups 1432 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/ugroups 1432 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/escolas 1432 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/escolas 1432 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/escolas 1432 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/eventos 1432 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/eventos 1432 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/eventos 1432 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/voluntariado 1432 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/voluntariado 1432 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/voluntariado 1432 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/ 1440 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/ 1440 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/ 1440 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/sobre-nos 1440 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/sobre-nos 1440 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/sobre-nos 1440 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/unidades 1440 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/unidades 1440 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/unidades 1440 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/ugroups 1440 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/ugroups 1440 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/ugroups 1440 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/escolas 1440 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/escolas 1440 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/escolas 1440 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/eventos 1440 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/eventos 1440 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/eventos 1440 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/voluntariado 1440 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/voluntariado 1440 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/voluntariado 1440 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/ 1920 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/ 1920 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/ 1920 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/sobre-nos 1920 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/sobre-nos 1920 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/sobre-nos 1920 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/unidades 1920 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/unidades 1920 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/unidades 1920 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/ugroups 1920 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/ugroups 1920 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/ugroups 1920 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/escolas 1920 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/escolas 1920 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/escolas 1920 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/eventos 1920 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/eventos 1920 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/eventos 1920 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "/voluntariado 1920 no page overflow",
+    "pass": true
+  },
+  {
+    "name": "/voluntariado 1920 semantic hero",
+    "pass": true,
+    "details": []
+  },
+  {
+    "name": "/voluntariado 1920 navigation breakpoint",
+    "pass": true
+  },
+  {
+    "name": "Campus change updates URL and clears dependent agenda filter",
+    "pass": true
+  },
+  {
+    "name": "Campus change preserves scroll",
+    "pass": true
+  },
+  {
+    "name": "No stale name after rapid campus changes",
+    "pass": true
+  },
+  {
+    "name": "Rapid selection finishes consistently",
+    "pass": true
+  },
+  {
+    "name": "Campus picker traps focus",
+    "pass": true
+  },
+  {
+    "name": "Portugal local weekly program",
+    "pass": true
+  },
+  {
+    "name": "Explicit campus survives internal navigation",
+    "pass": true
+  },
+  {
+    "name": "No pending POC groups are exposed",
+    "pass": true
+  },
+  {
+    "name": "Campus change resets UGroup profile",
+    "pass": true
+  },
+  {
+    "name": "Zero series renders no fake carousel controls",
+    "pass": true
+  },
+  {
+    "name": "Unit search finds accented-normalized local record",
+    "pass": true
+  },
+  {
+    "name": "Unit empty search omits misleading featured campus",
+    "pass": true
+  },
+  {
+    "name": "Unit clear restores full supplied directory",
+    "pass": true
+  },
+  {
+    "name": "Sede dialog hides conflicting address and directions",
+    "pass": true
+  },
+  {
+    "name": "Dialog has valid campus links",
+    "pass": true
+  },
+  {
+    "name": "Detail dialog focus stays inside",
+    "pass": true
+  },
+  {
+    "name": "Dialog returns focus to trigger",
+    "pass": true
+  },
+  {
+    "name": "Invalid campus produces clear fallback notice",
+    "pass": true
+  },
+  {
+    "name": "School trail is PP, EU, EDM exactly",
+    "pass": true
+  },
+  {
+    "name": "Prayer service stays outside school trail",
+    "pass": true
+  },
+  {
+    "name": "School FAQ expands real answer",
+    "pass": true
+  },
+  {
+    "name": "No unverified calendar exports linked",
+    "pass": true
+  },
+  {
+    "name": "School availability uses selected campus",
+    "pass": true
+  },
+  {
+    "name": "Home desktop has five visible paths",
+    "pass": true
+  },
+  {
+    "name": "Home desktop omits separate units strip",
+    "pass": true
+  },
+  {
+    "name": "Home motion cue 0",
+    "pass": true,
+    "details": {
+      "handY": 17,
+      "handRot": 10,
+      "frameY": 0
+    }
+  },
+  {
+    "name": "Home motion cue 0.22",
+    "pass": true,
+    "details": {
+      "handY": 13.94,
+      "handRot": 8.2,
+      "frameY": 8.64
+    }
+  },
+  {
+    "name": "Home motion cue 0.68",
+    "pass": true,
+    "details": {
+      "handY": 1.36001,
+      "handRot": 0.80001,
+      "frameY": 44.15997
+    }
+  },
+  {
+    "name": "Home motion cue 1",
+    "pass": true,
+    "details": {
+      "handY": 0,
+      "handRot": 0,
+      "frameY": 47.99999
+    }
+  },
+  {
+    "name": "Home motion cue 0",
+    "pass": true,
+    "details": {
+      "handY": 17,
+      "handRot": 10,
+      "frameY": 0
+    }
+  },
+  {
+    "name": "Home motion settles without ongoing DOM writes",
+    "pass": true
+  },
+  {
+    "name": "Reduced motion resets hand and frame",
+    "pass": true
+  },
+  {
+    "name": "Reduced motion preference persists",
+    "pass": true
+  },
+  {
+    "name": "Home mobile shows units strip",
+    "pass": true
+  },
+  {
+    "name": "Home mobile rail allows every card",
+    "pass": true
+  },
+  {
+    "name": "Keyboard reaches last mobile path",
+    "pass": true
+  },
+  {
+    "name": "Mobile menu has all destinations",
+    "pass": true
+  },
+  {
+    "name": "Mobile menu restores focus",
+    "pass": true
+  },
+  {
+    "name": "Pechincha Tuesday visible as generic weekly program",
+    "pass": true
+  },
+  {
+    "name": "Mobile detail fits bottom sheet",
+    "pass": true
+  },
+  {
+    "name": "Server HTML shows requested campus before JS",
+    "pass": true
+  },
+  {
+    "name": "System reduced-motion is respected",
+    "pass": true
+  },
+  {
+    "name": "No browser runtime errors",
+    "pass": true,
+    "details": []
+  }
+]

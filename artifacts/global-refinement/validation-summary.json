@@ -1,0 +1,56 @@
+{
+  "generatedAt": "2026-11-29T01:11:54.393Z",
+  "checks": [
+    {
+      "name": "domain",
+      "file": "domain-results.json",
+      "passed": 14,
+      "total": 14,
+      "failures": []
+    },
+    {
+      "name": "series-render",
+      "file": "series-render-results.json",
+      "passed": 3,
+      "total": 3,
+      "failures": []
+    },
+    {
+      "name": "browser",
+      "file": "browser-results.json",
+      "passed": 274,
+      "total": 274,
+      "failures": []
+    },
+    {
+      "name": "motion",
+      "file": "motion-results.json",
+      "passed": 41,
+      "total": 41,
+      "failures": []
+    },
+    {
+      "name": "post-review",
+      "file": "post-review-results.json",
+      "passed": 22,
+      "total": 22,
+      "failures": []
+    },
+    {
+      "name": "unit-wave",
+      "file": "unit-wave-results.json",
+      "passed": 7,
+      "total": 7,
+      "failures": []
+    }
+  ],
+  "passed": 361,
+  "total": 361,
+  "consoleMessages": [],
+  "contrastPairs": 5,
+  "afterCaptures": 28,
+  "beforeCaptures": 16,
+  "build": "passed",
+  "lint": "passed (project script = tsc --noEmit)",
+  "typecheck": "passed"
+}

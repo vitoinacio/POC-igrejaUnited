@@ -1,0 +1,58 @@
+[
+  {
+    "name": "14 source artworks and one preserved pending POC campus",
+    "pass": true
+  },
+  {
+    "name": "Six POC groups stay pending and never publish",
+    "pass": true
+  },
+  {
+    "name": "No invented series, events or school offerings",
+    "pass": true
+  },
+  {
+    "name": "Conflicting Sede address hidden; no public map input",
+    "pass": true
+  },
+  {
+    "name": "Portugal uses Lisbon and Sunday 10h",
+    "pass": true
+  },
+  {
+    "name": "Pechincha Tuesday 10h remains generic weekly gathering",
+    "pass": true
+  },
+  {
+    "name": "Prayer service confirmed Tuesday without campus or hour claim",
+    "pass": true
+  },
+  {
+    "name": "Campus URLs retain existing query and hash",
+    "pass": true
+  },
+  {
+    "name": "Unknown campus has no implicit cross-campus query fallback",
+    "pass": true
+  },
+  {
+    "name": "Search normalizes accents and case",
+    "pass": true
+  },
+  {
+    "name": "Publication guards isolate campus and pending group records",
+    "pass": true
+  },
+  {
+    "name": "Series zero / one / many preserve local records and hide archive",
+    "pass": true
+  },
+  {
+    "name": "Events exclude past, missing date, invalid date, pending and other campus",
+    "pass": true
+  },
+  {
+    "name": "Calendar formatting respects campus timezone across midnight",
+    "pass": true
+  }
+]

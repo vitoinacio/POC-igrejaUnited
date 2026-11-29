@@ -1,0 +1,321 @@
+{
+  "date": "2026-11-27",
+  "scope": "Redesign local da Home, Header e Footer públicos da Igreja United",
+  "status": "Implementado; validação visual parcial",
+  "checks": {
+    "lint": "passou: npm.cmd run lint",
+    "typecheck": "passou: npm.cmd run typecheck",
+    "build": "passou: npm.cmd run build, com rede para carregar Geist",
+    "routes": [
+      {
+        "route": "/",
+        "status": 200,
+        "h1": 1,
+        "title": "Igreja United",
+        "description": "Alcançar, construir e empoderar vidas através da palavra transformadora de Jesus Cristo.",
+        "hasPublicNavigation": true
+      },
+      {
+        "route": "/sobre-nos",
+        "status": 200,
+        "h1": 1,
+        "title": "Sobre nós | Igreja United",
+        "description": "Alcançar, construir e empoderar vidas através da palavra transformadora de Jesus Cristo.",
+        "hasPublicNavigation": true
+      },
+      {
+        "route": "/unidades",
+        "status": 200,
+        "h1": 1,
+        "title": "Unidades | Igreja United",
+        "description": "Alcançar, construir e empoderar vidas através da palavra transformadora de Jesus Cristo.",
+        "hasPublicNavigation": true
+      },
+      {
+        "route": "/ugroups",
+        "status": 200,
+        "h1": 1,
+        "title": "UGroups | Igreja United",
+        "description": "Alcançar, construir e empoderar vidas através da palavra transformadora de Jesus Cristo.",
+        "hasPublicNavigation": true
+      },
+      {
+        "route": "/escolas",
+        "status": 200,
+        "h1": 1,
+        "title": "Escolas | Igreja United",
+        "description": "Alcançar, construir e empoderar vidas através da palavra transformadora de Jesus Cristo.",
+        "hasPublicNavigation": true
+      },
+      {
+        "route": "/voluntariado",
+        "status": 200,
+        "h1": 1,
+        "title": "Voluntariado | Igreja United",
+        "description": "Alcançar, construir e empoderar vidas através da palavra transformadora de Jesus Cristo.",
+        "hasPublicNavigation": true
+      },
+      {
+        "route": "/eventos",
+        "status": 200,
+        "h1": 1,
+        "title": "Eventos | Igreja United",
+        "description": "Alcançar, construir e empoderar vidas através da palavra transformadora de Jesus Cristo.",
+        "hasPublicNavigation": true
+      },
+      {
+        "route": "/login",
+        "status": 200,
+        "h1": 0,
+        "title": "Igreja United",
+        "description": "Alcançar, construir e empoderar vidas através da palavra transformadora de Jesus Cristo.",
+        "hasPublicNavigation": false
+      },
+      {
+        "route": "/dashboard",
+        "status": 200,
+        "h1": 1,
+        "title": "Dashboard | Igreja United",
+        "description": "Alcançar, construir e empoderar vidas através da palavra transformadora de Jesus Cristo.",
+        "hasPublicNavigation": false
+      }
+    ]
+  },
+  "layout": {
+    "method": "Edge DevTools via Computer Use; medidas reais de DOM no console",
+    "viewports": [
+      {
+        "width": 320,
+        "horizontalOverflow": false,
+        "h1Count": 1,
+        "escapedElements": []
+      },
+      {
+        "width": 360,
+        "horizontalOverflow": false,
+        "h1Count": 1,
+        "escapedElements": []
+      },
+      {
+        "width": 375,
+        "horizontalOverflow": false,
+        "h1Count": 1,
+        "escapedElements": []
+      },
+      {
+        "width": 390,
+        "horizontalOverflow": false,
+        "h1Count": 1,
+        "escapedElements": []
+      },
+      {
+        "width": 430,
+        "horizontalOverflow": false,
+        "h1Count": 1,
+        "escapedElements": []
+      },
+      {
+        "width": 768,
+        "horizontalOverflow": false,
+        "h1Count": 1,
+        "escapedElements": []
+      },
+      {
+        "width": 1024,
+        "horizontalOverflow": false,
+        "h1Count": 1,
+        "escapedElements": []
+      },
+      {
+        "width": 1280,
+        "horizontalOverflow": false,
+        "h1Count": 1,
+        "escapedElements": []
+      },
+      {
+        "width": 1440,
+        "horizontalOverflow": false,
+        "h1Count": 1,
+        "escapedElements": []
+      },
+      {
+        "width": 1920,
+        "horizontalOverflow": false,
+        "h1Count": 1,
+        "escapedElements": []
+      }
+    ],
+    "visualComparison": "Parcial: Header, Hero, encontros, história e unidades observados; acabamento final de borda/CSS validado por build",
+    "extremeContent": "não testado",
+    "fullPageScreenshots": "Não concluídas: Computer Use encerrou a automação ao não conseguir confirmar a URL atual do Edge."
+  },
+  "accessibility": {
+    "implemented": [
+      "skip link",
+      "landmarks e hierarquia de títulos",
+      "foco visível",
+      "primitivas Base UI para popover e menu modal",
+      "alvos de toque confortáveis",
+      "prefers-reduced-motion",
+      "imagens com texto alternativo",
+      "cards sem controles interativos aninhados"
+    ],
+    "desktopDropdown": {
+      "clickOpen": true,
+      "keyboardOpen": true,
+      "escapeClose": true,
+      "focusRestoration": true
+    },
+    "mobileMenu": "implementado com Sheet; teste interativo pendente após encerramento do Computer Use",
+    "axe": "não medido",
+    "screenReader": "não testado",
+    "contrast": "revisão visual parcial; auditoria completa não realizada"
+  },
+  "performance": {
+    "LCP": "não medido — validar com Lighthouse/CrUX",
+    "INP": "não medido — validar com Lighthouse/CrUX",
+    "CLS": "não medido — validar com Lighthouse/CrUX",
+    "optimizations": [
+      "seis WebP distintos",
+      "next/image com sizes",
+      "prioridade somente no Hero",
+      "Home renderizada no servidor",
+      "sem novas dependências"
+    ]
+  },
+  "seo": {
+    "title": "preservado e verificado",
+    "description": "lema completo preservado e verificado",
+    "h1": "um na Home",
+    "canonical": "não configurado na base; domínio de produção não informado",
+    "robotsSitemap": "não configurados na base",
+    "rendering": "SSG confirmada no build"
+  },
+  "keywords": {
+    "primary": "Igreja United",
+    "secondary": [
+      "UGroups",
+      "unidades United",
+      "escolas bíblicas"
+    ],
+    "intent": "navegacional e informacional",
+    "evidence": "hipótese editorial do conteúdo; sem dados de Search Console"
+  },
+  "schema": {
+    "status": "não configurado na base; não adicionado neste escopo",
+    "validator": "não executado"
+  },
+  "social": {
+    "openGraph": "não configurado na base; não adicionado neste escopo",
+    "twitter": "não configurado na base",
+    "preview": "não validado",
+    "profiles": "Instagram e YouTube informativos; URLs oficiais não fornecidas"
+  },
+  "reuse": [
+    "Button",
+    "SectionHeading com props opcionais",
+    "Sheet",
+    "Popover do Base UI existente",
+    "next/image",
+    "lucide-react",
+    "schedules e navigation"
+  ],
+  "tokensAdded": [
+    "primary-hover",
+    "primary-dark",
+    "primary-light",
+    "shadow-gathering"
+  ],
+  "assets": [
+    {
+      "name": "hero-worship.webp",
+      "width": 1774,
+      "height": 887,
+      "kb": 111
+    },
+    {
+      "name": "church-story.webp",
+      "width": 1200,
+      "height": 600,
+      "kb": 60
+    },
+    {
+      "name": "ugroups-community.webp",
+      "width": 1000,
+      "height": 563,
+      "kb": 78
+    },
+    {
+      "name": "schools-bible.webp",
+      "width": 1000,
+      "height": 563,
+      "kb": 71
+    },
+    {
+      "name": "volunteering-team.webp",
+      "width": 1000,
+      "height": 563,
+      "kb": 66
+    },
+    {
+      "name": "united-andarai.webp",
+      "width": 900,
+      "height": 560,
+      "kb": 38
+    }
+  ],
+  "sourceFilesWritten": [
+    "src/constants/church.ts",
+    "src/components/site-brand/SiteBrand.tsx",
+    "src/components/site-brand/index.ts",
+    "src/components/social-links/SocialLinks.tsx",
+    "src/components/social-links/index.ts",
+    "src/components/site-header/participation-navigation.ts",
+    "src/components/site-header/viewmodels/use-site-header-viewmodel.ts",
+    "src/components/site-header/SiteHeader.tsx",
+    "src/components/site-header/DesktopNavigation.tsx",
+    "src/components/site-header/ParticipationDropdown.tsx",
+    "src/components/site-header/MobileNavigation.tsx",
+    "src/components/site-footer/SiteFooter.tsx",
+    "src/app/(public)/(site)/(home)/home.types.ts",
+    "src/app/(public)/(site)/(home)/home.data.ts",
+    "src/app/(public)/(site)/(home)/components/HomeHero.tsx",
+    "src/app/(public)/(site)/(home)/components/WeeklyGatherings.tsx",
+    "src/app/(public)/(site)/(home)/components/ChurchStory.tsx",
+    "src/app/(public)/(site)/(home)/components/NextStepsSection.tsx",
+    "src/app/(public)/(site)/(home)/components/ParticipationCard.tsx",
+    "src/app/(public)/(site)/(home)/components/UpcomingEventsSection.tsx",
+    "src/app/(public)/(site)/(home)/components/LocationsSection.tsx",
+    "src/app/(public)/(site)/(home)/components/FinalCtaSection.tsx",
+    "src/app/(public)/(site)/(home)/view/home-view.tsx",
+    "src/app/(public)/(site)/(home)/view/home.css",
+    "src/app/globals.css",
+    "src/app/(public)/(site)/layout.tsx",
+    "src/components/section-heading/SectionHeading.tsx",
+    "src/components/section-heading/section-heading.types.ts",
+    "src/constants/navigation.ts",
+    "public/icons/instagram.svg",
+    "public/icons/youtube.svg"
+  ],
+  "removedObsoleteFiles": [
+    "CommunitySection.tsx",
+    "GrowthJourneySection.tsx",
+    "ScriptureSection.tsx",
+    "StartHereSection.tsx",
+    "UnitedLifeSection.tsx",
+    "home.viewmodel.ts"
+  ],
+  "unchanged": [
+    "package.json",
+    "package-lock.json",
+    "next.config.mjs",
+    "tsconfig.json",
+    "conteúdo das páginas internas",
+    "login e área privada"
+  ],
+  "confirmationsNeeded": [
+    "fotografias oficiais da história e da fachada",
+    "URLs oficiais de Instagram e YouTube"
+  ],
+  "replaceImages": "Substituir os seis arquivos em public/images/home mantendo nomes e formatos, ou atualizar homeImages em home.data.ts. Quando as fotos de história e fachada forem oficiais, remover as respectivas legendas ilustrativas."
+}

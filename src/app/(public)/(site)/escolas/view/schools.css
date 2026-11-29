@@ -1,0 +1,595 @@
+.schools-hero .ed-hero-copy {
+  width: 70%;
+  max-width: 900px;
+}
+.schools-hero .ed-hero-shade {
+  background: linear-gradient(
+    90deg,
+    #102b31f0 0%,
+    #102b3199 42%,
+    transparent 75%
+  );
+}
+.school-mobile-intro {
+  display: none;
+}
+.school-trail {
+  display: grid;
+  grid-template-columns: 23% minmax(0, 1fr);
+  gap: 3%;
+  padding-top: 20px;
+  padding-bottom: 38px;
+}
+.school-trail-heading h2 {
+  font-size: clamp(29px, 2.6vw, 40px);
+}
+.school-trail-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 19px;
+  list-style: none;
+  min-width: 0;
+}
+.school-trail-cards > li {
+  position: relative;
+  min-width: 0;
+}
+.school-trail-cards > li:not(:last-child):after {
+  content: "→";
+  display: grid;
+  place-items: center;
+  position: absolute;
+  top: 40%;
+  z-index: 2;
+  border-radius: 50%;
+  background: #f5ecda;
+  color: #173c41;
+  box-shadow: 0 2px 7px #12363d22;
+  font:
+    20px/1 Arial,
+    sans-serif;
+  width: 27px;
+  height: 27px;
+  right: -22px;
+}
+.school-step {
+  height: 100%;
+}
+.school-card {
+  position: relative;
+  isolation: isolate;
+  display: block;
+  width: 100%;
+  height: 100%;
+  text-align: left;
+  background: #173c41;
+  color: #f5efe1;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  border: 1px solid #d5c8ad88;
+  min-height: 230px;
+}
+.school-card-photo {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+}
+.school-card-photo img {
+  object-fit: cover;
+  object-position: center;
+}
+.school-card:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(0deg, #0d2930f5, #0d29307a 65%, #0d293025);
+}
+.school-number {
+  display: block;
+  margin: 18px 22px 9px;
+  color: #d9b66d;
+  font:
+    italic 40px/1 "Times New Roman",
+    serif;
+  font-size: 34px;
+}
+.school-card-body {
+  display: grid;
+  gap: 12px;
+  padding: 0 22px 22px;
+}
+.school-card-body > [role="heading"] {
+  font:
+    italic clamp(27px, 2.6vw, 39px)/0.99 "Times New Roman",
+    serif;
+  font-size: clamp(27px, 2.25vw, 34px);
+}
+.school-card-body > span:last-child {
+  font-size: 14px;
+  line-height: 1.35;
+}
+.school-card:hover .school-card-photo img {
+  scale: 1.035;
+  transition: scale 400ms;
+}
+.school-trail-cards > li:nth-child(2) .school-card:before {
+  background: linear-gradient(0deg, #29291deb, #29291d33 85%);
+}
+.school-trail-note {
+  grid-column: 1/-1;
+  display: grid;
+  grid-template-columns: 1fr 23% auto;
+  gap: 25px;
+  align-items: center;
+  margin: 0 0 0 13%;
+  padding-top: 2px;
+}
+.school-trail-note p {
+  font-size: 13px;
+  margin: 0;
+}
+.school-trail-note strong {
+  display: block;
+  font-size: 15px;
+}
+.school-trail-note span {
+  display: block;
+  font-size: 12px;
+}
+.school-trail-note > p:nth-child(2) {
+  border-left: 1px solid #9da59288;
+  padding-left: 20px;
+}
+.school-trail-note .px-btn {
+  font-size: 12px;
+  min-height: 38px;
+}
+.school-prayer-banner {
+  min-height: 180px;
+}
+.school-prayer-banner .ed-invitation-inner {
+  display: block;
+  min-height: 130px;
+  max-width: 580px;
+}
+.school-prayer-banner h2 {
+  font-size: 39px;
+}
+.school-prayer-banner p {
+  margin: 10px 0;
+  max-width: 340px;
+}
+.school-prayer-banner .px-btn {
+  min-height: 38px;
+  font-size: 12px;
+}
+.school-benefits {
+  display: grid;
+  grid-template-columns: 27% repeat(3, minmax(0, 1fr));
+  gap: 3%;
+  align-items: center;
+  padding-top: 20px;
+  padding-bottom: 22px;
+}
+.school-benefits h2 {
+  font-size: 31px;
+}
+.school-benefits article {
+  position: relative;
+  border-left: 1px solid #b1b4a477;
+  padding-left: 56px;
+  min-height: 85px;
+}
+.school-benefits article svg {
+  position: absolute;
+  left: 18px;
+  top: 3px;
+}
+.school-benefits h3 {
+  font-size: 28px;
+}
+.school-benefits p {
+  font-size: 14px;
+  line-height: 1.35;
+}
+.school-faq {
+  display: grid;
+  grid-template-columns: 26% minmax(0, 1fr);
+  gap: 8%;
+  padding-top: 20px;
+  padding-bottom: 24px;
+  background-color: #f0eae0;
+}
+.school-faq > div:first-child {
+  border-right: 1px solid #89938477;
+  padding-right: 15px;
+}
+.school-faq h2 {
+  font-size: 35px;
+}
+.school-faq [data-slot="accordion-trigger"] {
+  font-size: 14px;
+  line-height: 1.35;
+  padding: 11px 8px;
+  gap: 10px;
+  text-align: left;
+}
+.school-faq [data-slot="accordion-content"] p {
+  font-size: 14px;
+  line-height: 1.45;
+  padding-inline: 8px;
+}
+.school-faq [data-slot="accordion-item"] {
+  border-color: #b4b6a777;
+}
+.school-availability {
+  display: grid;
+  grid-template-columns: 28% minmax(0, 1fr);
+  gap: 6%;
+  padding-top: 24px;
+  padding-bottom: 30px;
+}
+.school-availability h3 {
+  font-size: 27px;
+  margin: 12px 0;
+}
+.school-availability .ed-empty {
+  min-height: 150px;
+}
+@media (min-width: 741px) and (max-width: 1000px) {
+  .school-trail {
+    grid-template-columns: 1fr;
+  }
+  .school-trail-heading {
+    display: grid;
+    grid-template-columns: 45% 1fr;
+    gap: 0 4%;
+  }
+  .school-trail-heading .px-eyebrow {
+    grid-column: 1/-1;
+  }
+  .school-trail-cards {
+    gap: 15px;
+  }
+  .school-card-body {
+    padding: 0 15px 20px;
+  }
+  .school-card-body > [role="heading"] {
+    font-size: clamp(27px, 2.25vw, 34px);
+  }
+  .school-trail-note {
+    margin: 0;
+    grid-template-columns: 1fr auto;
+  }
+  .school-trail-note > p:nth-child(2) {
+    display: none;
+  }
+  .school-benefits {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .school-benefits > div {
+    grid-column: 1/-1;
+  }
+  .school-benefits article {
+    padding-left: 40px;
+  }
+  .school-benefits article svg {
+    left: 5px;
+  }
+  .school-availability {
+    grid-template-columns: 33% 1fr;
+    gap: 5%;
+  }
+}
+@media (max-width: 740px) {
+  .schools-hero .ed-hero-copy {
+    width: 100%;
+  }
+  .schools-hero .ed-hero-shade {
+    background: linear-gradient(90deg, #102b31ed 0%, #102b3177 70%, #102b3133);
+  }
+  .schools-hero .ed-hero-copy > p:not(.px-eyebrow) {
+    max-width: 195px;
+    font-size: 16px;
+  }
+  .school-mobile-intro {
+    display: grid;
+    grid-template-columns: 1fr 40%;
+    gap: 14px;
+    align-items: center;
+    padding-top: 16px;
+    padding-bottom: 30px;
+  }
+  .school-mobile-intro h2 {
+    font-size: 29px;
+  }
+  .school-intro-photo {
+    position: relative;
+    height: 190px;
+    overflow: hidden;
+    border-radius: 4px;
+  }
+  .school-intro-photo img {
+    object-fit: cover;
+    filter: grayscale(1);
+  }
+  .school-trail {
+    display: block;
+    padding-top: 22px;
+    padding-bottom: 32px;
+  }
+  .school-trail-heading h2 {
+    font-size: 31px;
+  }
+  .school-trail-heading p {
+    color: #414840;
+  }
+  .school-trail-heading > .px-eyebrow {
+    color: #414840;
+  }
+  .school-trail-cards {
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-columns: none;
+    grid-auto-columns: 172px;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    scrollbar-width: thin;
+    scroll-snap-type: x proximity;
+    gap: 15px;
+    margin: 18px -5px 18px;
+    padding: 4px 5px 14px;
+  }
+  .school-trail-cards > li {
+    scroll-snap-align: start;
+  }
+  .school-trail-cards > li:not(:last-child):after {
+    top: 120px;
+    background: #173c41;
+    color: #f5efe1;
+    border: 1px solid #caa66c;
+    width: 27px;
+    height: 27px;
+    right: -22px;
+  }
+  .school-card {
+    border: 1px solid #caa66c;
+    min-height: 335px;
+    display: flex;
+    flex-direction: column;
+    background: #f0eae0;
+    color: #1b201e;
+  }
+  .school-card-photo {
+    position: relative;
+    inset: auto;
+    display: block;
+    height: 127px;
+    width: 100%;
+    z-index: auto;
+    flex-shrink: 0;
+  }
+  .school-card:before {
+    display: none;
+  }
+  .school-number {
+    position: absolute;
+    top: 9px;
+    left: 10px;
+    margin: 0;
+    width: 31px;
+    height: 31px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #caa66c;
+    border-radius: 50%;
+    background: #0d2930cc;
+    font-size: 23px;
+    color: #eacb93;
+  }
+  .school-card-body {
+    padding: 13px 12px 16px;
+    gap: 10px;
+  }
+  .school-card-body > [role="heading"] {
+    font-size: 28px;
+    line-height: 0.98;
+  }
+  .school-card-body > span:last-child {
+    font-size: 14px;
+    line-height: 1.35;
+  }
+  .school-trail-note {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 0;
+    align-items: start;
+  }
+  .school-trail-note p {
+    font-size: 13px;
+    color: #414840;
+  }
+  .school-trail-note span {
+    font-size: 12px;
+    line-height: 1.4;
+    margin-top: 5px;
+  }
+  .school-trail-note > p:nth-child(2) {
+    border: 0;
+    padding: 0;
+  }
+  .school-trail-note .px-btn {
+    align-self: center;
+    min-height: 42px;
+    background: #12373e;
+    color: #faf9f5;
+  }
+  .school-prayer-banner {
+    min-height: 220px;
+  }
+  .school-prayer-banner h2 {
+    font-size: 31px;
+  }
+  .school-prayer-banner p {
+    font-size: 14px;
+    max-width: 235px;
+  }
+  .school-prayer-banner .ed-invitation-inner {
+    display: flex;
+    gap: 6px;
+  }
+  .school-benefits {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 9px;
+    align-items: start;
+    padding-top: 18px;
+  }
+  .school-benefits > div {
+    grid-column: 1/-1;
+  }
+  .school-benefits > div h2 {
+    display: none;
+  }
+  .school-benefits article {
+    padding: 0 7px;
+    text-align: center;
+    min-height: 0;
+  }
+  .school-benefits article:first-of-type {
+    border-left: 0;
+  }
+  .school-benefits article svg {
+    position: static;
+    margin: 0 auto 8px;
+    width: 26px;
+  }
+  .school-benefits h3 {
+    font-size: 23px;
+  }
+  .school-benefits p {
+    font-size: 14px;
+    line-height: 1.3;
+  }
+  .school-faq {
+    grid-template-columns: 1fr;
+    gap: 5px;
+    padding-top: 22px;
+  }
+  .school-faq > div:first-child {
+    border: 0;
+    padding: 0;
+  }
+  .school-faq > div:first-child p {
+    color: #414840;
+  }
+  .school-faq h2 {
+    font-size: 31px;
+  }
+  .school-faq h2 br {
+    display: none;
+  }
+  .school-faq [data-slot="accordion-trigger"] {
+    font-size: 14px;
+    min-height: 44px;
+    padding: 12px 0;
+  }
+  .school-faq [data-slot="accordion-content"] p {
+    font-size: 14px;
+    padding: 0;
+    color: #414840;
+  }
+  .school-availability {
+    grid-template-columns: 1fr;
+    gap: 7px;
+    padding-top: 24px;
+  }
+  .school-availability h3 {
+    font-size: 27px;
+  }
+}
+@media (max-width: 359px) {
+  .school-mobile-intro {
+    grid-template-columns: 1fr;
+  }
+  .school-intro-photo {
+    height: 160px;
+  }
+  .school-benefits {
+    grid-template-columns: 1fr;
+  }
+  .school-benefits article {
+    display: grid;
+    grid-template-columns: 30px 1fr;
+    gap: 0 12px;
+    text-align: left;
+    border-left: 0;
+    border-top: 1px solid #b1b4a477;
+    padding-top: 10px;
+  }
+  .school-benefits article svg {
+    grid-row: 1/3;
+    margin: 0;
+  }
+  .school-benefits article p {
+    font-size: 14px;
+  }
+}
+
+.school-faq [data-slot="accordion-trigger"] {
+  font-family: Arial, sans-serif;
+  font-weight: 600;
+  letter-spacing: normal;
+  min-height: 44px;
+}
+.school-faq [data-slot="accordion-trigger-icon"] {
+  color: inherit;
+}
+.school-faq [data-slot="accordion-content"] {
+  font-family: Arial, sans-serif;
+}
+
+.schools-hero .ed-hero-photo {
+  left: auto;
+  right: 0;
+  width: min(65%, 690px);
+  mask-image: linear-gradient(90deg, transparent, #000 32%);
+}
+.school-trail-note {
+  padding-bottom: 16px;
+}
+.school-prayer-banner .section-transition > img {
+  left: auto !important;
+  right: 0 !important;
+  width: min(65%, 650px) !important;
+  mask-image: linear-gradient(90deg, transparent, #000 30%);
+}
+.school-prayer-banner .ed-invitation-shade {
+  background: linear-gradient(
+    90deg,
+    #102d32,
+    #102d32c9 35%,
+    #102d3233 70%,
+    transparent
+  );
+}
+.school-faq [data-slot="accordion-trigger"] svg {
+  width: 16px;
+  height: 16px;
+}
+.school-faq [data-slot="accordion-content"] {
+  animation-duration: 220ms;
+}
+@media (max-width: 740px) {
+  .schools-hero .ed-hero-photo {
+    width: 85%;
+  }
+  .school-trail > .section-transition {
+    display: none;
+  }
+  .school-prayer-banner .section-transition > img {
+    width: 80% !important;
+  }
+}

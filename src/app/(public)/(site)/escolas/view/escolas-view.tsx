@@ -1,61 +1,76 @@
+import { SectionTransition } from "@/components/editorial/SectionTransition";
+import Image from "next/image";
 import { PageHero } from "@/components/page-hero";
-import { SectionHeading } from "@/components/section-heading";
-import { ImageCard } from "@/components/image-card";
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import { getSchoolsViewModel } from "../viewmodels/schools.viewmodel";
-
+import { Invitation } from "@/components/editorial/Invitation";
+import { SchoolTrail } from "../components/SchoolTrail";
+import { PrayerServiceBanner } from "../components/PrayerServiceBanner";
+import { SchoolBenefits } from "../components/SchoolBenefits";
+import { SchoolFaq } from "../components/SchoolFaq";
+import { SchoolAvailability } from "../components/SchoolAvailability";
+import "./schools.css";
 export function EscolasView() {
-  const { schools, schoolValues, faqItems } = getSchoolsViewModel();
   return (
-    <>
+    <div className="ed-page schools-view">
       <PageHero
-        eyebrow="Escolas United"
-        title="Cresça na fé"
-        description="Conhecimento que transforma. Relacionamentos que constroem. Uma vida que serve."
-        image="/images/hero-schools.jpg"
-        primary={{ label: "Conhecer as escolas", href: "#escolas" }}
+        eyebrow="ESCOLAS UNITED"
+        title={
+          <>
+            Formação para
+            <br />
+            <em>viver o propósito de Deus.</em>
+          </>
+        }
+        mobileTitle={<em>Escolas</em>}
+        description="Escolas e caminhos de aprendizado para conhecer, aprofundar e aplicar a Palavra na sua vida, na igreja e no mundo."
+        mobileDescription="Formação para viver o propósito de Deus."
+        image="/images/united-editorial/school.webp"
+        focalPoint="right bottom"
+        primary={{ href: "#trilha", label: "Inicie o caminho" }}
+        secondary={{ href: "#como-participar", label: "Como participar" }}
+        className="schools-hero"
       />
-      <section id="escolas" className="page-shell section-space">
-        <SectionHeading
-          eyebrow="Caminhos para uma vida plena"
-          title="Escolas que formam pessoas para viver o propósito de Deus."
-        />
-        <div className="grid gap-4 md:grid-cols-3">
-          {schools.map((school) => (
-            <ImageCard key={school.title} {...school} />
-          ))}
+      <section className="ed-band school-mobile-intro">
+        <SectionTransition />
+        <div>
+          <p className="px-eyebrow">SOBRE AS ESCOLAS</p>
+          <h2>
+            Caminhos de
+            <br />
+            <em>formação na United.</em>
+          </h2>
+          <p>
+            Escolas e formações para desenvolver sua fé, aprofundar o
+            conhecimento da Palavra e preparar você para servir com propósito.
+          </p>
+        </div>
+        <div className="school-intro-photo">
+          <Image
+            unoptimized
+            src="/images/editorial-official/worship.webp"
+            alt="Comunidade em adoração"
+            fill
+            sizes="40vw"
+          />
         </div>
       </section>
-      <section className="bg-secondary/45">
-        <div className="page-shell section-space">
-          <SectionHeading eyebrow="O que cada escola constrói" title="Seu próximo capítulo pode começar hoje." />
-          <div className="grid gap-4 md:grid-cols-3">
-            {schoolValues.map((value) => {
-              const I = value.icon;
-              return (
-                <div key={value.title} className="surface p-6">
-                  <I className="h-6 w-6 text-primary" />
-                  <h3 className="mt-4 font-serif text-2xl">{value.title}</h3>
-                  <p className="mt-2 text-sm leading-6 text-muted-foreground">{value.text}</p>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-      <section id="faq" className="page-shell section-space">
-        <SectionHeading eyebrow="Como começar" title="Perguntas frequentes" />
-        <div className="surface px-5">
-          <Accordion>
-            {faqItems.map((item, index) => (
-              <AccordionItem key={item.question} value={String(index + 1)}>
-                <AccordionTrigger>{item.question}</AccordionTrigger>
-                <AccordionContent>{item.answer}</AccordionContent>
-              </AccordionItem>
-            ))}
-          </Accordion>
-        </div>
-      </section>
-    </>
+      <SchoolTrail />
+      <PrayerServiceBanner />
+      <SchoolBenefits />
+      <SchoolFaq />
+      <SchoolAvailability />
+      <Invitation
+        eyebrow="VIVA O PROPÓSITO NA PRÁTICA"
+        title={
+          <>
+            Faça parte
+            <br />
+            <em>das Escolas United.</em>
+          </>
+        }
+        description="Dê o próximo passo na sua jornada com Deus."
+        href="#turmas"
+        label="Inicie o caminho agora"
+      />
+    </div>
   );
 }
