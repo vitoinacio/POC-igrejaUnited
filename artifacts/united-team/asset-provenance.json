@@ -1,0 +1,26 @@
+{
+  "photo": {
+    "repositoryAsset": "public/images/editorial-official/placeholder.webp",
+    "providedSource": "C:/Users/victor.oliveira/Meus Projetos/imagens/Areasquenaopossuemfotos.jpg",
+    "operation": "Reused existing WebP; no pixel edits or CSS filters."
+  },
+  "brand": {
+    "repositoryAsset": "public/images/auth/united-reference-mark.webp",
+    "providedSource": "C:/Users/victor.oliveira/Downloads/Login United Team — Igreja United-1.png",
+    "sourceSize": {
+      "width": 1672,
+      "height": 941
+    },
+    "crop": {
+      "left": 90,
+      "top": 11,
+      "width": 201,
+      "height": 77
+    },
+    "outputSize": {
+      "width": 189,
+      "height": 64
+    },
+    "operation": "Extracted supplied reference brand; background keyed to alpha and trimmed. No lettering reconstructed, no generated image."
+  }
+}

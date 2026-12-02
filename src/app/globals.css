@@ -25,6 +25,18 @@
    ========================================================= */
 
 @theme inline {
+  --color-editorial-brand: #1d434c;
+  --color-editorial-deep: #0d2930;
+  --color-editorial-paper: #eee9de;
+  --color-editorial-ink: #1b201e;
+  --color-editorial-gold: #caa66c;
+  --color-editorial-soft: #dce2d9;
+  --color-editorial-light: #f5ecda;
+  --color-editorial-muted: #4c5550;
+  --color-editorial-footer: #0e2b32;
+  --color-editorial-error: #9f3030;
+  --font-editorial: "Times New Roman", Georgia, serif;
+  --font-functional: Arial, sans-serif;
   --color-border: hsl(var(--border));
   --color-background: hsl(var(--background));
   --color-foreground: hsl(var(--foreground));

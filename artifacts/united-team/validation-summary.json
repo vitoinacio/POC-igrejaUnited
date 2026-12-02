@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-01",
+  "buildId": "dls9loi-etK5pK5lCDRVu",
+  "commands": {
+    "npm.cmd run lint": "passed (project script: tsc --noEmit)",
+    "npm.cmd run typecheck": "passed",
+    "npm.cmd run build": "passed",
+    "git diff --check": "passed"
+  },
+  "browser": {
+    "engine": "Microsoft Edge / Playwright",
+    "production": true,
+    "checks": 309,
+    "passed": 309,
+    "exceptions": 0,
+    "resolutions": 10,
+    "routes": 2
+  },
+  "confirmationFixture": {
+    "checks": 5,
+    "passed": 5,
+    "realEmailSent": false
+  },
+  "dependenciesChanged": false,
+  "realAuthenticationIntegrated": false,
+  "recoveryServiceIntegrated": false,
+  "sourceHashes": {
+    "src/components/auth/auth-styles.ts": "9ea6783d5915f4fc52d58b9ff3c7c2dcd563d80493ab129436236e90b6c209ad",
+    "src/components/auth/AuthEditorialPanel.tsx": "c14dde6dbf1761887dee14aeaa610602e9c733f83b9e0b2708c6833e265f44e5",
+    "src/components/auth/AuthField.tsx": "becf6017a7f33641b5ddb68b88d64757eebbe24fe1f66dc8b801bea6b567a034",
+    "src/components/auth/AuthFooter.tsx": "dc502b1462d478d49395c26665292a29a05d1ca472d6690746a0281e499f1880",
+    "src/components/auth/AuthFormHeading.tsx": "79ad8f0126deaf0bfadb0c2e1ac649904d1fc4e7b3e7a4cf45fe162da2f6daf9",
+    "src/components/auth/AuthGeometry.tsx": "7b81c4fa98e2df831841500251c71aa3aef1a6c6ab4337b257e9791f0c4caa55",
+    "src/components/auth/AuthHeader.tsx": "0ad54aaee5bd85d214eb14bb051fee6325ab6481ad289d72b75ecb75e46c47ca",
+    "src/components/auth/AuthMotion.tsx": "e2ffe86d9ffdf55f111a2b14d98616b190dc0f108401d587a7a6040932e3d2a8",
+    "src/components/auth/AuthShell.tsx": "c7816381dffd80ce529452f6e99602283ce3e24282b762020a353bc04e42a392",
+    "src/components/auth/use-auth-validation.ts": "9d5afc1a9e3c8382189440f69328ae3e1616b28385ba751296380ba38b1d020d",
+    "src/app/(public)/(auth)/layout.tsx": "b352865c812e30f8302e80f727fe250dd4664dfbe94b8c7267549b4ced8f06a7",
+    "src/app/(public)/(auth)/login/components/LoginForm.tsx": "a63434c760500819c79396363f1b3f79c9b48f37c32135c2a4ae104f4da5daef",
+    "src/app/(public)/(auth)/login/components/PasswordField.tsx": "6dfd584ebf1733b7cf308f46dfea117a993fce7cc1e48ca570bd18bd59d9552f",
+    "src/app/(public)/(auth)/login/page.tsx": "22fe0113df7adf7c2281ee4ae317aa61e4b22440f766883cf1d333fefcb61aa5",
+    "src/app/(public)/(auth)/login/view/login-view.tsx": "bad086c529d29ad276a76f0d3c680a43e7f57cb6bca1b56278b93fcf78a0b032",
+    "src/app/(public)/(auth)/login/viewmodels/use-login-viewmodel.ts": "f85b15d6602cc3145d7ad5c9fef0615f8e07606c8d9a16c6fa0bd0182bf0dcf8",
+    "src/app/(public)/(auth)/recuperar-senha/components/RecoveryForm.tsx": "2722afc6ece6923666d72a93dd25586b4fb9dcb99e7c9e623fc7b5f316b1aaec",
+    "src/app/(public)/(auth)/recuperar-senha/components/RecoverySuccess.tsx": "4aa0503c7f63ec57acd0b056ae1185ee3b6c0d4c9df78bdd130408c2e5ed0cb7",
+    "src/app/(public)/(auth)/recuperar-senha/page.tsx": "c07ab794225fda87c1c92bfd9d347529df03be4d8629ed00bcf64cd1bedff8a1",
+    "src/app/(public)/(auth)/recuperar-senha/view/RecoveryView.tsx": "3dd7f0f90e3abb5817f933b07d71224a092001645a4593052501243b071f0efd",
+    "src/app/(public)/(auth)/recuperar-senha/viewmodels/use-recovery-viewmodel.ts": "a1ec8f24eb6c1a8e2d9756eb2f8e1e57e7378f29ce18df7ffef81c19554f4fe7",
+    "src/app/globals.css": "f19a20fa8ff7c0ab1bc4566acc21cb798678a888868685da9b309ad5388c2233",
+    "src/components/site-footer/SiteFooter.tsx": "e607a5863f438e4c6195dd64fda4a40d7d22673d885a6de4145ab0adcccae8cc",
+    "public/images/auth/united-reference-mark.webp": "b3754a0ccfd5dab6bab6312badeb158eff4d24b7a0684bf19c818f8f927f9986"
+  },
+  "teardown": {
+    "ownedProductionPreviewStopped": true,
+    "ownedBrowserStopped": true,
+    "existingDevServerPreserved": {
+      "url": "http://localhost:3000/login",
+      "status": 200
+    }
+  }
+}

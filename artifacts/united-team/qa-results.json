@@ -1,0 +1,4951 @@
+{
+  "checks": [
+    {
+      "name": "login 320x568: HTTP",
+      "passed": true
+    },
+    {
+      "name": "login 320x568: no horizontal overflow",
+      "passed": true,
+      "details": 320
+    },
+    {
+      "name": "login 320x568: complete photo without filter",
+      "passed": true
+    },
+    {
+      "name": "login 320x568: input size and type",
+      "passed": true
+    },
+    {
+      "name": "login 320x568: Times editorial",
+      "passed": true
+    },
+    {
+      "name": "login 320x568: title scale",
+      "passed": true,
+      "details": 34
+    },
+    {
+      "name": "login 320x568: form in document",
+      "passed": true
+    },
+    {
+      "name": "login 320x568: form width",
+      "passed": true,
+      "details": 272
+    },
+    {
+      "name": "login 320x568: footer ends page",
+      "passed": true,
+      "details": {
+        "bottom": 1122.8125,
+        "height": 1123
+      }
+    },
+    {
+      "name": "login 320x568: touch targets",
+      "passed": true,
+      "details": [
+        {
+          "name": "Mostrar senha",
+          "rect": {
+            "x": 248,
+            "y": 727.3125,
+            "width": 44,
+            "height": 44,
+            "top": 727.3125,
+            "right": 292,
+            "bottom": 771.3125,
+            "left": 248
+          }
+        },
+        {
+          "name": "Lembrar-me",
+          "rect": {
+            "x": 24,
+            "y": 786.3125,
+            "width": 103.25,
+            "height": 44,
+            "top": 786.3125,
+            "right": 127.25,
+            "bottom": 830.3125,
+            "left": 24
+          }
+        },
+        {
+          "name": "Esqueci minha senha",
+          "rect": {
+            "x": 152.828125,
+            "y": 786.3125,
+            "width": 143.171875,
+            "height": 44,
+            "top": 786.3125,
+            "right": 296,
+            "bottom": 830.3125,
+            "left": 152.828125
+          }
+        },
+        {
+          "name": "Entrar",
+          "rect": {
+            "x": 24,
+            "y": 850.3125,
+            "width": 272,
+            "height": 52,
+            "top": 850.3125,
+            "right": 296,
+            "bottom": 902.3125,
+            "left": 24
+          }
+        },
+        {
+          "name": "Solicitar link de recuperação",
+          "rect": {
+            "x": 34.671875,
+            "y": 962.8125,
+            "width": 250.640625,
+            "height": 44,
+            "top": 962.8125,
+            "right": 285.3125,
+            "bottom": 1006.8125,
+            "left": 34.671875
+          }
+        }
+      ]
+    },
+    {
+      "name": "login 320x568: safe non-JS method",
+      "passed": true
+    },
+    {
+      "name": "login 320x568: gold stays above narrative",
+      "passed": true,
+      "details": {
+        "goldBottom": 87.61154174804688,
+        "narrativeTop": 106
+      }
+    },
+    {
+      "name": "login 320x568: verse is complete",
+      "passed": true
+    },
+    {
+      "name": "login 320x568: verse inside panel",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 320x568: HTTP",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 320x568: no horizontal overflow",
+      "passed": true,
+      "details": 320
+    },
+    {
+      "name": "recuperar-senha 320x568: complete photo without filter",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 320x568: input size and type",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 320x568: Times editorial",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 320x568: title scale",
+      "passed": true,
+      "details": 34
+    },
+    {
+      "name": "recuperar-senha 320x568: form in document",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 320x568: form width",
+      "passed": true,
+      "details": 272
+    },
+    {
+      "name": "recuperar-senha 320x568: footer ends page",
+      "passed": true,
+      "details": {
+        "bottom": 936.3125,
+        "height": 936
+      }
+    },
+    {
+      "name": "recuperar-senha 320x568: touch targets",
+      "passed": true,
+      "details": [
+        {
+          "name": "Enviar link de recuperação",
+          "rect": {
+            "x": 24,
+            "y": 700.3125,
+            "width": 272,
+            "height": 52,
+            "top": 700.3125,
+            "right": 296,
+            "bottom": 752.3125,
+            "left": 24
+          }
+        },
+        {
+          "name": "Voltar para o login",
+          "rect": {
+            "x": 83.0625,
+            "y": 776.3125,
+            "width": 153.875,
+            "height": 44,
+            "top": 776.3125,
+            "right": 236.9375,
+            "bottom": 820.3125,
+            "left": 83.0625
+          }
+        }
+      ]
+    },
+    {
+      "name": "recuperar-senha 320x568: safe non-JS method",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 320x568: gold stays above narrative",
+      "passed": true,
+      "details": {
+        "goldBottom": 87.61154174804688,
+        "narrativeTop": 106
+      }
+    },
+    {
+      "name": "recuperar-senha 320x568: verse is complete",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 320x568: verse inside panel",
+      "passed": true
+    },
+    {
+      "name": "login 360x800: HTTP",
+      "passed": true
+    },
+    {
+      "name": "login 360x800: no horizontal overflow",
+      "passed": true,
+      "details": 360
+    },
+    {
+      "name": "login 360x800: complete photo without filter",
+      "passed": true
+    },
+    {
+      "name": "login 360x800: input size and type",
+      "passed": true
+    },
+    {
+      "name": "login 360x800: Times editorial",
+      "passed": true
+    },
+    {
+      "name": "login 360x800: title scale",
+      "passed": true,
+      "details": 34
+    },
+    {
+      "name": "login 360x800: form in document",
+      "passed": true
+    },
+    {
+      "name": "login 360x800: form width",
+      "passed": true,
+      "details": 312
+    },
+    {
+      "name": "login 360x800: footer ends page",
+      "passed": true,
+      "details": {
+        "bottom": 1122.8125,
+        "height": 1123
+      }
+    },
+    {
+      "name": "login 360x800: touch targets",
+      "passed": true,
+      "details": [
+        {
+          "name": "Mostrar senha",
+          "rect": {
+            "x": 288,
+            "y": 727.3125,
+            "width": 44,
+            "height": 44,
+            "top": 727.3125,
+            "right": 332,
+            "bottom": 771.3125,
+            "left": 288
+          }
+        },
+        {
+          "name": "Lembrar-me",
+          "rect": {
+            "x": 24,
+            "y": 786.3125,
+            "width": 103.25,
+            "height": 44,
+            "top": 786.3125,
+            "right": 127.25,
+            "bottom": 830.3125,
+            "left": 24
+          }
+        },
+        {
+          "name": "Esqueci minha senha",
+          "rect": {
+            "x": 192.828125,
+            "y": 786.3125,
+            "width": 143.171875,
+            "height": 44,
+            "top": 786.3125,
+            "right": 336,
+            "bottom": 830.3125,
+            "left": 192.828125
+          }
+        },
+        {
+          "name": "Entrar",
+          "rect": {
+            "x": 24,
+            "y": 850.3125,
+            "width": 312,
+            "height": 52,
+            "top": 850.3125,
+            "right": 336,
+            "bottom": 902.3125,
+            "left": 24
+          }
+        },
+        {
+          "name": "Solicitar link de recuperação",
+          "rect": {
+            "x": 54.671875,
+            "y": 962.8125,
+            "width": 250.640625,
+            "height": 44,
+            "top": 962.8125,
+            "right": 305.3125,
+            "bottom": 1006.8125,
+            "left": 54.671875
+          }
+        }
+      ]
+    },
+    {
+      "name": "login 360x800: safe non-JS method",
+      "passed": true
+    },
+    {
+      "name": "login 360x800: gold stays above narrative",
+      "passed": true,
+      "details": {
+        "goldBottom": 87.61154174804688,
+        "narrativeTop": 106
+      }
+    },
+    {
+      "name": "login 360x800: verse is complete",
+      "passed": true
+    },
+    {
+      "name": "login 360x800: verse inside panel",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 360x800: HTTP",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 360x800: no horizontal overflow",
+      "passed": true,
+      "details": 360
+    },
+    {
+      "name": "recuperar-senha 360x800: complete photo without filter",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 360x800: input size and type",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 360x800: Times editorial",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 360x800: title scale",
+      "passed": true,
+      "details": 34
+    },
+    {
+      "name": "recuperar-senha 360x800: form in document",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 360x800: form width",
+      "passed": true,
+      "details": 312
+    },
+    {
+      "name": "recuperar-senha 360x800: footer ends page",
+      "passed": true,
+      "details": {
+        "bottom": 913.8125,
+        "height": 914
+      }
+    },
+    {
+      "name": "recuperar-senha 360x800: touch targets",
+      "passed": true,
+      "details": [
+        {
+          "name": "Enviar link de recuperação",
+          "rect": {
+            "x": 24,
+            "y": 677.8125,
+            "width": 312,
+            "height": 52,
+            "top": 677.8125,
+            "right": 336,
+            "bottom": 729.8125,
+            "left": 24
+          }
+        },
+        {
+          "name": "Voltar para o login",
+          "rect": {
+            "x": 103.0625,
+            "y": 753.8125,
+            "width": 153.875,
+            "height": 44,
+            "top": 753.8125,
+            "right": 256.9375,
+            "bottom": 797.8125,
+            "left": 103.0625
+          }
+        }
+      ]
+    },
+    {
+      "name": "recuperar-senha 360x800: safe non-JS method",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 360x800: gold stays above narrative",
+      "passed": true,
+      "details": {
+        "goldBottom": 87.61154174804688,
+        "narrativeTop": 106
+      }
+    },
+    {
+      "name": "recuperar-senha 360x800: verse is complete",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 360x800: verse inside panel",
+      "passed": true
+    },
+    {
+      "name": "login 390x844: HTTP",
+      "passed": true
+    },
+    {
+      "name": "login 390x844: no horizontal overflow",
+      "passed": true,
+      "details": 390
+    },
+    {
+      "name": "login 390x844: complete photo without filter",
+      "passed": true
+    },
+    {
+      "name": "login 390x844: input size and type",
+      "passed": true
+    },
+    {
+      "name": "login 390x844: Times editorial",
+      "passed": true
+    },
+    {
+      "name": "login 390x844: title scale",
+      "passed": true,
+      "details": 34
+    },
+    {
+      "name": "login 390x844: form in document",
+      "passed": true
+    },
+    {
+      "name": "login 390x844: form width",
+      "passed": true,
+      "details": 342
+    },
+    {
+      "name": "login 390x844: footer ends page",
+      "passed": true,
+      "details": {
+        "bottom": 1100.3125,
+        "height": 1100
+      }
+    },
+    {
+      "name": "login 390x844: touch targets",
+      "passed": true,
+      "details": [
+        {
+          "name": "Mostrar senha",
+          "rect": {
+            "x": 318,
+            "y": 704.8125,
+            "width": 44,
+            "height": 44,
+            "top": 704.8125,
+            "right": 362,
+            "bottom": 748.8125,
+            "left": 318
+          }
+        },
+        {
+          "name": "Lembrar-me",
+          "rect": {
+            "x": 24,
+            "y": 763.8125,
+            "width": 103.25,
+            "height": 44,
+            "top": 763.8125,
+            "right": 127.25,
+            "bottom": 807.8125,
+            "left": 24
+          }
+        },
+        {
+          "name": "Esqueci minha senha",
+          "rect": {
+            "x": 222.828125,
+            "y": 763.8125,
+            "width": 143.171875,
+            "height": 44,
+            "top": 763.8125,
+            "right": 366,
+            "bottom": 807.8125,
+            "left": 222.828125
+          }
+        },
+        {
+          "name": "Entrar",
+          "rect": {
+            "x": 24,
+            "y": 827.8125,
+            "width": 342,
+            "height": 52,
+            "top": 827.8125,
+            "right": 366,
+            "bottom": 879.8125,
+            "left": 24
+          }
+        },
+        {
+          "name": "Solicitar link de recuperação",
+          "rect": {
+            "x": 69.671875,
+            "y": 940.3125,
+            "width": 250.640625,
+            "height": 44,
+            "top": 940.3125,
+            "right": 320.3125,
+            "bottom": 984.3125,
+            "left": 69.671875
+          }
+        }
+      ]
+    },
+    {
+      "name": "login 390x844: safe non-JS method",
+      "passed": true
+    },
+    {
+      "name": "login 390x844: gold stays above narrative",
+      "passed": true,
+      "details": {
+        "goldBottom": 87.61154174804688,
+        "narrativeTop": 106
+      }
+    },
+    {
+      "name": "login 390x844: verse is complete",
+      "passed": true
+    },
+    {
+      "name": "login 390x844: verse inside panel",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 390x844: HTTP",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 390x844: no horizontal overflow",
+      "passed": true,
+      "details": 390
+    },
+    {
+      "name": "recuperar-senha 390x844: complete photo without filter",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 390x844: input size and type",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 390x844: Times editorial",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 390x844: title scale",
+      "passed": true,
+      "details": 34
+    },
+    {
+      "name": "recuperar-senha 390x844: form in document",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 390x844: form width",
+      "passed": true,
+      "details": 342
+    },
+    {
+      "name": "recuperar-senha 390x844: footer ends page",
+      "passed": true,
+      "details": {
+        "bottom": 913.8125,
+        "height": 914
+      }
+    },
+    {
+      "name": "recuperar-senha 390x844: touch targets",
+      "passed": true,
+      "details": [
+        {
+          "name": "Enviar link de recuperação",
+          "rect": {
+            "x": 24,
+            "y": 677.8125,
+            "width": 342,
+            "height": 52,
+            "top": 677.8125,
+            "right": 366,
+            "bottom": 729.8125,
+            "left": 24
+          }
+        },
+        {
+          "name": "Voltar para o login",
+          "rect": {
+            "x": 118.0625,
+            "y": 753.8125,
+            "width": 153.875,
+            "height": 44,
+            "top": 753.8125,
+            "right": 271.9375,
+            "bottom": 797.8125,
+            "left": 118.0625
+          }
+        }
+      ]
+    },
+    {
+      "name": "recuperar-senha 390x844: safe non-JS method",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 390x844: gold stays above narrative",
+      "passed": true,
+      "details": {
+        "goldBottom": 87.61154174804688,
+        "narrativeTop": 106
+      }
+    },
+    {
+      "name": "recuperar-senha 390x844: verse is complete",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 390x844: verse inside panel",
+      "passed": true
+    },
+    {
+      "name": "login 430x932: HTTP",
+      "passed": true
+    },
+    {
+      "name": "login 430x932: no horizontal overflow",
+      "passed": true,
+      "details": 430
+    },
+    {
+      "name": "login 430x932: complete photo without filter",
+      "passed": true
+    },
+    {
+      "name": "login 430x932: input size and type",
+      "passed": true
+    },
+    {
+      "name": "login 430x932: Times editorial",
+      "passed": true
+    },
+    {
+      "name": "login 430x932: title scale",
+      "passed": true,
+      "details": 34
+    },
+    {
+      "name": "login 430x932: form in document",
+      "passed": true
+    },
+    {
+      "name": "login 430x932: form width",
+      "passed": true,
+      "details": 382
+    },
+    {
+      "name": "login 430x932: footer ends page",
+      "passed": true,
+      "details": {
+        "bottom": 1100.3125,
+        "height": 1100
+      }
+    },
+    {
+      "name": "login 430x932: touch targets",
+      "passed": true,
+      "details": [
+        {
+          "name": "Mostrar senha",
+          "rect": {
+            "x": 358,
+            "y": 704.8125,
+            "width": 44,
+            "height": 44,
+            "top": 704.8125,
+            "right": 402,
+            "bottom": 748.8125,
+            "left": 358
+          }
+        },
+        {
+          "name": "Lembrar-me",
+          "rect": {
+            "x": 24,
+            "y": 763.8125,
+            "width": 103.25,
+            "height": 44,
+            "top": 763.8125,
+            "right": 127.25,
+            "bottom": 807.8125,
+            "left": 24
+          }
+        },
+        {
+          "name": "Esqueci minha senha",
+          "rect": {
+            "x": 262.828125,
+            "y": 763.8125,
+            "width": 143.171875,
+            "height": 44,
+            "top": 763.8125,
+            "right": 406,
+            "bottom": 807.8125,
+            "left": 262.828125
+          }
+        },
+        {
+          "name": "Entrar",
+          "rect": {
+            "x": 24,
+            "y": 827.8125,
+            "width": 382,
+            "height": 52,
+            "top": 827.8125,
+            "right": 406,
+            "bottom": 879.8125,
+            "left": 24
+          }
+        },
+        {
+          "name": "Solicitar link de recuperação",
+          "rect": {
+            "x": 89.671875,
+            "y": 940.3125,
+            "width": 250.640625,
+            "height": 44,
+            "top": 940.3125,
+            "right": 340.3125,
+            "bottom": 984.3125,
+            "left": 89.671875
+          }
+        }
+      ]
+    },
+    {
+      "name": "login 430x932: safe non-JS method",
+      "passed": true
+    },
+    {
+      "name": "login 430x932: gold stays above narrative",
+      "passed": true,
+      "details": {
+        "goldBottom": 87.61154174804688,
+        "narrativeTop": 106
+      }
+    },
+    {
+      "name": "login 430x932: verse is complete",
+      "passed": true
+    },
+    {
+      "name": "login 430x932: verse inside panel",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 430x932: HTTP",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 430x932: no horizontal overflow",
+      "passed": true,
+      "details": 430
+    },
+    {
+      "name": "recuperar-senha 430x932: complete photo without filter",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 430x932: input size and type",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 430x932: Times editorial",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 430x932: title scale",
+      "passed": true,
+      "details": 34
+    },
+    {
+      "name": "recuperar-senha 430x932: form in document",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 430x932: form width",
+      "passed": true,
+      "details": 382
+    },
+    {
+      "name": "recuperar-senha 430x932: footer ends page",
+      "passed": true,
+      "details": {
+        "bottom": 932,
+        "height": 932
+      }
+    },
+    {
+      "name": "recuperar-senha 430x932: touch targets",
+      "passed": true,
+      "details": [
+        {
+          "name": "Enviar link de recuperação",
+          "rect": {
+            "x": 24,
+            "y": 691.453125,
+            "width": 382,
+            "height": 52,
+            "top": 691.453125,
+            "right": 406,
+            "bottom": 743.453125,
+            "left": 24
+          }
+        },
+        {
+          "name": "Voltar para o login",
+          "rect": {
+            "x": 138.0625,
+            "y": 767.453125,
+            "width": 153.875,
+            "height": 44,
+            "top": 767.453125,
+            "right": 291.9375,
+            "bottom": 811.453125,
+            "left": 138.0625
+          }
+        }
+      ]
+    },
+    {
+      "name": "recuperar-senha 430x932: safe non-JS method",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 430x932: gold stays above narrative",
+      "passed": true,
+      "details": {
+        "goldBottom": 87.61154174804688,
+        "narrativeTop": 106
+      }
+    },
+    {
+      "name": "recuperar-senha 430x932: verse is complete",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 430x932: verse inside panel",
+      "passed": true
+    },
+    {
+      "name": "login 768x1024: HTTP",
+      "passed": true
+    },
+    {
+      "name": "login 768x1024: no horizontal overflow",
+      "passed": true,
+      "details": 753
+    },
+    {
+      "name": "login 768x1024: complete photo without filter",
+      "passed": true
+    },
+    {
+      "name": "login 768x1024: input size and type",
+      "passed": true
+    },
+    {
+      "name": "login 768x1024: Times editorial",
+      "passed": true
+    },
+    {
+      "name": "login 768x1024: title scale",
+      "passed": true,
+      "details": 34
+    },
+    {
+      "name": "login 768x1024: form in document",
+      "passed": true
+    },
+    {
+      "name": "login 768x1024: form width",
+      "passed": true,
+      "details": 480
+    },
+    {
+      "name": "login 768x1024: footer ends page",
+      "passed": true,
+      "details": {
+        "bottom": 1260.6875,
+        "height": 1261
+      }
+    },
+    {
+      "name": "login 768x1024: touch targets",
+      "passed": true,
+      "details": [
+        {
+          "name": "Mostrar senha",
+          "rect": {
+            "x": 568.5,
+            "y": 849.1875,
+            "width": 44,
+            "height": 44,
+            "top": 849.1875,
+            "right": 612.5,
+            "bottom": 893.1875,
+            "left": 568.5
+          }
+        },
+        {
+          "name": "Lembrar-me",
+          "rect": {
+            "x": 136.5,
+            "y": 908.1875,
+            "width": 103.25,
+            "height": 44,
+            "top": 908.1875,
+            "right": 239.75,
+            "bottom": 952.1875,
+            "left": 136.5
+          }
+        },
+        {
+          "name": "Esqueci minha senha",
+          "rect": {
+            "x": 473.328125,
+            "y": 908.1875,
+            "width": 143.171875,
+            "height": 44,
+            "top": 908.1875,
+            "right": 616.5,
+            "bottom": 952.1875,
+            "left": 473.328125
+          }
+        },
+        {
+          "name": "Entrar",
+          "rect": {
+            "x": 136.5,
+            "y": 972.1875,
+            "width": 480,
+            "height": 52,
+            "top": 972.1875,
+            "right": 616.5,
+            "bottom": 1024.1875,
+            "left": 136.5
+          }
+        },
+        {
+          "name": "Solicitar link de recuperação",
+          "rect": {
+            "x": 251.171875,
+            "y": 1084.6875,
+            "width": 250.640625,
+            "height": 44,
+            "top": 1084.6875,
+            "right": 501.8125,
+            "bottom": 1128.6875,
+            "left": 251.171875
+          }
+        }
+      ]
+    },
+    {
+      "name": "login 768x1024: safe non-JS method",
+      "passed": true
+    },
+    {
+      "name": "login 768x1024: gold stays above narrative",
+      "passed": true,
+      "details": {
+        "goldBottom": 158.53517150878906,
+        "narrativeTop": 166
+      }
+    },
+    {
+      "name": "login 768x1024: verse is complete",
+      "passed": true
+    },
+    {
+      "name": "login 768x1024: verse inside panel",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 768x1024: HTTP",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 768x1024: no horizontal overflow",
+      "passed": true,
+      "details": 753
+    },
+    {
+      "name": "recuperar-senha 768x1024: complete photo without filter",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 768x1024: input size and type",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 768x1024: Times editorial",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 768x1024: title scale",
+      "passed": true,
+      "details": 34
+    },
+    {
+      "name": "recuperar-senha 768x1024: form in document",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 768x1024: form width",
+      "passed": true,
+      "details": 480
+    },
+    {
+      "name": "recuperar-senha 768x1024: footer ends page",
+      "passed": true,
+      "details": {
+        "bottom": 1074.1875,
+        "height": 1074
+      }
+    },
+    {
+      "name": "recuperar-senha 768x1024: touch targets",
+      "passed": true,
+      "details": [
+        {
+          "name": "Enviar link de recuperação",
+          "rect": {
+            "x": 136.5,
+            "y": 822.1875,
+            "width": 480,
+            "height": 52,
+            "top": 822.1875,
+            "right": 616.5,
+            "bottom": 874.1875,
+            "left": 136.5
+          }
+        },
+        {
+          "name": "Voltar para o login",
+          "rect": {
+            "x": 299.5625,
+            "y": 898.1875,
+            "width": 153.875,
+            "height": 44,
+            "top": 898.1875,
+            "right": 453.4375,
+            "bottom": 942.1875,
+            "left": 299.5625
+          }
+        }
+      ]
+    },
+    {
+      "name": "recuperar-senha 768x1024: safe non-JS method",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 768x1024: gold stays above narrative",
+      "passed": true,
+      "details": {
+        "goldBottom": 158.53517150878906,
+        "narrativeTop": 166
+      }
+    },
+    {
+      "name": "recuperar-senha 768x1024: verse is complete",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 768x1024: verse inside panel",
+      "passed": true
+    },
+    {
+      "name": "login 1024x768: HTTP",
+      "passed": true
+    },
+    {
+      "name": "login 1024x768: no horizontal overflow",
+      "passed": true,
+      "details": 1009
+    },
+    {
+      "name": "login 1024x768: complete photo without filter",
+      "passed": true
+    },
+    {
+      "name": "login 1024x768: input size and type",
+      "passed": true
+    },
+    {
+      "name": "login 1024x768: Times editorial",
+      "passed": true
+    },
+    {
+      "name": "login 1024x768: title scale",
+      "passed": true,
+      "details": 34
+    },
+    {
+      "name": "login 1024x768: form in document",
+      "passed": true
+    },
+    {
+      "name": "login 1024x768: form width",
+      "passed": true,
+      "details": 480
+    },
+    {
+      "name": "login 1024x768: footer ends page",
+      "passed": true,
+      "details": {
+        "bottom": 1260.6875,
+        "height": 1261
+      }
+    },
+    {
+      "name": "login 1024x768: touch targets",
+      "passed": true,
+      "details": [
+        {
+          "name": "Mostrar senha",
+          "rect": {
+            "x": 696.5,
+            "y": 849.1875,
+            "width": 44,
+            "height": 44,
+            "top": 849.1875,
+            "right": 740.5,
+            "bottom": 893.1875,
+            "left": 696.5
+          }
+        },
+        {
+          "name": "Lembrar-me",
+          "rect": {
+            "x": 264.5,
+            "y": 908.1875,
+            "width": 103.25,
+            "height": 44,
+            "top": 908.1875,
+            "right": 367.75,
+            "bottom": 952.1875,
+            "left": 264.5
+          }
+        },
+        {
+          "name": "Esqueci minha senha",
+          "rect": {
+            "x": 601.328125,
+            "y": 908.1875,
+            "width": 143.171875,
+            "height": 44,
+            "top": 908.1875,
+            "right": 744.5,
+            "bottom": 952.1875,
+            "left": 601.328125
+          }
+        },
+        {
+          "name": "Entrar",
+          "rect": {
+            "x": 264.5,
+            "y": 972.1875,
+            "width": 480,
+            "height": 52,
+            "top": 972.1875,
+            "right": 744.5,
+            "bottom": 1024.1875,
+            "left": 264.5
+          }
+        },
+        {
+          "name": "Solicitar link de recuperação",
+          "rect": {
+            "x": 379.171875,
+            "y": 1084.6875,
+            "width": 250.640625,
+            "height": 44,
+            "top": 1084.6875,
+            "right": 629.8125,
+            "bottom": 1128.6875,
+            "left": 379.171875
+          }
+        }
+      ]
+    },
+    {
+      "name": "login 1024x768: safe non-JS method",
+      "passed": true
+    },
+    {
+      "name": "login 1024x768: gold stays above narrative",
+      "passed": true,
+      "details": {
+        "goldBottom": 158.53517150878906,
+        "narrativeTop": 166
+      }
+    },
+    {
+      "name": "login 1024x768: verse is complete",
+      "passed": true
+    },
+    {
+      "name": "login 1024x768: verse inside panel",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1024x768: HTTP",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1024x768: no horizontal overflow",
+      "passed": true,
+      "details": 1009
+    },
+    {
+      "name": "recuperar-senha 1024x768: complete photo without filter",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1024x768: input size and type",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1024x768: Times editorial",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1024x768: title scale",
+      "passed": true,
+      "details": 34
+    },
+    {
+      "name": "recuperar-senha 1024x768: form in document",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1024x768: form width",
+      "passed": true,
+      "details": 480
+    },
+    {
+      "name": "recuperar-senha 1024x768: footer ends page",
+      "passed": true,
+      "details": {
+        "bottom": 1074.1875,
+        "height": 1074
+      }
+    },
+    {
+      "name": "recuperar-senha 1024x768: touch targets",
+      "passed": true,
+      "details": [
+        {
+          "name": "Enviar link de recuperação",
+          "rect": {
+            "x": 264.5,
+            "y": 822.1875,
+            "width": 480,
+            "height": 52,
+            "top": 822.1875,
+            "right": 744.5,
+            "bottom": 874.1875,
+            "left": 264.5
+          }
+        },
+        {
+          "name": "Voltar para o login",
+          "rect": {
+            "x": 427.5625,
+            "y": 898.1875,
+            "width": 153.875,
+            "height": 44,
+            "top": 898.1875,
+            "right": 581.4375,
+            "bottom": 942.1875,
+            "left": 427.5625
+          }
+        }
+      ]
+    },
+    {
+      "name": "recuperar-senha 1024x768: safe non-JS method",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1024x768: gold stays above narrative",
+      "passed": true,
+      "details": {
+        "goldBottom": 158.53517150878906,
+        "narrativeTop": 166
+      }
+    },
+    {
+      "name": "recuperar-senha 1024x768: verse is complete",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1024x768: verse inside panel",
+      "passed": true
+    },
+    {
+      "name": "login 1280x720: HTTP",
+      "passed": true
+    },
+    {
+      "name": "login 1280x720: no horizontal overflow",
+      "passed": true,
+      "details": 1265
+    },
+    {
+      "name": "login 1280x720: complete photo without filter",
+      "passed": true
+    },
+    {
+      "name": "login 1280x720: input size and type",
+      "passed": true
+    },
+    {
+      "name": "login 1280x720: Times editorial",
+      "passed": true
+    },
+    {
+      "name": "login 1280x720: title scale",
+      "passed": true,
+      "details": 42.624
+    },
+    {
+      "name": "login 1280x720: form in document",
+      "passed": true
+    },
+    {
+      "name": "login 1280x720: form width",
+      "passed": true,
+      "details": 401.0625
+    },
+    {
+      "name": "login 1280x720: footer ends page",
+      "passed": true,
+      "details": {
+        "bottom": 804.75,
+        "height": 805
+      }
+    },
+    {
+      "name": "login 1280x720: touch targets",
+      "passed": true,
+      "details": [
+        {
+          "name": "Mostrar senha",
+          "rect": {
+            "x": 1147.890625,
+            "y": 428.25,
+            "width": 44,
+            "height": 44,
+            "top": 428.25,
+            "right": 1191.890625,
+            "bottom": 472.25,
+            "left": 1147.890625
+          }
+        },
+        {
+          "name": "Lembrar-me",
+          "rect": {
+            "x": 794.828125,
+            "y": 490.25,
+            "width": 103.25,
+            "height": 44,
+            "top": 490.25,
+            "right": 898.078125,
+            "bottom": 534.25,
+            "left": 794.828125
+          }
+        },
+        {
+          "name": "Esqueci minha senha",
+          "rect": {
+            "x": 1052.71875,
+            "y": 490.25,
+            "width": 143.171875,
+            "height": 44,
+            "top": 490.25,
+            "right": 1195.890625,
+            "bottom": 534.25,
+            "left": 1052.71875
+          }
+        },
+        {
+          "name": "Entrar",
+          "rect": {
+            "x": 794.828125,
+            "y": 558.25,
+            "width": 401.0625,
+            "height": 54,
+            "top": 558.25,
+            "right": 1195.890625,
+            "bottom": 612.25,
+            "left": 794.828125
+          }
+        },
+        {
+          "name": "Solicitar link de recuperação",
+          "rect": {
+            "x": 870.03125,
+            "y": 672.75,
+            "width": 250.640625,
+            "height": 44,
+            "top": 672.75,
+            "right": 1120.671875,
+            "bottom": 716.75,
+            "left": 870.03125
+          }
+        }
+      ]
+    },
+    {
+      "name": "login 1280x720: safe non-JS method",
+      "passed": true
+    },
+    {
+      "name": "login 1280x720: gold stays above narrative",
+      "passed": true,
+      "details": {
+        "goldBottom": 171.0511016845703,
+        "narrativeTop": 186.796875
+      }
+    },
+    {
+      "name": "login 1280x720: verse is complete",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1280x720: HTTP",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1280x720: no horizontal overflow",
+      "passed": true,
+      "details": 1280
+    },
+    {
+      "name": "recuperar-senha 1280x720: complete photo without filter",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1280x720: input size and type",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1280x720: Times editorial",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1280x720: title scale",
+      "passed": true,
+      "details": 42.624
+    },
+    {
+      "name": "recuperar-senha 1280x720: form in document",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1280x720: form width",
+      "passed": true,
+      "details": 407.0625
+    },
+    {
+      "name": "recuperar-senha 1280x720: footer ends page",
+      "passed": true,
+      "details": {
+        "bottom": 720,
+        "height": 720
+      }
+    },
+    {
+      "name": "recuperar-senha 1280x720: touch targets",
+      "passed": true,
+      "details": [
+        {
+          "name": "Enviar link de recuperação",
+          "rect": {
+            "x": 803.828125,
+            "y": 454.125,
+            "width": 407.0625,
+            "height": 54,
+            "top": 454.125,
+            "right": 1210.890625,
+            "bottom": 508.125,
+            "left": 803.828125
+          }
+        },
+        {
+          "name": "Voltar para o login",
+          "rect": {
+            "x": 930.421875,
+            "y": 536.125,
+            "width": 153.875,
+            "height": 44,
+            "top": 536.125,
+            "right": 1084.296875,
+            "bottom": 580.125,
+            "left": 930.421875
+          }
+        }
+      ]
+    },
+    {
+      "name": "recuperar-senha 1280x720: safe non-JS method",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1280x720: gold stays above narrative",
+      "passed": true,
+      "details": {
+        "goldBottom": 171.0511016845703,
+        "narrativeTop": 186.796875
+      }
+    },
+    {
+      "name": "recuperar-senha 1280x720: verse is complete",
+      "passed": true
+    },
+    {
+      "name": "login 1440x810: HTTP",
+      "passed": true
+    },
+    {
+      "name": "login 1440x810: no horizontal overflow",
+      "passed": true,
+      "details": 1440
+    },
+    {
+      "name": "login 1440x810: complete photo without filter",
+      "passed": true
+    },
+    {
+      "name": "login 1440x810: input size and type",
+      "passed": true
+    },
+    {
+      "name": "login 1440x810: Times editorial",
+      "passed": true
+    },
+    {
+      "name": "login 1440x810: title scale",
+      "passed": true,
+      "details": 47.952
+    },
+    {
+      "name": "login 1440x810: form in document",
+      "passed": true
+    },
+    {
+      "name": "login 1440x810: form width",
+      "passed": true,
+      "details": 457.9375
+    },
+    {
+      "name": "login 1440x810: footer ends page",
+      "passed": true,
+      "details": {
+        "bottom": 810.34375,
+        "height": 810
+      }
+    },
+    {
+      "name": "login 1440x810: touch targets",
+      "passed": true,
+      "details": [
+        {
+          "name": "Mostrar senha",
+          "rect": {
+            "x": 1314.25,
+            "y": 433.84375,
+            "width": 44,
+            "height": 44,
+            "top": 433.84375,
+            "right": 1358.25,
+            "bottom": 477.84375,
+            "left": 1314.25
+          }
+        },
+        {
+          "name": "Lembrar-me",
+          "rect": {
+            "x": 904.3125,
+            "y": 495.84375,
+            "width": 103.25,
+            "height": 44,
+            "top": 495.84375,
+            "right": 1007.5625,
+            "bottom": 539.84375,
+            "left": 904.3125
+          }
+        },
+        {
+          "name": "Esqueci minha senha",
+          "rect": {
+            "x": 1219.078125,
+            "y": 495.84375,
+            "width": 143.171875,
+            "height": 44,
+            "top": 495.84375,
+            "right": 1362.25,
+            "bottom": 539.84375,
+            "left": 1219.078125
+          }
+        },
+        {
+          "name": "Entrar",
+          "rect": {
+            "x": 904.3125,
+            "y": 563.84375,
+            "width": 457.9375,
+            "height": 54,
+            "top": 563.84375,
+            "right": 1362.25,
+            "bottom": 617.84375,
+            "left": 904.3125
+          }
+        },
+        {
+          "name": "Solicitar link de recuperação",
+          "rect": {
+            "x": 1007.953125,
+            "y": 678.34375,
+            "width": 250.640625,
+            "height": 44,
+            "top": 678.34375,
+            "right": 1258.59375,
+            "bottom": 722.34375,
+            "left": 1007.953125
+          }
+        }
+      ]
+    },
+    {
+      "name": "login 1440x810: safe non-JS method",
+      "passed": true
+    },
+    {
+      "name": "login 1440x810: gold stays above narrative",
+      "passed": true,
+      "details": {
+        "goldBottom": 171.0511016845703,
+        "narrativeTop": 194.890625
+      }
+    },
+    {
+      "name": "login 1440x810: verse is complete",
+      "passed": true
+    },
+    {
+      "name": "login 1440x810: no unnecessary desktop scroll",
+      "passed": true,
+      "details": 810
+    },
+    {
+      "name": "recuperar-senha 1440x810: HTTP",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1440x810: no horizontal overflow",
+      "passed": true,
+      "details": 1440
+    },
+    {
+      "name": "recuperar-senha 1440x810: complete photo without filter",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1440x810: input size and type",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1440x810: Times editorial",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1440x810: title scale",
+      "passed": true,
+      "details": 47.952
+    },
+    {
+      "name": "recuperar-senha 1440x810: form in document",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1440x810: form width",
+      "passed": true,
+      "details": 457.9375
+    },
+    {
+      "name": "recuperar-senha 1440x810: footer ends page",
+      "passed": true,
+      "details": {
+        "bottom": 810,
+        "height": 810
+      }
+    },
+    {
+      "name": "recuperar-senha 1440x810: touch targets",
+      "passed": true,
+      "details": [
+        {
+          "name": "Enviar link de recuperação",
+          "rect": {
+            "x": 904.3125,
+            "y": 501.921875,
+            "width": 457.9375,
+            "height": 54,
+            "top": 501.921875,
+            "right": 1362.25,
+            "bottom": 555.921875,
+            "left": 904.3125
+          }
+        },
+        {
+          "name": "Voltar para o login",
+          "rect": {
+            "x": 1056.34375,
+            "y": 583.921875,
+            "width": 153.875,
+            "height": 44,
+            "top": 583.921875,
+            "right": 1210.21875,
+            "bottom": 627.921875,
+            "left": 1056.34375
+          }
+        }
+      ]
+    },
+    {
+      "name": "recuperar-senha 1440x810: safe non-JS method",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1440x810: gold stays above narrative",
+      "passed": true,
+      "details": {
+        "goldBottom": 171.0511016845703,
+        "narrativeTop": 194.890625
+      }
+    },
+    {
+      "name": "recuperar-senha 1440x810: verse is complete",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1440x810: no unnecessary desktop scroll",
+      "passed": true,
+      "details": 810
+    },
+    {
+      "name": "login 1440x900: HTTP",
+      "passed": true
+    },
+    {
+      "name": "login 1440x900: no horizontal overflow",
+      "passed": true,
+      "details": 1440
+    },
+    {
+      "name": "login 1440x900: complete photo without filter",
+      "passed": true
+    },
+    {
+      "name": "login 1440x900: input size and type",
+      "passed": true
+    },
+    {
+      "name": "login 1440x900: Times editorial",
+      "passed": true
+    },
+    {
+      "name": "login 1440x900: title scale",
+      "passed": true,
+      "details": 47.952
+    },
+    {
+      "name": "login 1440x900: form in document",
+      "passed": true
+    },
+    {
+      "name": "login 1440x900: form width",
+      "passed": true,
+      "details": 457.9375
+    },
+    {
+      "name": "login 1440x900: footer ends page",
+      "passed": true,
+      "details": {
+        "bottom": 900,
+        "height": 900
+      }
+    },
+    {
+      "name": "login 1440x900: touch targets",
+      "passed": true,
+      "details": [
+        {
+          "name": "Mostrar senha",
+          "rect": {
+            "x": 1314.25,
+            "y": 478.671875,
+            "width": 44,
+            "height": 44,
+            "top": 478.671875,
+            "right": 1358.25,
+            "bottom": 522.671875,
+            "left": 1314.25
+          }
+        },
+        {
+          "name": "Lembrar-me",
+          "rect": {
+            "x": 904.3125,
+            "y": 540.671875,
+            "width": 103.25,
+            "height": 44,
+            "top": 540.671875,
+            "right": 1007.5625,
+            "bottom": 584.671875,
+            "left": 904.3125
+          }
+        },
+        {
+          "name": "Esqueci minha senha",
+          "rect": {
+            "x": 1219.078125,
+            "y": 540.671875,
+            "width": 143.171875,
+            "height": 44,
+            "top": 540.671875,
+            "right": 1362.25,
+            "bottom": 584.671875,
+            "left": 1219.078125
+          }
+        },
+        {
+          "name": "Entrar",
+          "rect": {
+            "x": 904.3125,
+            "y": 608.671875,
+            "width": 457.9375,
+            "height": 54,
+            "top": 608.671875,
+            "right": 1362.25,
+            "bottom": 662.671875,
+            "left": 904.3125
+          }
+        },
+        {
+          "name": "Solicitar link de recuperação",
+          "rect": {
+            "x": 1007.953125,
+            "y": 723.171875,
+            "width": 250.640625,
+            "height": 44,
+            "top": 723.171875,
+            "right": 1258.59375,
+            "bottom": 767.171875,
+            "left": 1007.953125
+          }
+        }
+      ]
+    },
+    {
+      "name": "login 1440x900: safe non-JS method",
+      "passed": true
+    },
+    {
+      "name": "login 1440x900: gold stays above narrative",
+      "passed": true,
+      "details": {
+        "goldBottom": 171.0511016845703,
+        "narrativeTop": 203
+      }
+    },
+    {
+      "name": "login 1440x900: verse is complete",
+      "passed": true
+    },
+    {
+      "name": "login 1440x900: no unnecessary desktop scroll",
+      "passed": true,
+      "details": 900
+    },
+    {
+      "name": "recuperar-senha 1440x900: HTTP",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1440x900: no horizontal overflow",
+      "passed": true,
+      "details": 1440
+    },
+    {
+      "name": "recuperar-senha 1440x900: complete photo without filter",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1440x900: input size and type",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1440x900: Times editorial",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1440x900: title scale",
+      "passed": true,
+      "details": 47.952
+    },
+    {
+      "name": "recuperar-senha 1440x900: form in document",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1440x900: form width",
+      "passed": true,
+      "details": 457.9375
+    },
+    {
+      "name": "recuperar-senha 1440x900: footer ends page",
+      "passed": true,
+      "details": {
+        "bottom": 900,
+        "height": 900
+      }
+    },
+    {
+      "name": "recuperar-senha 1440x900: touch targets",
+      "passed": true,
+      "details": [
+        {
+          "name": "Enviar link de recuperação",
+          "rect": {
+            "x": 904.3125,
+            "y": 546.921875,
+            "width": 457.9375,
+            "height": 54,
+            "top": 546.921875,
+            "right": 1362.25,
+            "bottom": 600.921875,
+            "left": 904.3125
+          }
+        },
+        {
+          "name": "Voltar para o login",
+          "rect": {
+            "x": 1056.34375,
+            "y": 628.921875,
+            "width": 153.875,
+            "height": 44,
+            "top": 628.921875,
+            "right": 1210.21875,
+            "bottom": 672.921875,
+            "left": 1056.34375
+          }
+        }
+      ]
+    },
+    {
+      "name": "recuperar-senha 1440x900: safe non-JS method",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1440x900: gold stays above narrative",
+      "passed": true,
+      "details": {
+        "goldBottom": 171.0511016845703,
+        "narrativeTop": 203
+      }
+    },
+    {
+      "name": "recuperar-senha 1440x900: verse is complete",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1440x900: no unnecessary desktop scroll",
+      "passed": true,
+      "details": 900
+    },
+    {
+      "name": "login 1920x1080: HTTP",
+      "passed": true
+    },
+    {
+      "name": "login 1920x1080: no horizontal overflow",
+      "passed": true,
+      "details": 1920
+    },
+    {
+      "name": "login 1920x1080: complete photo without filter",
+      "passed": true
+    },
+    {
+      "name": "login 1920x1080: input size and type",
+      "passed": true
+    },
+    {
+      "name": "login 1920x1080: Times editorial",
+      "passed": true
+    },
+    {
+      "name": "login 1920x1080: title scale",
+      "passed": true,
+      "details": 48
+    },
+    {
+      "name": "login 1920x1080: form in document",
+      "passed": true
+    },
+    {
+      "name": "login 1920x1080: form width",
+      "passed": true,
+      "details": 460
+    },
+    {
+      "name": "login 1920x1080: footer ends page",
+      "passed": true,
+      "details": {
+        "bottom": 1080,
+        "height": 1080
+      }
+    },
+    {
+      "name": "login 1920x1080: touch targets",
+      "passed": true,
+      "details": [
+        {
+          "name": "Mostrar senha",
+          "rect": {
+            "x": 1693.03125,
+            "y": 568.6875,
+            "width": 44,
+            "height": 44,
+            "top": 568.6875,
+            "right": 1737.03125,
+            "bottom": 612.6875,
+            "left": 1693.03125
+          }
+        },
+        {
+          "name": "Lembrar-me",
+          "rect": {
+            "x": 1281.03125,
+            "y": 630.6875,
+            "width": 103.25,
+            "height": 44,
+            "top": 630.6875,
+            "right": 1384.28125,
+            "bottom": 674.6875,
+            "left": 1281.03125
+          }
+        },
+        {
+          "name": "Esqueci minha senha",
+          "rect": {
+            "x": 1597.859375,
+            "y": 630.6875,
+            "width": 143.171875,
+            "height": 44,
+            "top": 630.6875,
+            "right": 1741.03125,
+            "bottom": 674.6875,
+            "left": 1597.859375
+          }
+        },
+        {
+          "name": "Entrar",
+          "rect": {
+            "x": 1281.03125,
+            "y": 698.6875,
+            "width": 460,
+            "height": 54,
+            "top": 698.6875,
+            "right": 1741.03125,
+            "bottom": 752.6875,
+            "left": 1281.03125
+          }
+        },
+        {
+          "name": "Solicitar link de recuperação",
+          "rect": {
+            "x": 1385.703125,
+            "y": 813.1875,
+            "width": 250.640625,
+            "height": 44,
+            "top": 813.1875,
+            "right": 1636.34375,
+            "bottom": 857.1875,
+            "left": 1385.703125
+          }
+        }
+      ]
+    },
+    {
+      "name": "login 1920x1080: safe non-JS method",
+      "passed": true
+    },
+    {
+      "name": "login 1920x1080: gold stays above narrative",
+      "passed": true,
+      "details": {
+        "goldBottom": 171.0511016845703,
+        "narrativeTop": 219.1875
+      }
+    },
+    {
+      "name": "login 1920x1080: verse is complete",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1920x1080: HTTP",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1920x1080: no horizontal overflow",
+      "passed": true,
+      "details": 1920
+    },
+    {
+      "name": "recuperar-senha 1920x1080: complete photo without filter",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1920x1080: input size and type",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1920x1080: Times editorial",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1920x1080: title scale",
+      "passed": true,
+      "details": 48
+    },
+    {
+      "name": "recuperar-senha 1920x1080: form in document",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1920x1080: form width",
+      "passed": true,
+      "details": 460
+    },
+    {
+      "name": "recuperar-senha 1920x1080: footer ends page",
+      "passed": true,
+      "details": {
+        "bottom": 1080,
+        "height": 1080
+      }
+    },
+    {
+      "name": "recuperar-senha 1920x1080: touch targets",
+      "passed": true,
+      "details": [
+        {
+          "name": "Enviar link de recuperação",
+          "rect": {
+            "x": 1281.03125,
+            "y": 636.9375,
+            "width": 460,
+            "height": 54,
+            "top": 636.9375,
+            "right": 1741.03125,
+            "bottom": 690.9375,
+            "left": 1281.03125
+          }
+        },
+        {
+          "name": "Voltar para o login",
+          "rect": {
+            "x": 1434.09375,
+            "y": 718.9375,
+            "width": 153.875,
+            "height": 44,
+            "top": 718.9375,
+            "right": 1587.96875,
+            "bottom": 762.9375,
+            "left": 1434.09375
+          }
+        }
+      ]
+    },
+    {
+      "name": "recuperar-senha 1920x1080: safe non-JS method",
+      "passed": true
+    },
+    {
+      "name": "recuperar-senha 1920x1080: gold stays above narrative",
+      "passed": true,
+      "details": {
+        "goldBottom": 171.0511016845703,
+        "narrativeTop": 219.1875
+      }
+    },
+    {
+      "name": "recuperar-senha 1920x1080: verse is complete",
+      "passed": true
+    },
+    {
+      "name": "Login empty: e-mail and password errors",
+      "passed": true
+    },
+    {
+      "name": "Login empty: focus and associations",
+      "passed": true
+    },
+    {
+      "name": "Login malformed: stays on login",
+      "passed": true
+    },
+    {
+      "name": "Password reveal: type and retained value",
+      "passed": true
+    },
+    {
+      "name": "Password hide: stable size and value",
+      "passed": true
+    },
+    {
+      "name": "Autofill semantics",
+      "passed": true
+    },
+    {
+      "name": "Remember checkbox works",
+      "passed": true
+    },
+    {
+      "name": "No credential persistence",
+      "passed": true
+    },
+    {
+      "name": "Recovery navigation: persistent shell and photo",
+      "passed": true
+    },
+    {
+      "name": "Recovery links do not send",
+      "passed": true
+    },
+    {
+      "name": "Recovery empty: focus",
+      "passed": true
+    },
+    {
+      "name": "Recovery malformed is rejected",
+      "passed": true
+    },
+    {
+      "name": "Recovery unavailable: honest feedback",
+      "passed": true
+    },
+    {
+      "name": "Recovery unavailable: no success and no request",
+      "passed": true
+    },
+    {
+      "name": "Back to login: password cleared",
+      "passed": true
+    },
+    {
+      "name": "Second recovery link uses same route",
+      "passed": true
+    },
+    {
+      "name": "Browser back keeps shell",
+      "passed": true
+    },
+    {
+      "name": "Reduced motion includes scroll",
+      "passed": true
+    },
+    {
+      "name": "Keyboard skip is first focus",
+      "passed": true
+    },
+    {
+      "name": "Skip focuses form region",
+      "passed": true
+    },
+    {
+      "name": "Home main content preserved",
+      "passed": true
+    },
+    {
+      "name": "Public entry renamed",
+      "passed": true
+    },
+    {
+      "name": "Login real navigation: loading and duplicate prevention",
+      "passed": true
+    },
+    {
+      "name": "Existing demonstration destination preserved",
+      "passed": true
+    },
+    {
+      "name": "Entry motion: 4 bounded animations",
+      "passed": true
+    },
+    {
+      "name": "Route motion: only form at 200ms",
+      "passed": true
+    },
+    {
+      "name": "Manual reduced preference stops motion and scroll",
+      "passed": true
+    },
+    {
+      "name": "Reduced viewport: submit reachable",
+      "passed": true
+    },
+    {
+      "name": "Reduced viewport: recovery click after empty focused field",
+      "passed": true
+    },
+    {
+      "name": "Mobile unavailable: no overflow",
+      "passed": true
+    },
+    {
+      "name": "Server output: content visible without JavaScript",
+      "passed": true
+    },
+    {
+      "name": "Server output: password never in GET",
+      "passed": true
+    },
+    {
+      "name": "No browser exceptions",
+      "passed": true,
+      "details": []
+    }
+  ],
+  "layouts": [
+    {
+      "route": "login",
+      "width": 320,
+      "height": 568,
+      "clientWidth": 320,
+      "scrollWidth": 320,
+      "scrollHeight": 1123,
+      "innerHeight": 568,
+      "form": {
+        "x": 24,
+        "y": 401.625,
+        "width": 272,
+        "height": 605.1875,
+        "top": 401.625,
+        "right": 296,
+        "bottom": 1006.8125,
+        "left": 24
+      },
+      "root": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 1122.8125,
+        "top": 0,
+        "right": 320,
+        "bottom": 1122.8125,
+        "left": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 1062.8125,
+        "width": 320,
+        "height": 60,
+        "top": 1062.8125,
+        "right": 320,
+        "bottom": 1122.8125,
+        "left": 0
+      },
+      "aside": {
+        "x": 0,
+        "y": 64,
+        "width": 320,
+        "height": 305.625,
+        "top": 64,
+        "right": 320,
+        "bottom": 369.625,
+        "left": 0
+      },
+      "verse": {
+        "x": 24,
+        "y": 164,
+        "width": 250,
+        "height": 173.625,
+        "top": 164,
+        "right": 274,
+        "bottom": 337.625,
+        "left": 24
+      },
+      "input": {
+        "x": 24,
+        "y": 626.3125,
+        "width": 272,
+        "height": 50,
+        "top": 626.3125,
+        "right": 296,
+        "bottom": 676.3125,
+        "left": 24
+      },
+      "inputFont": "16px",
+      "title": "Acesse o United Team",
+      "titleSize": 34,
+      "titleFont": "\"Times New Roman\", Georgia, serif",
+      "photoLoaded": true,
+      "photoFilter": "none",
+      "verseText": "Cada um exerça o dom que recebeu para servir aos outros, administrando fielmente a graça de Deus em suas múltiplas formas.",
+      "method": "post",
+      "goldBottom": 87.61154174804688,
+      "narrativeTop": 106,
+      "actions": [
+        {
+          "name": "Mostrar senha",
+          "rect": {
+            "x": 248,
+            "y": 727.3125,
+            "width": 44,
+            "height": 44,
+            "top": 727.3125,
+            "right": 292,
+            "bottom": 771.3125,
+            "left": 248
+          }
+        },
+        {
+          "name": "Lembrar-me",
+          "rect": {
+            "x": 24,
+            "y": 786.3125,
+            "width": 103.25,
+            "height": 44,
+            "top": 786.3125,
+            "right": 127.25,
+            "bottom": 830.3125,
+            "left": 24
+          }
+        },
+        {
+          "name": "Esqueci minha senha",
+          "rect": {
+            "x": 152.828125,
+            "y": 786.3125,
+            "width": 143.171875,
+            "height": 44,
+            "top": 786.3125,
+            "right": 296,
+            "bottom": 830.3125,
+            "left": 152.828125
+          }
+        },
+        {
+          "name": "Entrar",
+          "rect": {
+            "x": 24,
+            "y": 850.3125,
+            "width": 272,
+            "height": 52,
+            "top": 850.3125,
+            "right": 296,
+            "bottom": 902.3125,
+            "left": 24
+          }
+        },
+        {
+          "name": "Solicitar link de recuperação",
+          "rect": {
+            "x": 34.671875,
+            "y": 962.8125,
+            "width": 250.640625,
+            "height": 44,
+            "top": 962.8125,
+            "right": 285.3125,
+            "bottom": 1006.8125,
+            "left": 34.671875
+          }
+        }
+      ]
+    },
+    {
+      "route": "recuperar-senha",
+      "width": 320,
+      "height": 568,
+      "clientWidth": 320,
+      "scrollWidth": 320,
+      "scrollHeight": 936,
+      "innerHeight": 568,
+      "form": {
+        "x": 24,
+        "y": 401.625,
+        "width": 272,
+        "height": 418.6875,
+        "top": 401.625,
+        "right": 296,
+        "bottom": 820.3125,
+        "left": 24
+      },
+      "root": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 936.3125,
+        "top": 0,
+        "right": 320,
+        "bottom": 936.3125,
+        "left": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 876.3125,
+        "width": 320,
+        "height": 60,
+        "top": 876.3125,
+        "right": 320,
+        "bottom": 936.3125,
+        "left": 0
+      },
+      "aside": {
+        "x": 0,
+        "y": 64,
+        "width": 320,
+        "height": 305.625,
+        "top": 64,
+        "right": 320,
+        "bottom": 369.625,
+        "left": 0
+      },
+      "verse": {
+        "x": 24,
+        "y": 164,
+        "width": 250,
+        "height": 173.625,
+        "top": 164,
+        "right": 274,
+        "bottom": 337.625,
+        "left": 24
+      },
+      "input": {
+        "x": 24,
+        "y": 626.3125,
+        "width": 272,
+        "height": 50,
+        "top": 626.3125,
+        "right": 296,
+        "bottom": 676.3125,
+        "left": 24
+      },
+      "inputFont": "16px",
+      "title": "Recuperar senha",
+      "titleSize": 34,
+      "titleFont": "\"Times New Roman\", Georgia, serif",
+      "photoLoaded": true,
+      "photoFilter": "none",
+      "verseText": "Cada um exerça o dom que recebeu para servir aos outros, administrando fielmente a graça de Deus em suas múltiplas formas.",
+      "method": "post",
+      "goldBottom": 87.61154174804688,
+      "narrativeTop": 106,
+      "actions": [
+        {
+          "name": "Enviar link de recuperação",
+          "rect": {
+            "x": 24,
+            "y": 700.3125,
+            "width": 272,
+            "height": 52,
+            "top": 700.3125,
+            "right": 296,
+            "bottom": 752.3125,
+            "left": 24
+          }
+        },
+        {
+          "name": "Voltar para o login",
+          "rect": {
+            "x": 83.0625,
+            "y": 776.3125,
+            "width": 153.875,
+            "height": 44,
+            "top": 776.3125,
+            "right": 236.9375,
+            "bottom": 820.3125,
+            "left": 83.0625
+          }
+        }
+      ]
+    },
+    {
+      "route": "login",
+      "width": 360,
+      "height": 800,
+      "clientWidth": 360,
+      "scrollWidth": 360,
+      "scrollHeight": 1123,
+      "innerHeight": 800,
+      "form": {
+        "x": 24,
+        "y": 401.625,
+        "width": 312,
+        "height": 605.1875,
+        "top": 401.625,
+        "right": 336,
+        "bottom": 1006.8125,
+        "left": 24
+      },
+      "root": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 1122.8125,
+        "top": 0,
+        "right": 360,
+        "bottom": 1122.8125,
+        "left": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 1062.8125,
+        "width": 360,
+        "height": 60,
+        "top": 1062.8125,
+        "right": 360,
+        "bottom": 1122.8125,
+        "left": 0
+      },
+      "aside": {
+        "x": 0,
+        "y": 64,
+        "width": 360,
+        "height": 305.625,
+        "top": 64,
+        "right": 360,
+        "bottom": 369.625,
+        "left": 0
+      },
+      "verse": {
+        "x": 24,
+        "y": 164,
+        "width": 250,
+        "height": 173.625,
+        "top": 164,
+        "right": 274,
+        "bottom": 337.625,
+        "left": 24
+      },
+      "input": {
+        "x": 24,
+        "y": 626.3125,
+        "width": 312,
+        "height": 50,
+        "top": 626.3125,
+        "right": 336,
+        "bottom": 676.3125,
+        "left": 24
+      },
+      "inputFont": "16px",
+      "title": "Acesse o United Team",
+      "titleSize": 34,
+      "titleFont": "\"Times New Roman\", Georgia, serif",
+      "photoLoaded": true,
+      "photoFilter": "none",
+      "verseText": "Cada um exerça o dom que recebeu para servir aos outros, administrando fielmente a graça de Deus em suas múltiplas formas.",
+      "method": "post",
+      "goldBottom": 87.61154174804688,
+      "narrativeTop": 106,
+      "actions": [
+        {
+          "name": "Mostrar senha",
+          "rect": {
+            "x": 288,
+            "y": 727.3125,
+            "width": 44,
+            "height": 44,
+            "top": 727.3125,
+            "right": 332,
+            "bottom": 771.3125,
+            "left": 288
+          }
+        },
+        {
+          "name": "Lembrar-me",
+          "rect": {
+            "x": 24,
+            "y": 786.3125,
+            "width": 103.25,
+            "height": 44,
+            "top": 786.3125,
+            "right": 127.25,
+            "bottom": 830.3125,
+            "left": 24
+          }
+        },
+        {
+          "name": "Esqueci minha senha",
+          "rect": {
+            "x": 192.828125,
+            "y": 786.3125,
+            "width": 143.171875,
+            "height": 44,
+            "top": 786.3125,
+            "right": 336,
+            "bottom": 830.3125,
+            "left": 192.828125
+          }
+        },
+        {
+          "name": "Entrar",
+          "rect": {
+            "x": 24,
+            "y": 850.3125,
+            "width": 312,
+            "height": 52,
+            "top": 850.3125,
+            "right": 336,
+            "bottom": 902.3125,
+            "left": 24
+          }
+        },
+        {
+          "name": "Solicitar link de recuperação",
+          "rect": {
+            "x": 54.671875,
+            "y": 962.8125,
+            "width": 250.640625,
+            "height": 44,
+            "top": 962.8125,
+            "right": 305.3125,
+            "bottom": 1006.8125,
+            "left": 54.671875
+          }
+        }
+      ]
+    },
+    {
+      "route": "recuperar-senha",
+      "width": 360,
+      "height": 800,
+      "clientWidth": 360,
+      "scrollWidth": 360,
+      "scrollHeight": 914,
+      "innerHeight": 800,
+      "form": {
+        "x": 24,
+        "y": 401.625,
+        "width": 312,
+        "height": 396.1875,
+        "top": 401.625,
+        "right": 336,
+        "bottom": 797.8125,
+        "left": 24
+      },
+      "root": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 913.8125,
+        "top": 0,
+        "right": 360,
+        "bottom": 913.8125,
+        "left": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 853.8125,
+        "width": 360,
+        "height": 60,
+        "top": 853.8125,
+        "right": 360,
+        "bottom": 913.8125,
+        "left": 0
+      },
+      "aside": {
+        "x": 0,
+        "y": 64,
+        "width": 360,
+        "height": 305.625,
+        "top": 64,
+        "right": 360,
+        "bottom": 369.625,
+        "left": 0
+      },
+      "verse": {
+        "x": 24,
+        "y": 164,
+        "width": 250,
+        "height": 173.625,
+        "top": 164,
+        "right": 274,
+        "bottom": 337.625,
+        "left": 24
+      },
+      "input": {
+        "x": 24,
+        "y": 603.8125,
+        "width": 312,
+        "height": 50,
+        "top": 603.8125,
+        "right": 336,
+        "bottom": 653.8125,
+        "left": 24
+      },
+      "inputFont": "16px",
+      "title": "Recuperar senha",
+      "titleSize": 34,
+      "titleFont": "\"Times New Roman\", Georgia, serif",
+      "photoLoaded": true,
+      "photoFilter": "none",
+      "verseText": "Cada um exerça o dom que recebeu para servir aos outros, administrando fielmente a graça de Deus em suas múltiplas formas.",
+      "method": "post",
+      "goldBottom": 87.61154174804688,
+      "narrativeTop": 106,
+      "actions": [
+        {
+          "name": "Enviar link de recuperação",
+          "rect": {
+            "x": 24,
+            "y": 677.8125,
+            "width": 312,
+            "height": 52,
+            "top": 677.8125,
+            "right": 336,
+            "bottom": 729.8125,
+            "left": 24
+          }
+        },
+        {
+          "name": "Voltar para o login",
+          "rect": {
+            "x": 103.0625,
+            "y": 753.8125,
+            "width": 153.875,
+            "height": 44,
+            "top": 753.8125,
+            "right": 256.9375,
+            "bottom": 797.8125,
+            "left": 103.0625
+          }
+        }
+      ]
+    },
+    {
+      "route": "login",
+      "width": 390,
+      "height": 844,
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "scrollHeight": 1100,
+      "innerHeight": 844,
+      "form": {
+        "x": 24,
+        "y": 401.625,
+        "width": 342,
+        "height": 582.6875,
+        "top": 401.625,
+        "right": 366,
+        "bottom": 984.3125,
+        "left": 24
+      },
+      "root": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 1100.3125,
+        "top": 0,
+        "right": 390,
+        "bottom": 1100.3125,
+        "left": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 1040.3125,
+        "width": 390,
+        "height": 60,
+        "top": 1040.3125,
+        "right": 390,
+        "bottom": 1100.3125,
+        "left": 0
+      },
+      "aside": {
+        "x": 0,
+        "y": 64,
+        "width": 390,
+        "height": 305.625,
+        "top": 64,
+        "right": 390,
+        "bottom": 369.625,
+        "left": 0
+      },
+      "verse": {
+        "x": 24,
+        "y": 164,
+        "width": 250,
+        "height": 173.625,
+        "top": 164,
+        "right": 274,
+        "bottom": 337.625,
+        "left": 24
+      },
+      "input": {
+        "x": 24,
+        "y": 603.8125,
+        "width": 342,
+        "height": 50,
+        "top": 603.8125,
+        "right": 366,
+        "bottom": 653.8125,
+        "left": 24
+      },
+      "inputFont": "16px",
+      "title": "Acesse o United Team",
+      "titleSize": 34,
+      "titleFont": "\"Times New Roman\", Georgia, serif",
+      "photoLoaded": true,
+      "photoFilter": "none",
+      "verseText": "Cada um exerça o dom que recebeu para servir aos outros, administrando fielmente a graça de Deus em suas múltiplas formas.",
+      "method": "post",
+      "goldBottom": 87.61154174804688,
+      "narrativeTop": 106,
+      "actions": [
+        {
+          "name": "Mostrar senha",
+          "rect": {
+            "x": 318,
+            "y": 704.8125,
+            "width": 44,
+            "height": 44,
+            "top": 704.8125,
+            "right": 362,
+            "bottom": 748.8125,
+            "left": 318
+          }
+        },
+        {
+          "name": "Lembrar-me",
+          "rect": {
+            "x": 24,
+            "y": 763.8125,
+            "width": 103.25,
+            "height": 44,
+            "top": 763.8125,
+            "right": 127.25,
+            "bottom": 807.8125,
+            "left": 24
+          }
+        },
+        {
+          "name": "Esqueci minha senha",
+          "rect": {
+            "x": 222.828125,
+            "y": 763.8125,
+            "width": 143.171875,
+            "height": 44,
+            "top": 763.8125,
+            "right": 366,
+            "bottom": 807.8125,
+            "left": 222.828125
+          }
+        },
+        {
+          "name": "Entrar",
+          "rect": {
+            "x": 24,
+            "y": 827.8125,
+            "width": 342,
+            "height": 52,
+            "top": 827.8125,
+            "right": 366,
+            "bottom": 879.8125,
+            "left": 24
+          }
+        },
+        {
+          "name": "Solicitar link de recuperação",
+          "rect": {
+            "x": 69.671875,
+            "y": 940.3125,
+            "width": 250.640625,
+            "height": 44,
+            "top": 940.3125,
+            "right": 320.3125,
+            "bottom": 984.3125,
+            "left": 69.671875
+          }
+        }
+      ]
+    },
+    {
+      "route": "recuperar-senha",
+      "width": 390,
+      "height": 844,
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "scrollHeight": 914,
+      "innerHeight": 844,
+      "form": {
+        "x": 24,
+        "y": 401.625,
+        "width": 342,
+        "height": 396.1875,
+        "top": 401.625,
+        "right": 366,
+        "bottom": 797.8125,
+        "left": 24
+      },
+      "root": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 913.8125,
+        "top": 0,
+        "right": 390,
+        "bottom": 913.8125,
+        "left": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 853.8125,
+        "width": 390,
+        "height": 60,
+        "top": 853.8125,
+        "right": 390,
+        "bottom": 913.8125,
+        "left": 0
+      },
+      "aside": {
+        "x": 0,
+        "y": 64,
+        "width": 390,
+        "height": 305.625,
+        "top": 64,
+        "right": 390,
+        "bottom": 369.625,
+        "left": 0
+      },
+      "verse": {
+        "x": 24,
+        "y": 164,
+        "width": 250,
+        "height": 173.625,
+        "top": 164,
+        "right": 274,
+        "bottom": 337.625,
+        "left": 24
+      },
+      "input": {
+        "x": 24,
+        "y": 603.8125,
+        "width": 342,
+        "height": 50,
+        "top": 603.8125,
+        "right": 366,
+        "bottom": 653.8125,
+        "left": 24
+      },
+      "inputFont": "16px",
+      "title": "Recuperar senha",
+      "titleSize": 34,
+      "titleFont": "\"Times New Roman\", Georgia, serif",
+      "photoLoaded": true,
+      "photoFilter": "none",
+      "verseText": "Cada um exerça o dom que recebeu para servir aos outros, administrando fielmente a graça de Deus em suas múltiplas formas.",
+      "method": "post",
+      "goldBottom": 87.61154174804688,
+      "narrativeTop": 106,
+      "actions": [
+        {
+          "name": "Enviar link de recuperação",
+          "rect": {
+            "x": 24,
+            "y": 677.8125,
+            "width": 342,
+            "height": 52,
+            "top": 677.8125,
+            "right": 366,
+            "bottom": 729.8125,
+            "left": 24
+          }
+        },
+        {
+          "name": "Voltar para o login",
+          "rect": {
+            "x": 118.0625,
+            "y": 753.8125,
+            "width": 153.875,
+            "height": 44,
+            "top": 753.8125,
+            "right": 271.9375,
+            "bottom": 797.8125,
+            "left": 118.0625
+          }
+        }
+      ]
+    },
+    {
+      "route": "login",
+      "width": 430,
+      "height": 932,
+      "clientWidth": 430,
+      "scrollWidth": 430,
+      "scrollHeight": 1100,
+      "innerHeight": 932,
+      "form": {
+        "x": 24,
+        "y": 401.625,
+        "width": 382,
+        "height": 582.6875,
+        "top": 401.625,
+        "right": 406,
+        "bottom": 984.3125,
+        "left": 24
+      },
+      "root": {
+        "x": 0,
+        "y": 0,
+        "width": 430,
+        "height": 1100.3125,
+        "top": 0,
+        "right": 430,
+        "bottom": 1100.3125,
+        "left": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 1040.3125,
+        "width": 430,
+        "height": 60,
+        "top": 1040.3125,
+        "right": 430,
+        "bottom": 1100.3125,
+        "left": 0
+      },
+      "aside": {
+        "x": 0,
+        "y": 64,
+        "width": 430,
+        "height": 305.625,
+        "top": 64,
+        "right": 430,
+        "bottom": 369.625,
+        "left": 0
+      },
+      "verse": {
+        "x": 24,
+        "y": 164,
+        "width": 250,
+        "height": 173.625,
+        "top": 164,
+        "right": 274,
+        "bottom": 337.625,
+        "left": 24
+      },
+      "input": {
+        "x": 24,
+        "y": 603.8125,
+        "width": 382,
+        "height": 50,
+        "top": 603.8125,
+        "right": 406,
+        "bottom": 653.8125,
+        "left": 24
+      },
+      "inputFont": "16px",
+      "title": "Acesse o United Team",
+      "titleSize": 34,
+      "titleFont": "\"Times New Roman\", Georgia, serif",
+      "photoLoaded": true,
+      "photoFilter": "none",
+      "verseText": "Cada um exerça o dom que recebeu para servir aos outros, administrando fielmente a graça de Deus em suas múltiplas formas.",
+      "method": "post",
+      "goldBottom": 87.61154174804688,
+      "narrativeTop": 106,
+      "actions": [
+        {
+          "name": "Mostrar senha",
+          "rect": {
+            "x": 358,
+            "y": 704.8125,
+            "width": 44,
+            "height": 44,
+            "top": 704.8125,
+            "right": 402,
+            "bottom": 748.8125,
+            "left": 358
+          }
+        },
+        {
+          "name": "Lembrar-me",
+          "rect": {
+            "x": 24,
+            "y": 763.8125,
+            "width": 103.25,
+            "height": 44,
+            "top": 763.8125,
+            "right": 127.25,
+            "bottom": 807.8125,
+            "left": 24
+          }
+        },
+        {
+          "name": "Esqueci minha senha",
+          "rect": {
+            "x": 262.828125,
+            "y": 763.8125,
+            "width": 143.171875,
+            "height": 44,
+            "top": 763.8125,
+            "right": 406,
+            "bottom": 807.8125,
+            "left": 262.828125
+          }
+        },
+        {
+          "name": "Entrar",
+          "rect": {
+            "x": 24,
+            "y": 827.8125,
+            "width": 382,
+            "height": 52,
+            "top": 827.8125,
+            "right": 406,
+            "bottom": 879.8125,
+            "left": 24
+          }
+        },
+        {
+          "name": "Solicitar link de recuperação",
+          "rect": {
+            "x": 89.671875,
+            "y": 940.3125,
+            "width": 250.640625,
+            "height": 44,
+            "top": 940.3125,
+            "right": 340.3125,
+            "bottom": 984.3125,
+            "left": 89.671875
+          }
+        }
+      ]
+    },
+    {
+      "route": "recuperar-senha",
+      "width": 430,
+      "height": 932,
+      "clientWidth": 430,
+      "scrollWidth": 430,
+      "scrollHeight": 932,
+      "innerHeight": 932,
+      "form": {
+        "x": 24,
+        "y": 415.265625,
+        "width": 382,
+        "height": 396.1875,
+        "top": 415.265625,
+        "right": 406,
+        "bottom": 811.453125,
+        "left": 24
+      },
+      "root": {
+        "x": 0,
+        "y": 0,
+        "width": 430,
+        "height": 932,
+        "top": 0,
+        "right": 430,
+        "bottom": 932,
+        "left": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 872,
+        "width": 430,
+        "height": 60,
+        "top": 872,
+        "right": 430,
+        "bottom": 932,
+        "left": 0
+      },
+      "aside": {
+        "x": 0,
+        "y": 64,
+        "width": 430,
+        "height": 314.71875,
+        "top": 64,
+        "right": 430,
+        "bottom": 378.71875,
+        "left": 0
+      },
+      "verse": {
+        "x": 24,
+        "y": 164,
+        "width": 250,
+        "height": 173.625,
+        "top": 164,
+        "right": 274,
+        "bottom": 337.625,
+        "left": 24
+      },
+      "input": {
+        "x": 24,
+        "y": 617.453125,
+        "width": 382,
+        "height": 50,
+        "top": 617.453125,
+        "right": 406,
+        "bottom": 667.453125,
+        "left": 24
+      },
+      "inputFont": "16px",
+      "title": "Recuperar senha",
+      "titleSize": 34,
+      "titleFont": "\"Times New Roman\", Georgia, serif",
+      "photoLoaded": true,
+      "photoFilter": "none",
+      "verseText": "Cada um exerça o dom que recebeu para servir aos outros, administrando fielmente a graça de Deus em suas múltiplas formas.",
+      "method": "post",
+      "goldBottom": 87.61154174804688,
+      "narrativeTop": 106,
+      "actions": [
+        {
+          "name": "Enviar link de recuperação",
+          "rect": {
+            "x": 24,
+            "y": 691.453125,
+            "width": 382,
+            "height": 52,
+            "top": 691.453125,
+            "right": 406,
+            "bottom": 743.453125,
+            "left": 24
+          }
+        },
+        {
+          "name": "Voltar para o login",
+          "rect": {
+            "x": 138.0625,
+            "y": 767.453125,
+            "width": 153.875,
+            "height": 44,
+            "top": 767.453125,
+            "right": 291.9375,
+            "bottom": 811.453125,
+            "left": 138.0625
+          }
+        }
+      ]
+    },
+    {
+      "route": "login",
+      "width": 768,
+      "height": 1024,
+      "clientWidth": 753,
+      "scrollWidth": 753,
+      "scrollHeight": 1261,
+      "innerHeight": 1024,
+      "form": {
+        "x": 136.5,
+        "y": 546,
+        "width": 480,
+        "height": 582.6875,
+        "top": 546,
+        "right": 616.5,
+        "bottom": 1128.6875,
+        "left": 136.5
+      },
+      "root": {
+        "x": 0,
+        "y": 0,
+        "width": 753,
+        "height": 1260.6875,
+        "top": 0,
+        "right": 753,
+        "bottom": 1260.6875,
+        "left": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 1192.6875,
+        "width": 753,
+        "height": 68,
+        "top": 1192.6875,
+        "right": 753,
+        "bottom": 1260.6875,
+        "left": 0
+      },
+      "aside": {
+        "x": 0,
+        "y": 92,
+        "width": 753,
+        "height": 414,
+        "top": 92,
+        "right": 753,
+        "bottom": 506,
+        "left": 0
+      },
+      "verse": {
+        "x": 42.234375,
+        "y": 250,
+        "width": 350,
+        "height": 192,
+        "top": 250,
+        "right": 392.234375,
+        "bottom": 442,
+        "left": 42.234375
+      },
+      "input": {
+        "x": 136.5,
+        "y": 748.1875,
+        "width": 480,
+        "height": 50,
+        "top": 748.1875,
+        "right": 616.5,
+        "bottom": 798.1875,
+        "left": 136.5
+      },
+      "inputFont": "16px",
+      "title": "Acesse o United Team",
+      "titleSize": 34,
+      "titleFont": "\"Times New Roman\", Georgia, serif",
+      "photoLoaded": true,
+      "photoFilter": "none",
+      "verseText": "Cada um exerça o dom que recebeu para servir aos outros, administrando fielmente a graça de Deus em suas múltiplas formas.",
+      "method": "post",
+      "goldBottom": 158.53517150878906,
+      "narrativeTop": 166,
+      "actions": [
+        {
+          "name": "Mostrar senha",
+          "rect": {
+            "x": 568.5,
+            "y": 849.1875,
+            "width": 44,
+            "height": 44,
+            "top": 849.1875,
+            "right": 612.5,
+            "bottom": 893.1875,
+            "left": 568.5
+          }
+        },
+        {
+          "name": "Lembrar-me",
+          "rect": {
+            "x": 136.5,
+            "y": 908.1875,
+            "width": 103.25,
+            "height": 44,
+            "top": 908.1875,
+            "right": 239.75,
+            "bottom": 952.1875,
+            "left": 136.5
+          }
+        },
+        {
+          "name": "Esqueci minha senha",
+          "rect": {
+            "x": 473.328125,
+            "y": 908.1875,
+            "width": 143.171875,
+            "height": 44,
+            "top": 908.1875,
+            "right": 616.5,
+            "bottom": 952.1875,
+            "left": 473.328125
+          }
+        },
+        {
+          "name": "Entrar",
+          "rect": {
+            "x": 136.5,
+            "y": 972.1875,
+            "width": 480,
+            "height": 52,
+            "top": 972.1875,
+            "right": 616.5,
+            "bottom": 1024.1875,
+            "left": 136.5
+          }
+        },
+        {
+          "name": "Solicitar link de recuperação",
+          "rect": {
+            "x": 251.171875,
+            "y": 1084.6875,
+            "width": 250.640625,
+            "height": 44,
+            "top": 1084.6875,
+            "right": 501.8125,
+            "bottom": 1128.6875,
+            "left": 251.171875
+          }
+        }
+      ]
+    },
+    {
+      "route": "recuperar-senha",
+      "width": 768,
+      "height": 1024,
+      "clientWidth": 753,
+      "scrollWidth": 753,
+      "scrollHeight": 1074,
+      "innerHeight": 1024,
+      "form": {
+        "x": 136.5,
+        "y": 546,
+        "width": 480,
+        "height": 396.1875,
+        "top": 546,
+        "right": 616.5,
+        "bottom": 942.1875,
+        "left": 136.5
+      },
+      "root": {
+        "x": 0,
+        "y": 0,
+        "width": 753,
+        "height": 1074.1875,
+        "top": 0,
+        "right": 753,
+        "bottom": 1074.1875,
+        "left": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 1006.1875,
+        "width": 753,
+        "height": 68,
+        "top": 1006.1875,
+        "right": 753,
+        "bottom": 1074.1875,
+        "left": 0
+      },
+      "aside": {
+        "x": 0,
+        "y": 92,
+        "width": 753,
+        "height": 414,
+        "top": 92,
+        "right": 753,
+        "bottom": 506,
+        "left": 0
+      },
+      "verse": {
+        "x": 42.234375,
+        "y": 250,
+        "width": 350,
+        "height": 192,
+        "top": 250,
+        "right": 392.234375,
+        "bottom": 442,
+        "left": 42.234375
+      },
+      "input": {
+        "x": 136.5,
+        "y": 748.1875,
+        "width": 480,
+        "height": 50,
+        "top": 748.1875,
+        "right": 616.5,
+        "bottom": 798.1875,
+        "left": 136.5
+      },
+      "inputFont": "16px",
+      "title": "Recuperar senha",
+      "titleSize": 34,
+      "titleFont": "\"Times New Roman\", Georgia, serif",
+      "photoLoaded": true,
+      "photoFilter": "none",
+      "verseText": "Cada um exerça o dom que recebeu para servir aos outros, administrando fielmente a graça de Deus em suas múltiplas formas.",
+      "method": "post",
+      "goldBottom": 158.53517150878906,
+      "narrativeTop": 166,
+      "actions": [
+        {
+          "name": "Enviar link de recuperação",
+          "rect": {
+            "x": 136.5,
+            "y": 822.1875,
+            "width": 480,
+            "height": 52,
+            "top": 822.1875,
+            "right": 616.5,
+            "bottom": 874.1875,
+            "left": 136.5
+          }
+        },
+        {
+          "name": "Voltar para o login",
+          "rect": {
+            "x": 299.5625,
+            "y": 898.1875,
+            "width": 153.875,
+            "height": 44,
+            "top": 898.1875,
+            "right": 453.4375,
+            "bottom": 942.1875,
+            "left": 299.5625
+          }
+        }
+      ]
+    },
+    {
+      "route": "login",
+      "width": 1024,
+      "height": 768,
+      "clientWidth": 1009,
+      "scrollWidth": 1009,
+      "scrollHeight": 1261,
+      "innerHeight": 768,
+      "form": {
+        "x": 264.5,
+        "y": 546,
+        "width": 480,
+        "height": 582.6875,
+        "top": 546,
+        "right": 744.5,
+        "bottom": 1128.6875,
+        "left": 264.5
+      },
+      "root": {
+        "x": 0,
+        "y": 0,
+        "width": 1009,
+        "height": 1260.6875,
+        "top": 0,
+        "right": 1009,
+        "bottom": 1260.6875,
+        "left": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 1192.6875,
+        "width": 1009,
+        "height": 68,
+        "top": 1192.6875,
+        "right": 1009,
+        "bottom": 1260.6875,
+        "left": 0
+      },
+      "aside": {
+        "x": 0,
+        "y": 92,
+        "width": 1009,
+        "height": 414,
+        "top": 92,
+        "right": 1009,
+        "bottom": 506,
+        "left": 0
+      },
+      "verse": {
+        "x": 56.3125,
+        "y": 250,
+        "width": 350,
+        "height": 192,
+        "top": 250,
+        "right": 406.3125,
+        "bottom": 442,
+        "left": 56.3125
+      },
+      "input": {
+        "x": 264.5,
+        "y": 748.1875,
+        "width": 480,
+        "height": 50,
+        "top": 748.1875,
+        "right": 744.5,
+        "bottom": 798.1875,
+        "left": 264.5
+      },
+      "inputFont": "16px",
+      "title": "Acesse o United Team",
+      "titleSize": 34,
+      "titleFont": "\"Times New Roman\", Georgia, serif",
+      "photoLoaded": true,
+      "photoFilter": "none",
+      "verseText": "Cada um exerça o dom que recebeu para servir aos outros, administrando fielmente a graça de Deus em suas múltiplas formas.",
+      "method": "post",
+      "goldBottom": 158.53517150878906,
+      "narrativeTop": 166,
+      "actions": [
+        {
+          "name": "Mostrar senha",
+          "rect": {
+            "x": 696.5,
+            "y": 849.1875,
+            "width": 44,
+            "height": 44,
+            "top": 849.1875,
+            "right": 740.5,
+            "bottom": 893.1875,
+            "left": 696.5
+          }
+        },
+        {
+          "name": "Lembrar-me",
+          "rect": {
+            "x": 264.5,
+            "y": 908.1875,
+            "width": 103.25,
+            "height": 44,
+            "top": 908.1875,
+            "right": 367.75,
+            "bottom": 952.1875,
+            "left": 264.5
+          }
+        },
+        {
+          "name": "Esqueci minha senha",
+          "rect": {
+            "x": 601.328125,
+            "y": 908.1875,
+            "width": 143.171875,
+            "height": 44,
+            "top": 908.1875,
+            "right": 744.5,
+            "bottom": 952.1875,
+            "left": 601.328125
+          }
+        },
+        {
+          "name": "Entrar",
+          "rect": {
+            "x": 264.5,
+            "y": 972.1875,
+            "width": 480,
+            "height": 52,
+            "top": 972.1875,
+            "right": 744.5,
+            "bottom": 1024.1875,
+            "left": 264.5
+          }
+        },
+        {
+          "name": "Solicitar link de recuperação",
+          "rect": {
+            "x": 379.171875,
+            "y": 1084.6875,
+            "width": 250.640625,
+            "height": 44,
+            "top": 1084.6875,
+            "right": 629.8125,
+            "bottom": 1128.6875,
+            "left": 379.171875
+          }
+        }
+      ]
+    },
+    {
+      "route": "recuperar-senha",
+      "width": 1024,
+      "height": 768,
+      "clientWidth": 1009,
+      "scrollWidth": 1009,
+      "scrollHeight": 1074,
+      "innerHeight": 768,
+      "form": {
+        "x": 264.5,
+        "y": 546,
+        "width": 480,
+        "height": 396.1875,
+        "top": 546,
+        "right": 744.5,
+        "bottom": 942.1875,
+        "left": 264.5
+      },
+      "root": {
+        "x": 0,
+        "y": 0,
+        "width": 1009,
+        "height": 1074.1875,
+        "top": 0,
+        "right": 1009,
+        "bottom": 1074.1875,
+        "left": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 1006.1875,
+        "width": 1009,
+        "height": 68,
+        "top": 1006.1875,
+        "right": 1009,
+        "bottom": 1074.1875,
+        "left": 0
+      },
+      "aside": {
+        "x": 0,
+        "y": 92,
+        "width": 1009,
+        "height": 414,
+        "top": 92,
+        "right": 1009,
+        "bottom": 506,
+        "left": 0
+      },
+      "verse": {
+        "x": 56.3125,
+        "y": 250,
+        "width": 350,
+        "height": 192,
+        "top": 250,
+        "right": 406.3125,
+        "bottom": 442,
+        "left": 56.3125
+      },
+      "input": {
+        "x": 264.5,
+        "y": 748.1875,
+        "width": 480,
+        "height": 50,
+        "top": 748.1875,
+        "right": 744.5,
+        "bottom": 798.1875,
+        "left": 264.5
+      },
+      "inputFont": "16px",
+      "title": "Recuperar senha",
+      "titleSize": 34,
+      "titleFont": "\"Times New Roman\", Georgia, serif",
+      "photoLoaded": true,
+      "photoFilter": "none",
+      "verseText": "Cada um exerça o dom que recebeu para servir aos outros, administrando fielmente a graça de Deus em suas múltiplas formas.",
+      "method": "post",
+      "goldBottom": 158.53517150878906,
+      "narrativeTop": 166,
+      "actions": [
+        {
+          "name": "Enviar link de recuperação",
+          "rect": {
+            "x": 264.5,
+            "y": 822.1875,
+            "width": 480,
+            "height": 52,
+            "top": 822.1875,
+            "right": 744.5,
+            "bottom": 874.1875,
+            "left": 264.5
+          }
+        },
+        {
+          "name": "Voltar para o login",
+          "rect": {
+            "x": 427.5625,
+            "y": 898.1875,
+            "width": 153.875,
+            "height": 44,
+            "top": 898.1875,
+            "right": 581.4375,
+            "bottom": 942.1875,
+            "left": 427.5625
+          }
+        }
+      ]
+    },
+    {
+      "route": "login",
+      "width": 1280,
+      "height": 720,
+      "clientWidth": 1265,
+      "scrollWidth": 1265,
+      "scrollHeight": 805,
+      "innerHeight": 720,
+      "form": {
+        "x": 794.828125,
+        "y": 96,
+        "width": 401.0625,
+        "height": 620.75,
+        "top": 96,
+        "right": 1195.890625,
+        "bottom": 716.75,
+        "left": 794.828125
+      },
+      "root": {
+        "x": 0,
+        "y": 0,
+        "width": 1265,
+        "height": 804.75,
+        "top": 0,
+        "right": 1265,
+        "bottom": 804.75,
+        "left": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 756.75,
+        "width": 1265,
+        "height": 48,
+        "top": 756.75,
+        "right": 1265,
+        "bottom": 804.75,
+        "left": 0
+      },
+      "aside": {
+        "x": 0,
+        "y": 96,
+        "width": 759,
+        "height": 660.75,
+        "top": 96,
+        "right": 759,
+        "bottom": 756.75,
+        "left": 0
+      },
+      "verse": {
+        "x": 70.390625,
+        "y": 274.796875,
+        "width": 332.796875,
+        "height": 223.75,
+        "top": 274.796875,
+        "right": 403.1875,
+        "bottom": 498.546875,
+        "left": 70.390625
+      },
+      "input": {
+        "x": 794.828125,
+        "y": 326.25,
+        "width": 401.0625,
+        "height": 48,
+        "top": 326.25,
+        "right": 1195.890625,
+        "bottom": 374.25,
+        "left": 794.828125
+      },
+      "inputFont": "16px",
+      "title": "Acesse o United Team",
+      "titleSize": 42.624,
+      "titleFont": "\"Times New Roman\", Georgia, serif",
+      "photoLoaded": true,
+      "photoFilter": "none",
+      "verseText": "Cada um exerça o dom que recebeu para servir aos outros, administrando fielmente a graça de Deus em suas múltiplas formas.",
+      "method": "post",
+      "goldBottom": 171.0511016845703,
+      "narrativeTop": 186.796875,
+      "actions": [
+        {
+          "name": "Mostrar senha",
+          "rect": {
+            "x": 1147.890625,
+            "y": 428.25,
+            "width": 44,
+            "height": 44,
+            "top": 428.25,
+            "right": 1191.890625,
+            "bottom": 472.25,
+            "left": 1147.890625
+          }
+        },
+        {
+          "name": "Lembrar-me",
+          "rect": {
+            "x": 794.828125,
+            "y": 490.25,
+            "width": 103.25,
+            "height": 44,
+            "top": 490.25,
+            "right": 898.078125,
+            "bottom": 534.25,
+            "left": 794.828125
+          }
+        },
+        {
+          "name": "Esqueci minha senha",
+          "rect": {
+            "x": 1052.71875,
+            "y": 490.25,
+            "width": 143.171875,
+            "height": 44,
+            "top": 490.25,
+            "right": 1195.890625,
+            "bottom": 534.25,
+            "left": 1052.71875
+          }
+        },
+        {
+          "name": "Entrar",
+          "rect": {
+            "x": 794.828125,
+            "y": 558.25,
+            "width": 401.0625,
+            "height": 54,
+            "top": 558.25,
+            "right": 1195.890625,
+            "bottom": 612.25,
+            "left": 794.828125
+          }
+        },
+        {
+          "name": "Solicitar link de recuperação",
+          "rect": {
+            "x": 870.03125,
+            "y": 672.75,
+            "width": 250.640625,
+            "height": 44,
+            "top": 672.75,
+            "right": 1120.671875,
+            "bottom": 716.75,
+            "left": 870.03125
+          }
+        }
+      ]
+    },
+    {
+      "route": "recuperar-senha",
+      "width": 1280,
+      "height": 720,
+      "clientWidth": 1280,
+      "scrollWidth": 1280,
+      "scrollHeight": 720,
+      "innerHeight": 720,
+      "form": {
+        "x": 803.828125,
+        "y": 147.875,
+        "width": 407.0625,
+        "height": 432.25,
+        "top": 147.875,
+        "right": 1210.890625,
+        "bottom": 580.125,
+        "left": 803.828125
+      },
+      "root": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 720,
+        "top": 0,
+        "right": 1280,
+        "bottom": 720,
+        "left": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 672,
+        "width": 1280,
+        "height": 48,
+        "top": 672,
+        "right": 1280,
+        "bottom": 720,
+        "left": 0
+      },
+      "aside": {
+        "x": 0,
+        "y": 96,
+        "width": 768,
+        "height": 576,
+        "top": 96,
+        "right": 768,
+        "bottom": 672,
+        "left": 0
+      },
+      "verse": {
+        "x": 70.390625,
+        "y": 274.796875,
+        "width": 332.796875,
+        "height": 223.75,
+        "top": 274.796875,
+        "right": 403.1875,
+        "bottom": 498.546875,
+        "left": 70.390625
+      },
+      "input": {
+        "x": 803.828125,
+        "y": 378.125,
+        "width": 407.0625,
+        "height": 48,
+        "top": 378.125,
+        "right": 1210.890625,
+        "bottom": 426.125,
+        "left": 803.828125
+      },
+      "inputFont": "16px",
+      "title": "Recuperar senha",
+      "titleSize": 42.624,
+      "titleFont": "\"Times New Roman\", Georgia, serif",
+      "photoLoaded": true,
+      "photoFilter": "none",
+      "verseText": "Cada um exerça o dom que recebeu para servir aos outros, administrando fielmente a graça de Deus em suas múltiplas formas.",
+      "method": "post",
+      "goldBottom": 171.0511016845703,
+      "narrativeTop": 186.796875,
+      "actions": [
+        {
+          "name": "Enviar link de recuperação",
+          "rect": {
+            "x": 803.828125,
+            "y": 454.125,
+            "width": 407.0625,
+            "height": 54,
+            "top": 454.125,
+            "right": 1210.890625,
+            "bottom": 508.125,
+            "left": 803.828125
+          }
+        },
+        {
+          "name": "Voltar para o login",
+          "rect": {
+            "x": 930.421875,
+            "y": 536.125,
+            "width": 153.875,
+            "height": 44,
+            "top": 536.125,
+            "right": 1084.296875,
+            "bottom": 580.125,
+            "left": 930.421875
+          }
+        }
+      ]
+    },
+    {
+      "route": "login",
+      "width": 1440,
+      "height": 810,
+      "clientWidth": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 810,
+      "innerHeight": 810,
+      "form": {
+        "x": 904.3125,
+        "y": 96,
+        "width": 457.9375,
+        "height": 626.34375,
+        "top": 96,
+        "right": 1362.25,
+        "bottom": 722.34375,
+        "left": 904.3125
+      },
+      "root": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 810.34375,
+        "top": 0,
+        "right": 1440,
+        "bottom": 810.34375,
+        "left": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 762.34375,
+        "width": 1440,
+        "height": 48,
+        "top": 762.34375,
+        "right": 1440,
+        "bottom": 810.34375,
+        "left": 0
+      },
+      "aside": {
+        "x": 0,
+        "y": 96,
+        "width": 864,
+        "height": 666.34375,
+        "top": 96,
+        "right": 864,
+        "bottom": 762.34375,
+        "left": 0
+      },
+      "verse": {
+        "x": 79.1875,
+        "y": 290.890625,
+        "width": 374.390625,
+        "height": 236.875,
+        "top": 290.890625,
+        "right": 453.578125,
+        "bottom": 527.765625,
+        "left": 79.1875
+      },
+      "input": {
+        "x": 904.3125,
+        "y": 331.84375,
+        "width": 457.9375,
+        "height": 48,
+        "top": 331.84375,
+        "right": 1362.25,
+        "bottom": 379.84375,
+        "left": 904.3125
+      },
+      "inputFont": "16px",
+      "title": "Acesse o United Team",
+      "titleSize": 47.952,
+      "titleFont": "\"Times New Roman\", Georgia, serif",
+      "photoLoaded": true,
+      "photoFilter": "none",
+      "verseText": "Cada um exerça o dom que recebeu para servir aos outros, administrando fielmente a graça de Deus em suas múltiplas formas.",
+      "method": "post",
+      "goldBottom": 171.0511016845703,
+      "narrativeTop": 194.890625,
+      "actions": [
+        {
+          "name": "Mostrar senha",
+          "rect": {
+            "x": 1314.25,
+            "y": 433.84375,
+            "width": 44,
+            "height": 44,
+            "top": 433.84375,
+            "right": 1358.25,
+            "bottom": 477.84375,
+            "left": 1314.25
+          }
+        },
+        {
+          "name": "Lembrar-me",
+          "rect": {
+            "x": 904.3125,
+            "y": 495.84375,
+            "width": 103.25,
+            "height": 44,
+            "top": 495.84375,
+            "right": 1007.5625,
+            "bottom": 539.84375,
+            "left": 904.3125
+          }
+        },
+        {
+          "name": "Esqueci minha senha",
+          "rect": {
+            "x": 1219.078125,
+            "y": 495.84375,
+            "width": 143.171875,
+            "height": 44,
+            "top": 495.84375,
+            "right": 1362.25,
+            "bottom": 539.84375,
+            "left": 1219.078125
+          }
+        },
+        {
+          "name": "Entrar",
+          "rect": {
+            "x": 904.3125,
+            "y": 563.84375,
+            "width": 457.9375,
+            "height": 54,
+            "top": 563.84375,
+            "right": 1362.25,
+            "bottom": 617.84375,
+            "left": 904.3125
+          }
+        },
+        {
+          "name": "Solicitar link de recuperação",
+          "rect": {
+            "x": 1007.953125,
+            "y": 678.34375,
+            "width": 250.640625,
+            "height": 44,
+            "top": 678.34375,
+            "right": 1258.59375,
+            "bottom": 722.34375,
+            "left": 1007.953125
+          }
+        }
+      ]
+    },
+    {
+      "route": "recuperar-senha",
+      "width": 1440,
+      "height": 810,
+      "clientWidth": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 810,
+      "innerHeight": 810,
+      "form": {
+        "x": 904.3125,
+        "y": 190.078125,
+        "width": 457.9375,
+        "height": 437.84375,
+        "top": 190.078125,
+        "right": 1362.25,
+        "bottom": 627.921875,
+        "left": 904.3125
+      },
+      "root": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 810,
+        "top": 0,
+        "right": 1440,
+        "bottom": 810,
+        "left": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 762,
+        "width": 1440,
+        "height": 48,
+        "top": 762,
+        "right": 1440,
+        "bottom": 810,
+        "left": 0
+      },
+      "aside": {
+        "x": 0,
+        "y": 96,
+        "width": 864,
+        "height": 666,
+        "top": 96,
+        "right": 864,
+        "bottom": 762,
+        "left": 0
+      },
+      "verse": {
+        "x": 79.1875,
+        "y": 290.890625,
+        "width": 374.390625,
+        "height": 236.875,
+        "top": 290.890625,
+        "right": 453.578125,
+        "bottom": 527.765625,
+        "left": 79.1875
+      },
+      "input": {
+        "x": 904.3125,
+        "y": 425.921875,
+        "width": 457.9375,
+        "height": 48,
+        "top": 425.921875,
+        "right": 1362.25,
+        "bottom": 473.921875,
+        "left": 904.3125
+      },
+      "inputFont": "16px",
+      "title": "Recuperar senha",
+      "titleSize": 47.952,
+      "titleFont": "\"Times New Roman\", Georgia, serif",
+      "photoLoaded": true,
+      "photoFilter": "none",
+      "verseText": "Cada um exerça o dom que recebeu para servir aos outros, administrando fielmente a graça de Deus em suas múltiplas formas.",
+      "method": "post",
+      "goldBottom": 171.0511016845703,
+      "narrativeTop": 194.890625,
+      "actions": [
+        {
+          "name": "Enviar link de recuperação",
+          "rect": {
+            "x": 904.3125,
+            "y": 501.921875,
+            "width": 457.9375,
+            "height": 54,
+            "top": 501.921875,
+            "right": 1362.25,
+            "bottom": 555.921875,
+            "left": 904.3125
+          }
+        },
+        {
+          "name": "Voltar para o login",
+          "rect": {
+            "x": 1056.34375,
+            "y": 583.921875,
+            "width": 153.875,
+            "height": 44,
+            "top": 583.921875,
+            "right": 1210.21875,
+            "bottom": 627.921875,
+            "left": 1056.34375
+          }
+        }
+      ]
+    },
+    {
+      "route": "login",
+      "width": 1440,
+      "height": 900,
+      "clientWidth": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 900,
+      "innerHeight": 900,
+      "form": {
+        "x": 904.3125,
+        "y": 140.828125,
+        "width": 457.9375,
+        "height": 626.34375,
+        "top": 140.828125,
+        "right": 1362.25,
+        "bottom": 767.171875,
+        "left": 904.3125
+      },
+      "root": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 900,
+        "top": 0,
+        "right": 1440,
+        "bottom": 900,
+        "left": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 852,
+        "width": 1440,
+        "height": 48,
+        "top": 852,
+        "right": 1440,
+        "bottom": 900,
+        "left": 0
+      },
+      "aside": {
+        "x": 0,
+        "y": 96,
+        "width": 864,
+        "height": 756,
+        "top": 96,
+        "right": 864,
+        "bottom": 852,
+        "left": 0
+      },
+      "verse": {
+        "x": 79.1875,
+        "y": 299,
+        "width": 374.390625,
+        "height": 236.875,
+        "top": 299,
+        "right": 453.578125,
+        "bottom": 535.875,
+        "left": 79.1875
+      },
+      "input": {
+        "x": 904.3125,
+        "y": 376.671875,
+        "width": 457.9375,
+        "height": 48,
+        "top": 376.671875,
+        "right": 1362.25,
+        "bottom": 424.671875,
+        "left": 904.3125
+      },
+      "inputFont": "16px",
+      "title": "Acesse o United Team",
+      "titleSize": 47.952,
+      "titleFont": "\"Times New Roman\", Georgia, serif",
+      "photoLoaded": true,
+      "photoFilter": "none",
+      "verseText": "Cada um exerça o dom que recebeu para servir aos outros, administrando fielmente a graça de Deus em suas múltiplas formas.",
+      "method": "post",
+      "goldBottom": 171.0511016845703,
+      "narrativeTop": 203,
+      "actions": [
+        {
+          "name": "Mostrar senha",
+          "rect": {
+            "x": 1314.25,
+            "y": 478.671875,
+            "width": 44,
+            "height": 44,
+            "top": 478.671875,
+            "right": 1358.25,
+            "bottom": 522.671875,
+            "left": 1314.25
+          }
+        },
+        {
+          "name": "Lembrar-me",
+          "rect": {
+            "x": 904.3125,
+            "y": 540.671875,
+            "width": 103.25,
+            "height": 44,
+            "top": 540.671875,
+            "right": 1007.5625,
+            "bottom": 584.671875,
+            "left": 904.3125
+          }
+        },
+        {
+          "name": "Esqueci minha senha",
+          "rect": {
+            "x": 1219.078125,
+            "y": 540.671875,
+            "width": 143.171875,
+            "height": 44,
+            "top": 540.671875,
+            "right": 1362.25,
+            "bottom": 584.671875,
+            "left": 1219.078125
+          }
+        },
+        {
+          "name": "Entrar",
+          "rect": {
+            "x": 904.3125,
+            "y": 608.671875,
+            "width": 457.9375,
+            "height": 54,
+            "top": 608.671875,
+            "right": 1362.25,
+            "bottom": 662.671875,
+            "left": 904.3125
+          }
+        },
+        {
+          "name": "Solicitar link de recuperação",
+          "rect": {
+            "x": 1007.953125,
+            "y": 723.171875,
+            "width": 250.640625,
+            "height": 44,
+            "top": 723.171875,
+            "right": 1258.59375,
+            "bottom": 767.171875,
+            "left": 1007.953125
+          }
+        }
+      ]
+    },
+    {
+      "route": "recuperar-senha",
+      "width": 1440,
+      "height": 900,
+      "clientWidth": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 900,
+      "innerHeight": 900,
+      "form": {
+        "x": 904.3125,
+        "y": 235.078125,
+        "width": 457.9375,
+        "height": 437.84375,
+        "top": 235.078125,
+        "right": 1362.25,
+        "bottom": 672.921875,
+        "left": 904.3125
+      },
+      "root": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 900,
+        "top": 0,
+        "right": 1440,
+        "bottom": 900,
+        "left": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 852,
+        "width": 1440,
+        "height": 48,
+        "top": 852,
+        "right": 1440,
+        "bottom": 900,
+        "left": 0
+      },
+      "aside": {
+        "x": 0,
+        "y": 96,
+        "width": 864,
+        "height": 756,
+        "top": 96,
+        "right": 864,
+        "bottom": 852,
+        "left": 0
+      },
+      "verse": {
+        "x": 79.1875,
+        "y": 299,
+        "width": 374.390625,
+        "height": 236.875,
+        "top": 299,
+        "right": 453.578125,
+        "bottom": 535.875,
+        "left": 79.1875
+      },
+      "input": {
+        "x": 904.3125,
+        "y": 470.921875,
+        "width": 457.9375,
+        "height": 48,
+        "top": 470.921875,
+        "right": 1362.25,
+        "bottom": 518.921875,
+        "left": 904.3125
+      },
+      "inputFont": "16px",
+      "title": "Recuperar senha",
+      "titleSize": 47.952,
+      "titleFont": "\"Times New Roman\", Georgia, serif",
+      "photoLoaded": true,
+      "photoFilter": "none",
+      "verseText": "Cada um exerça o dom que recebeu para servir aos outros, administrando fielmente a graça de Deus em suas múltiplas formas.",
+      "method": "post",
+      "goldBottom": 171.0511016845703,
+      "narrativeTop": 203,
+      "actions": [
+        {
+          "name": "Enviar link de recuperação",
+          "rect": {
+            "x": 904.3125,
+            "y": 546.921875,
+            "width": 457.9375,
+            "height": 54,
+            "top": 546.921875,
+            "right": 1362.25,
+            "bottom": 600.921875,
+            "left": 904.3125
+          }
+        },
+        {
+          "name": "Voltar para o login",
+          "rect": {
+            "x": 1056.34375,
+            "y": 628.921875,
+            "width": 153.875,
+            "height": 44,
+            "top": 628.921875,
+            "right": 1210.21875,
+            "bottom": 672.921875,
+            "left": 1056.34375
+          }
+        }
+      ]
+    },
+    {
+      "route": "login",
+      "width": 1920,
+      "height": 1080,
+      "clientWidth": 1920,
+      "scrollWidth": 1920,
+      "scrollHeight": 1080,
+      "innerHeight": 1080,
+      "form": {
+        "x": 1281.03125,
+        "y": 230.796875,
+        "width": 460,
+        "height": 626.390625,
+        "top": 230.796875,
+        "right": 1741.03125,
+        "bottom": 857.1875,
+        "left": 1281.03125
+      },
+      "root": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 1080,
+        "top": 0,
+        "right": 1920,
+        "bottom": 1080,
+        "left": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 1032,
+        "width": 1920,
+        "height": 48,
+        "top": 1032,
+        "right": 1920,
+        "bottom": 1080,
+        "left": 0
+      },
+      "aside": {
+        "x": 0,
+        "y": 96,
+        "width": 1152,
+        "height": 936,
+        "top": 96,
+        "right": 1152,
+        "bottom": 1032,
+        "left": 0
+      },
+      "verse": {
+        "x": 105.59375,
+        "y": 323.1875,
+        "width": 420,
+        "height": 217.375,
+        "top": 323.1875,
+        "right": 525.59375,
+        "bottom": 540.5625,
+        "left": 105.59375
+      },
+      "input": {
+        "x": 1281.03125,
+        "y": 466.6875,
+        "width": 460,
+        "height": 48,
+        "top": 466.6875,
+        "right": 1741.03125,
+        "bottom": 514.6875,
+        "left": 1281.03125
+      },
+      "inputFont": "16px",
+      "title": "Acesse o United Team",
+      "titleSize": 48,
+      "titleFont": "\"Times New Roman\", Georgia, serif",
+      "photoLoaded": true,
+      "photoFilter": "none",
+      "verseText": "Cada um exerça o dom que recebeu para servir aos outros, administrando fielmente a graça de Deus em suas múltiplas formas.",
+      "method": "post",
+      "goldBottom": 171.0511016845703,
+      "narrativeTop": 219.1875,
+      "actions": [
+        {
+          "name": "Mostrar senha",
+          "rect": {
+            "x": 1693.03125,
+            "y": 568.6875,
+            "width": 44,
+            "height": 44,
+            "top": 568.6875,
+            "right": 1737.03125,
+            "bottom": 612.6875,
+            "left": 1693.03125
+          }
+        },
+        {
+          "name": "Lembrar-me",
+          "rect": {
+            "x": 1281.03125,
+            "y": 630.6875,
+            "width": 103.25,
+            "height": 44,
+            "top": 630.6875,
+            "right": 1384.28125,
+            "bottom": 674.6875,
+            "left": 1281.03125
+          }
+        },
+        {
+          "name": "Esqueci minha senha",
+          "rect": {
+            "x": 1597.859375,
+            "y": 630.6875,
+            "width": 143.171875,
+            "height": 44,
+            "top": 630.6875,
+            "right": 1741.03125,
+            "bottom": 674.6875,
+            "left": 1597.859375
+          }
+        },
+        {
+          "name": "Entrar",
+          "rect": {
+            "x": 1281.03125,
+            "y": 698.6875,
+            "width": 460,
+            "height": 54,
+            "top": 698.6875,
+            "right": 1741.03125,
+            "bottom": 752.6875,
+            "left": 1281.03125
+          }
+        },
+        {
+          "name": "Solicitar link de recuperação",
+          "rect": {
+            "x": 1385.703125,
+            "y": 813.1875,
+            "width": 250.640625,
+            "height": 44,
+            "top": 813.1875,
+            "right": 1636.34375,
+            "bottom": 857.1875,
+            "left": 1385.703125
+          }
+        }
+      ]
+    },
+    {
+      "route": "recuperar-senha",
+      "width": 1920,
+      "height": 1080,
+      "clientWidth": 1920,
+      "scrollWidth": 1920,
+      "scrollHeight": 1080,
+      "innerHeight": 1080,
+      "form": {
+        "x": 1281.03125,
+        "y": 325.046875,
+        "width": 460,
+        "height": 437.890625,
+        "top": 325.046875,
+        "right": 1741.03125,
+        "bottom": 762.9375,
+        "left": 1281.03125
+      },
+      "root": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 1080,
+        "top": 0,
+        "right": 1920,
+        "bottom": 1080,
+        "left": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 1032,
+        "width": 1920,
+        "height": 48,
+        "top": 1032,
+        "right": 1920,
+        "bottom": 1080,
+        "left": 0
+      },
+      "aside": {
+        "x": 0,
+        "y": 96,
+        "width": 1152,
+        "height": 936,
+        "top": 96,
+        "right": 1152,
+        "bottom": 1032,
+        "left": 0
+      },
+      "verse": {
+        "x": 105.59375,
+        "y": 323.1875,
+        "width": 420,
+        "height": 217.375,
+        "top": 323.1875,
+        "right": 525.59375,
+        "bottom": 540.5625,
+        "left": 105.59375
+      },
+      "input": {
+        "x": 1281.03125,
+        "y": 560.9375,
+        "width": 460,
+        "height": 48,
+        "top": 560.9375,
+        "right": 1741.03125,
+        "bottom": 608.9375,
+        "left": 1281.03125
+      },
+      "inputFont": "16px",
+      "title": "Recuperar senha",
+      "titleSize": 48,
+      "titleFont": "\"Times New Roman\", Georgia, serif",
+      "photoLoaded": true,
+      "photoFilter": "none",
+      "verseText": "Cada um exerça o dom que recebeu para servir aos outros, administrando fielmente a graça de Deus em suas múltiplas formas.",
+      "method": "post",
+      "goldBottom": 171.0511016845703,
+      "narrativeTop": 219.1875,
+      "actions": [
+        {
+          "name": "Enviar link de recuperação",
+          "rect": {
+            "x": 1281.03125,
+            "y": 636.9375,
+            "width": 460,
+            "height": 54,
+            "top": 636.9375,
+            "right": 1741.03125,
+            "bottom": 690.9375,
+            "left": 1281.03125
+          }
+        },
+        {
+          "name": "Voltar para o login",
+          "rect": {
+            "x": 1434.09375,
+            "y": 718.9375,
+            "width": 153.875,
+            "height": 44,
+            "top": 718.9375,
+            "right": 1587.96875,
+            "bottom": 762.9375,
+            "left": 1434.09375
+          }
+        }
+      ]
+    }
+  ],
+  "pageErrors": [],
+  "total": 309,
+  "passed": 309,
+  "failed": []
+}

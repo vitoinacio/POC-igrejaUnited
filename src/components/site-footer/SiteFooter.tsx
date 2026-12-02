@@ -37,7 +37,7 @@ export function SiteFooter() {
             Imagens ilustrativas · <MotionToggle />
           </p>
           <Link href="/login" className="leaders-link">
-            Área de líderes
+            United Team
           </Link>
         </div>
       </div>

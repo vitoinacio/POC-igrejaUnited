@@ -1,0 +1,41 @@
+{
+  "note": "Static rendering of the production component; no endpoint call or successful recovery is simulated in the application.",
+  "checks": [
+    {
+      "name": "Neutral confirmation copy",
+      "passed": true
+    },
+    {
+      "name": "No account enumeration",
+      "passed": true
+    },
+    {
+      "name": "Spam guidance",
+      "passed": true
+    },
+    {
+      "name": "1440: confirmation layout",
+      "passed": true,
+      "metrics": {
+        "overflow": false,
+        "title": "Confira seu e-mail.",
+        "actions": [
+          54,
+          44
+        ]
+      }
+    },
+    {
+      "name": "390: confirmation layout",
+      "passed": true,
+      "metrics": {
+        "overflow": false,
+        "title": "Confira seu e-mail.",
+        "actions": [
+          52,
+          44
+        ]
+      }
+    }
+  ]
+}
