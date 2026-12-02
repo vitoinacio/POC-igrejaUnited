@@ -1,13 +1,14 @@
+import { continuityStyles } from "@/components/editorial/continuity.styles";
+import { cn } from "@/lib/utils";
 import { PageHero } from "@/components/page-hero";
 import { Invitation } from "@/components/editorial/Invitation";
 import { HistorySection } from "../components/HistorySection";
 import { PurposeSection } from "../components/PurposeSection";
 import { TimelineSection } from "../components/TimelineSection";
 import { LeadershipSection } from "../components/LeadershipSection";
-import "./about.css";
 export function SobreView() {
   return (
-    <div className="ed-page about-view">
+    <div className={cn("ed-page about-view", continuityStyles.edPage)}>
       <PageHero
         eyebrow="SOBRE NÓS"
         title={

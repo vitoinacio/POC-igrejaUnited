@@ -1,10 +1,14 @@
+import { aboutStyles } from "../styles/about.styles";
+import { cn } from "@/lib/utils";
 import { SectionTransition } from "@/components/editorial/SectionTransition";
 import Image from "next/image";
 import { timeline } from "../about.data";
 import { RioBackdrop } from "@/components/apostles-story/RioBackdrop";
 export function TimelineSection() {
   return (
-    <section className="ed-band about-timeline">
+    <section
+      className={cn("ed-band about-timeline", aboutStyles.aboutTimeline)}
+    >
       <SectionTransition />
       <RioBackdrop />
       <div>
@@ -19,7 +23,7 @@ export function TimelineSection() {
       <ol>
         {timeline.map((item) => (
           <li key={item.title}>
-            <div className="timeline-photo">
+            <div className={cn("timeline-photo", aboutStyles.timelinePhoto)}>
               <Image
                 unoptimized
                 src={item.image}

@@ -1,11 +1,12 @@
+import { continuityStyles } from "@/components/editorial/continuity.styles";
+import { cn } from "@/lib/utils";
 import { PageHero } from "@/components/page-hero";
 import { Invitation } from "@/components/editorial/Invitation";
 import { VolunteerCatalog } from "../components/VolunteerCatalog";
 import { VolunteerProcess } from "../components/VolunteerProcess";
-import "./volunteer.css";
 export function VoluntariadoView() {
   return (
-    <div className="ed-page volunteer-view">
+    <div className={cn("ed-page volunteer-view", continuityStyles.edPage)}>
       <PageHero
         eyebrow="VOLUNTARIADO"
         title={

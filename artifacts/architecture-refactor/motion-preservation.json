@@ -1,0 +1,12 @@
+[
+  {
+    "file": "src/app/(public)/(site)/(home)/utils/home-motion.ts",
+    "beforeSha256": "0d10e3f97d8020d3a8fb4679ef759b9b8eae7152f6ac37bbac7e71093d924437",
+    "afterSha256": "0d10e3f97d8020d3a8fb4679ef759b9b8eae7152f6ac37bbac7e71093d924437"
+  },
+  {
+    "file": "src/components/editorial/wave-paths.ts",
+    "beforeSha256": "a869e7ce4a421ece907ff91decd3c28552f47c1fc62d33eb138d3c967a9e807b",
+    "afterSha256": "a869e7ce4a421ece907ff91decd3c28552f47c1fc62d33eb138d3c967a9e807b"
+  }
+]

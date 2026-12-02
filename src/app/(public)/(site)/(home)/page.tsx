@@ -1,7 +1,4 @@
-import {
-  CampusPage,
-  type CampusSearchParams,
-} from "@/components/campuses/CampusPage";
+import { CampusPage, type CampusSearchParams } from "@/shared/campuses/server";
 import { HomeView } from "./view/home-view";
 
 export default function Page({

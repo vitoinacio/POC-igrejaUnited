@@ -1,10 +1,14 @@
+import { schoolsStyles } from "../styles/schools.styles";
+import { cn } from "@/lib/utils";
 import { SectionTransition } from "@/components/editorial/SectionTransition";
 import { BookOpen, Sprout, UsersRound } from "lucide-react";
 import { schoolValues } from "../schools.data";
 const icons = { BookOpen, Sprout, UsersRound };
 export function SchoolBenefits() {
   return (
-    <section className="ed-band school-benefits">
+    <section
+      className={cn("ed-band school-benefits", schoolsStyles.schoolBenefits)}
+    >
       <SectionTransition />
       <div>
         <p className="px-eyebrow">O QUE VOCÊ VAI VIVER</p>

@@ -1,13 +1,21 @@
 "use client";
+import { volunteerStyles } from "../styles/volunteer.styles";
+import { cn } from "@/lib/utils";
 import { SectionTransition } from "@/components/editorial/SectionTransition";
-import { CampusSelector } from "@/components/campuses/CampusSelector";
-import { useCampus } from "@/components/campuses/campus-context";
+import { CampusSelector, useCampus } from "@/shared/campuses";
+
 import { volunteerTeams } from "../volunteer.data";
 import { VolunteerTeamCard } from "./VolunteerTeamCard";
 export function VolunteerCatalog() {
   const { campus } = useCampus();
   return (
-    <section id="equipes" className="ed-band volunteer-catalog">
+    <section
+      id="equipes"
+      className={cn(
+        "ed-band volunteer-catalog",
+        volunteerStyles.volunteerCatalog,
+      )}
+    >
       <SectionTransition shape="a" />
       <div>
         <p className="px-eyebrow">UM CORAÇÃO DISPONÍVEL</p>
@@ -27,7 +35,7 @@ export function VolunteerCatalog() {
           Como servir em {campus.shortName}: confirme a disponibilidade das
           equipes com a liderança local.
         </p>
-        <div className="volunteer-teams">
+        <div className={cn("volunteer-teams", volunteerStyles.volunteerTeams)}>
           {volunteerTeams.map((team) => (
             <VolunteerTeamCard key={team.title} team={team} />
           ))}

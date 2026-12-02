@@ -1,8 +1,8 @@
 ---
-gerado: 2026-11-27
-scanned_at: 2026-11-27
+gerado: 2026-12-02
+scanned_at: 2026-12-02
 auto_detectado: true
-sources: [package.json, package-lock.json, tsconfig.json, next.config.mjs, components.json, src/app/, src/components/, public/]
+sources: [package.json, package-lock.json, tsconfig.json, next.config.mjs, components.json, src/app/, src/components/, src/shared/, public/]
 ---
 # Stack do Projeto
 
@@ -13,18 +13,19 @@ sources: [package.json, package-lock.json, tsconfig.json, next.config.mjs, compo
 **UI:** Tailwind CSS 4.3.3, shadcn 4.21.0 (base-nova), Base UI, primitivas Radix e lucide-react.
 **ORM / Banco:** não detectado.
 **Validação:** campos HTML required/type=email no login; biblioteca de schemas não detectada.
-**Test Runner:** não detectado; não há script test em package.json.
+**Test Runner:** runner nativo do Node; npm test valida o modelo puro de campus e as fronteiras arquiteturais.
 **Linter / Formatter:** ferramenta dedicada não detectada. Os scripts lint e typecheck executam o mesmo comando: tsc --noEmit.
-**Dados:** arquivos locais *.data.ts por página e constantes globais de navegação/horários; serviços HTTP e endpoints da aplicação não detectados em src/.
+**Dados:** arquivos locais por página; modelo compartilhado em src/shared/campuses/model/. Não há serviço HTTP ou endpoint da aplicação em src/.
 
 ## Estrutura de Pastas (detectada)
 
 - src/app/(public)/(site)/: páginas institucionais e layout com cabeçalho/rodapé.
-- src/app/(public)/login/: acesso demonstrativo da liderança, com layout próprio.
+- src/app/(public)/(auth)/: login demonstrativo e recuperação de senha, com layout próprio.
 - src/app/(private)/: layout administrativo e dashboard.
 - src/components/: componentes reutilizáveis por domínio; primitivas em ui/.
-- src/constants/, src/types/: navegação e horários compartilhados.
-- src/hooks/: use-mobile, consumido pela primitiva de sidebar.
+- src/shared/campuses/ e src/shared/auth/: módulos compartilhados, com interfaces públicas explícitas.
+- src/constants/: dados institucionais compartilhados.
+- src/hooks/: preferência de movimento compartilhada entre site e autenticação.
 - src/lib/: utilitário cn para composição de classes.
 - public/images/ e public/calendar/: imagens locais e três agendas .ics recorrentes.
 - .synapos/ e .claude/: protocolos, templates, skills e integração do Synapos.

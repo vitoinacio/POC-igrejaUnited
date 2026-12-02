@@ -1,27 +1,40 @@
 "use client";
+import { ugroupsStyles } from "../styles/ugroups.styles";
+import { campusesStyles } from "@/shared/campuses/styles";
+import { cn } from "@/lib/utils";
 import { SectionTransition } from "@/components/editorial/SectionTransition";
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import Image from "next/image";
 import { EmptyState } from "@/components/editorial/EmptyState";
-import { useCampus } from "@/components/campuses/campus-context";
-import { groupCategories } from "@/services/campuses/campus.data";
+import { useCampus } from "@/shared/campuses";
 import {
+  groupCategories,
   campusContact,
   getCampusGroups,
-} from "@/services/campuses/campus.service";
+} from "@/shared/campuses/model";
+
 import { GroupCard } from "./GroupCard";
 export function GroupResults() {
   const { campus } = useCampus();
   const [profile, setProfile] = useState("Todos");
-  const groups = useMemo(
-    () => getCampusGroups(campus.id, profile),
-    [campus.id, profile],
-  );
+  const groups = getCampusGroups(campus.id, profile);
   const allGroups = getCampusGroups(campus.id);
   return (
-    <section id="ugroups" className="ed-band ugroups-results campus-panel">
+    <section
+      id="ugroups"
+      className={cn(
+        "ed-band ugroups-results campus-panel",
+        ugroupsStyles.ugroupsResults,
+        campusesStyles.campusPanel,
+      )}
+    >
       <SectionTransition />
-      <div className="ugroups-results-heading">
+      <div
+        className={cn(
+          "ugroups-results-heading",
+          ugroupsStyles.ugroupsResultsHeading,
+        )}
+      >
         <p className="px-eyebrow">UGROUPS DESTE CAMPUS</p>
         <h2>
           UGroups
@@ -31,7 +44,7 @@ export function GroupResults() {
         <p>Veja os grupos publicados para esta unidade.</p>
       </div>
       <div>
-        <p className="ugroups-context">
+        <p className={cn("ugroups-context", ugroupsStyles.ugroupsContext)}>
           <strong>UGroups do campus {campus.shortName}</strong>
           <span>Abaixo estão apenas os grupos desta unidade.</span>
         </p>
@@ -55,13 +68,13 @@ export function GroupResults() {
           {groups.length} grupos publicados · {campus.shortName}
         </p>
         {groups.length ? (
-          <div className="ugroups-rail">
+          <div className={cn("ugroups-rail", ugroupsStyles.ugroupsRail)}>
             {groups.map((group) => (
               <GroupCard key={group.id} group={group} campus={campus} />
             ))}
           </div>
         ) : (
-          <div className="ugroups-empty">
+          <div className={cn("ugroups-empty", ugroupsStyles.ugroupsEmpty)}>
             <Image
               unoptimized
               src="/images/editorial-official/ugroups.webp"

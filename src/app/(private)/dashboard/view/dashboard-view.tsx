@@ -1,9 +1,7 @@
-import { getDashboardViewModel } from "../viewmodels/dashboard.viewmodel";
+import { cards } from "../dashboard.data";
 import { Card, CardContent } from "@/components/ui/card";
 
 export function DashboardView() {
-  const { cards } = getDashboardViewModel();
-
   return (
     <section className="page-shell section-space">
       <p className="eyebrow">Dashboard</p>
@@ -18,7 +16,9 @@ export function DashboardView() {
               <CardContent>
                 <I className="h-6 w-6 text-primary" />
                 <h2 className="mt-5 font-serif text-2xl">{title}</h2>
-                <p className="mt-2 text-sm leading-6 text-muted-foreground">{text}</p>
+                <p className="mt-2 text-sm leading-6 text-muted-foreground">
+                  {text}
+                </p>
               </CardContent>
             </Card>
           );

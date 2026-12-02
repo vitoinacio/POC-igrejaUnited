@@ -1,8 +1,5 @@
 import type { Metadata } from "next";
-import {
-  CampusPage,
-  type CampusSearchParams,
-} from "@/components/campuses/CampusPage";
+import { CampusPage, type CampusSearchParams } from "@/shared/campuses/server";
 import { EscolasView } from "./view/escolas-view";
 export const metadata: Metadata = {
   title: "Escolas",

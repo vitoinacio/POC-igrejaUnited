@@ -1,3 +1,5 @@
+import { schoolsStyles } from "../styles/schools.styles";
+import { cn } from "@/lib/utils";
 import {
   Accordion,
   AccordionItem,
@@ -7,7 +9,10 @@ import {
 import { faqItems } from "../schools.data";
 export function SchoolFaq() {
   return (
-    <section id="como-participar" className="ed-band school-faq">
+    <section
+      id="como-participar"
+      className={cn("ed-band school-faq", schoolsStyles.schoolFaq)}
+    >
       <div>
         <p className="px-eyebrow">DÚVIDAS FREQUENTES</p>
         <h2>

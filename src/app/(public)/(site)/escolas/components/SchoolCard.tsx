@@ -1,8 +1,10 @@
 "use client";
+import { schoolsStyles } from "../styles/schools.styles";
+import { cn } from "@/lib/utils";
 import Image from "next/image";
 import { DetailDialog } from "@/components/detail-dialog/DetailDialog";
-import { useCampus } from "@/components/campuses/campus-context";
-import { campusHref } from "@/services/campuses/campus.service";
+import { useCampus } from "@/shared/campuses";
+import { campusHref } from "@/shared/campuses/model";
 import type { School } from "../schools.types";
 export function SchoolCard({
   school,
@@ -13,9 +15,9 @@ export function SchoolCard({
 }) {
   const { campus } = useCampus();
   return (
-    <article className="school-step">
+    <article className={cn("school-step", schoolsStyles.schoolStep)}>
       <DetailDialog
-        className="school-card"
+        className={cn("school-card", schoolsStyles.schoolCard)}
         title={school.title}
         description={school.description}
         eyebrow={"ETAPA " + (index + 1) + " · FORMAÇÃO RECOMENDADA"}
@@ -28,7 +30,9 @@ export function SchoolCard({
           label: "Consultar turmas",
         }}
       >
-        <span className="school-card-photo">
+        <span
+          className={cn("school-card-photo", schoolsStyles.schoolCardPhoto)}
+        >
           <Image
             unoptimized
             src={school.image}
@@ -37,8 +41,10 @@ export function SchoolCard({
             sizes="(max-width:740px) 175px, 25vw"
           />
         </span>
-        <span className="school-number">{index + 1}</span>
-        <span className="school-card-body">
+        <span className={cn("school-number", schoolsStyles.schoolNumber)}>
+          {index + 1}
+        </span>
+        <span className={cn("school-card-body", schoolsStyles.schoolCardBody)}>
           <span role="heading" aria-level={3}>
             {school.title}
           </span>

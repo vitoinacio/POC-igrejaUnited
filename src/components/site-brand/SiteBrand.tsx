@@ -3,15 +3,13 @@ import { cn } from "@/lib/utils";
 
 interface SiteBrandProps {
   className?: string;
-  onNavigate?: () => void;
 }
 
-export function SiteBrand({ className, onNavigate }: SiteBrandProps) {
+export function SiteBrand({ className }: SiteBrandProps) {
   return (
     <Link
       href="/"
       aria-label="Igreja United — início"
-      onClick={onNavigate}
       className={cn("site-brand", className)}
     >
       <span aria-hidden="true" className="mark">

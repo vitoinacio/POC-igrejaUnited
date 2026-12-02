@@ -1,0 +1,22 @@
+﻿[
+    {
+        "script":  "lint",
+        "exitCode":  0,
+        "log":  "artifacts/architecture-refactor/lint.log"
+    },
+    {
+        "script":  "typecheck",
+        "exitCode":  0,
+        "log":  "artifacts/architecture-refactor/typecheck.log"
+    },
+    {
+        "script":  "check:architecture",
+        "exitCode":  0,
+        "log":  "artifacts/architecture-refactor/check-architecture.log"
+    },
+    {
+        "script":  "test",
+        "exitCode":  0,
+        "log":  "artifacts/architecture-refactor/test.log"
+    }
+]

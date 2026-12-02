@@ -1,25 +1,42 @@
 "use client";
+import { agendaStyles } from "../styles/agenda.styles";
+import { campusesStyles } from "@/shared/campuses/styles";
+import { cn } from "@/lib/utils";
 import { SectionTransition } from "@/components/editorial/SectionTransition";
 import { CalendarDays, Layers } from "lucide-react";
-import { CampusSelector } from "@/components/campuses/CampusSelector";
-import { CampusFeature } from "@/components/campuses/CampusFeature";
-import { WeeklySchedule } from "@/components/campuses/WeeklySchedule";
-import { SeriesCarousel } from "@/components/campuses/SeriesCarousel";
-import { useCampus } from "@/components/campuses/campus-context";
+import {
+  CampusSelector,
+  CampusFeature,
+  WeeklySchedule,
+  SeriesCarousel,
+  useCampus,
+} from "@/shared/campuses";
+
 import { AgendaResults } from "./AgendaResults";
 export function AgendaDashboard({ initialType }: { initialType?: string }) {
   const { campus } = useCampus();
   return (
-    <section className="ed-band agenda-dashboard">
+    <section
+      className={cn("ed-band agenda-dashboard", agendaStyles.agendaDashboard)}
+    >
       <SectionTransition />
       <CampusSelector />
       <div
         key={campus.id}
-        className="agenda-campus-panel campus-panel"
+        className={cn(
+          "agenda-campus-panel campus-panel",
+          agendaStyles.agendaCampusPanel,
+          campusesStyles.campusPanel,
+        )}
         aria-label={"Programação de " + campus.shortName}
       >
         <CampusFeature agenda />
-        <div className="agenda-weekly-desktop">
+        <div
+          className={cn(
+            "agenda-weekly-desktop",
+            agendaStyles.agendaWeeklyDesktop,
+          )}
+        >
           <p className="px-eyebrow">PROGRAMAÇÃO · {campus.shortName}</p>
           <WeeklySchedule campus={campus} />
           <p className="ed-data-note">
@@ -28,7 +45,7 @@ export function AgendaDashboard({ initialType }: { initialType?: string }) {
         </div>
         <SeriesCarousel campus={campus} />
       </div>
-      <div className="agenda-next">
+      <div className={cn("agenda-next", agendaStyles.agendaNext)}>
         <aside>
           <article>
             <CalendarDays size={32} strokeWidth={1.5} aria-hidden="true" />

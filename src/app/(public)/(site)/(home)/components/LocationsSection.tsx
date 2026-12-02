@@ -1,10 +1,11 @@
 "use client";
+import { homeStyles } from "../styles/home.styles";
+import { cn } from "@/lib/utils";
 import Link from "next/link";
-import { CampusFeature } from "@/components/campuses/CampusFeature";
-import { CampusDetails } from "@/components/campuses/CampusDetails";
-import { useCampus } from "@/components/campuses/campus-context";
-import { campuses } from "@/services/campuses/campus.data";
-import { campusHref } from "@/services/campuses/campus.service";
+import { CampusFeature, CampusDetails, useCampus } from "@/shared/campuses";
+
+import { campuses, campusHref } from "@/shared/campuses/model";
+
 import { PaperWave } from "@/components/editorial/PaperWave";
 export function LocationsSection() {
   const { campus } = useCampus();
@@ -12,8 +13,11 @@ export function LocationsSection() {
     .filter((c) => c.id !== campus.id && c.source.status !== "pending")
     .slice(0, 3);
   return (
-    <section className="px-units home-units" aria-labelledby="units-title">
-      <div className="home-units-heading">
+    <section
+      className={cn("px-units home-units", homeStyles.homeUnits)}
+      aria-labelledby="units-title"
+    >
+      <div className={cn("home-units-heading", homeStyles.homeUnitsHeading)}>
         <p className="px-eyebrow">NOSSAS UNIDADES</p>
         <h2 id="units-title">
           Uma igreja.
@@ -23,9 +27,13 @@ export function LocationsSection() {
         <p>Encontre uma comunidade perto de você.</p>
       </div>
       <CampusFeature />
-      <div className="home-unit-links">
+      <div className={cn("home-unit-links", homeStyles.homeUnitLinks)}>
         {others.map((unit) => (
-          <CampusDetails key={unit.id} campus={unit} className="home-unit-link">
+          <CampusDetails
+            key={unit.id}
+            campus={unit}
+            className={cn("home-unit-link", homeStyles.homeUnitLink)}
+          >
             <span>
               <span>{unit.name}</span>
               <small>{unit.city ?? unit.region}</small>

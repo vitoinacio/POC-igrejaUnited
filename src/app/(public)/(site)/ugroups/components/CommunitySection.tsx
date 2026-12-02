@@ -1,8 +1,15 @@
+import { ugroupsStyles } from "../styles/ugroups.styles";
+import { cn } from "@/lib/utils";
 import { SectionTransition } from "@/components/editorial/SectionTransition";
 import Image from "next/image";
 export function CommunitySection() {
   return (
-    <section className="ed-band ed-teal ugroups-community">
+    <section
+      className={cn(
+        "ed-band ed-teal ugroups-community",
+        ugroupsStyles.ugroupsCommunity,
+      )}
+    >
       <SectionTransition />
       <div>
         <p className="px-eyebrow">VIDA EM COMUNIDADE</p>
@@ -13,7 +20,12 @@ export function CommunitySection() {
         </h2>
         <p>A amizade e o discipulado fazem parte de caminhar junto.</p>
       </div>
-      <div className="ugroups-community-photo">
+      <div
+        className={cn(
+          "ugroups-community-photo",
+          ugroupsStyles.ugroupsCommunityPhoto,
+        )}
+      >
         <Image
           unoptimized
           src="/images/editorial-official/recreio.webp"
@@ -22,7 +34,7 @@ export function CommunitySection() {
           sizes="(max-width:740px) 88vw, 40vw"
         />
       </div>
-      <p className="ugroups-editorial">
+      <p className={cn("ugroups-editorial", ugroupsStyles.ugroupsEditorial)}>
         A vida em comunidade nos aproxima, fortalece relacionamentos e nos ajuda
         a caminhar juntos na fé.
       </p>

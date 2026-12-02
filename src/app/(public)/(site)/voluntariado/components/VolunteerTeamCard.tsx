@@ -1,4 +1,6 @@
 "use client";
+import { volunteerStyles } from "../styles/volunteer.styles";
+import { cn } from "@/lib/utils";
 import Image from "next/image";
 import {
   HeartHandshake,
@@ -16,8 +18,8 @@ import {
   ConciergeBell,
 } from "lucide-react";
 import { DetailDialog } from "@/components/detail-dialog/DetailDialog";
-import { useCampus } from "@/components/campuses/campus-context";
-import { campusContact, campusHref } from "@/services/campuses/campus.service";
+import { useCampus } from "@/shared/campuses";
+import { campusContact, campusHref } from "@/shared/campuses/model";
 import { photoStyle } from "@/components/editorial/photo-treatment";
 import type { VolunteerTeam } from "../volunteer.types";
 const icons = {
@@ -47,7 +49,10 @@ export function VolunteerTeamCard({ team }: { team: VolunteerTeam }) {
   const photo = photos[team.title];
   return (
     <DetailDialog
-      className={"volunteer-team" + (photo ? " has-photo" : "")}
+      className={cn(
+        "volunteer-team" + (photo ? " has-photo" : ""),
+        volunteerStyles.volunteerTeam,
+      )}
       title={team.title}
       description={team.text}
       eyebrow={"SERVIR · " + campus.shortName}
@@ -71,8 +76,15 @@ export function VolunteerTeamCard({ team }: { team: VolunteerTeam }) {
           style={photoStyle(photo)}
         />
       )}
-      <span className="volunteer-team-shade" />
-      <span className="volunteer-team-copy">
+      <span
+        className={cn(
+          "volunteer-team-shade",
+          volunteerStyles.volunteerTeamShade,
+        )}
+      />
+      <span
+        className={cn("volunteer-team-copy", volunteerStyles.volunteerTeamCopy)}
+      >
         <Icon size={22} strokeWidth={1.5} aria-hidden="true" />
         <span role="heading" aria-level={3}>
           {team.title}

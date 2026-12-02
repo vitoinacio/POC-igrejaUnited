@@ -1,9 +1,17 @@
+import { volunteerStyles } from "../styles/volunteer.styles";
+import { cn } from "@/lib/utils";
 import { SectionTransition } from "@/components/editorial/SectionTransition";
 import Link from "next/link";
 import { volunteerSteps } from "../volunteer.data";
 export function VolunteerProcess() {
   return (
-    <section id="como-servir" className="ed-band ed-teal volunteer-process">
+    <section
+      id="como-servir"
+      className={cn(
+        "ed-band ed-teal volunteer-process",
+        volunteerStyles.volunteerProcess,
+      )}
+    >
       <SectionTransition />
       <div>
         <p className="px-eyebrow">COMO SERVIR</p>
@@ -19,7 +27,11 @@ export function VolunteerProcess() {
       </div>
       {volunteerSteps.map((step) => (
         <article key={step.number}>
-          <span className="ed-process-number">0{step.number}</span>
+          <span
+            className={cn("ed-process-number", volunteerStyles.edProcessNumber)}
+          >
+            0{step.number}
+          </span>
           <h3>{step.title}</h3>
           <p>{step.text}</p>
         </article>

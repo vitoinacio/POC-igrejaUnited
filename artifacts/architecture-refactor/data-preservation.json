@@ -1,0 +1,30 @@
+[
+  {
+    "file": "src/shared/campuses/model/campus.data.ts",
+    "unchanged": true
+  },
+  {
+    "file": "src/constants/church.ts",
+    "unchanged": true
+  },
+  {
+    "file": "src/app/(public)/(site)/voluntariado/volunteer.data.ts",
+    "unchanged": true
+  },
+  {
+    "file": "src/app/(public)/(site)/sobre-nos/about.data.ts",
+    "unchanged": true
+  },
+  {
+    "file": "src/app/(public)/(site)/escolas/schools.data.ts",
+    "unchanged": true
+  },
+  {
+    "file": "src/app/(public)/(site)/ugroups/ugroups.data.ts",
+    "unchanged": true
+  },
+  {
+    "file": "src/app/(public)/(site)/(home)/home.data.ts",
+    "unchanged": true
+  }
+]

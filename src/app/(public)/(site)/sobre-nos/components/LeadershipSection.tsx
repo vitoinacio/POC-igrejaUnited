@@ -1,8 +1,15 @@
+import { aboutStyles } from "../styles/about.styles";
+import { cn } from "@/lib/utils";
 import { SectionTransition } from "@/components/editorial/SectionTransition";
 import Image from "next/image";
 export function LeadershipSection() {
   return (
-    <section className="ed-band ed-teal about-leadership">
+    <section
+      className={cn(
+        "ed-band ed-teal about-leadership",
+        aboutStyles.aboutLeadership,
+      )}
+    >
       <SectionTransition />
       <div>
         <p className="px-eyebrow">NOSSOS APÓSTOLOS</p>
@@ -16,7 +23,9 @@ export function LeadershipSection() {
           igrejas.
         </p>
       </div>
-      <div className="leadership-portrait">
+      <div
+        className={cn("leadership-portrait", aboutStyles.leadershipPortrait)}
+      >
         <Image
           unoptimized
           src="/images/editorial-official/apostolos.webp"

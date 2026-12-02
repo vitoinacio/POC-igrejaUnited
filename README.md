@@ -1,52 +1,55 @@
-# Igreja United — Site Next.js
+# Igreja United
 
-Projeto navegável em **Next.js App Router + TypeScript + Tailwind CSS + shadcn/ui**.
+Site em Next.js App Router, React, TypeScript, Tailwind CSS 4 e shadcn/ui.
 
-## Rotas
+## Executar
 
-- `/` — Home
-- `/sobre-nos` — História, missão e liderança
-- `/unidades` — Unidades
-- `/ugroups` — UGroups com filtro por categoria
-- `/escolas` — Escolas e FAQ
-- `/voluntariado` — Times de voluntariado
-- `/eventos` — Agenda e arquivos `.ics`
-- `/lideres` — Acesso discreto da liderança
-- `/lideres/dashboard` — Dashboard inicial
-
-## Rodar
+Requer Node.js 24 e npm, conforme `package.json`.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Abra `http://localhost:3000`.
+Abrir `http://localhost:3000`. No PowerShell com execução de scripts desabilitada, usar `npm.cmd`.
 
-## Organização
+## Rotas existentes
 
-As rotas em `src/app` são finas e apontam para a `view` da página. A organização segue MVVM:
+| URL | Conteúdo |
+| --- | --- |
+| `/` | Home |
+| `/sobre-nos` | História, propósito e liderança |
+| `/unidades` | Busca, região, detalhes e horários por campus |
+| `/ugroups` | Campus e filtro por perfil |
+| `/escolas` | Trilha, FAQ e disponibilidade por campus |
+| `/voluntariado` | Áreas de serviço e detalhes |
+| `/eventos` | Agenda por campus e filtros de programação |
+| `/login` | Entrada demonstrativa do United Team |
+| `/recuperar-senha` | Validação de e-mail e orientação de indisponibilidade |
+| `/dashboard` | Painel demonstrativo |
 
-- `types`: contratos de dados e propriedades.
-- `model`: dados locais tipados, sem dependências de apresentação.
-- `service`: acesso à fonte de dados, atualmente local e síncrona.
-- `viewmodels`: preparação dos dados, estado e ações da interface.
-- `view`: composição visual da página.
-- `components`: componentes exclusivos daquela página.
-- `hooks`: hooks auxiliares quando necessários; hooks de estado da tela ficam em `viewmodels`.
+A seleção do campus usa o parâmetro `campus`, o cookie `united-campus` e a unidade padrão, nessa ordem. A troca de unidade preserva o hash e os parâmetros independentes e limpa `tipo`/`perfil`. Horários e datas respeitam o fuso de cada campus; dados pendentes não são publicados como confirmados.
 
-Recursos exclusivos permanecem dentro da página: a sidebar administrativa, por exemplo, pertence a `src/app/(private)/dashboard`, com seus components, model, service, types e viewmodels.
+O login preserva a navegação demonstrativa para `/dashboard`. A aplicação ainda não possui provedor de autenticação, autorização no servidor ou endpoint de recuperação; a recuperação não afirma enviar um e-mail. Links administrativos para módulos ainda não implementados continuam como referências de navegação. Não usar o grupo `(private)` como prova de proteção de acesso.
 
-Componentes usados em várias páginas ficam em `src/components`. As views, os tipos e os viewmodels exclusivos desses componentes ficam dentro da pasta do próprio componente. Por exemplo, `src/components/layout/site-header/viewmodels` cuida apenas do cabeçalho. A faixa de horários pertence a `src/components/shared/page-hero/components`. Não existe uma pasta `src/viewmodels`.
+## Arquitetura
 
-A navegação pública e os horários permanecem em `src/constants`, com services e tipos globais, pois são consumidos por mais de um módulo. As primitivas shadcn permanecem em `src/components/ui`, com seus hooks de infraestrutura em `src/hooks`.
+As rotas compõem suas views e mantêm seus componentes, hooks, dados e estilos exclusivos. `shared/campuses` e `shared/auth` reúnem funcionalidades complexas usadas por páginas independentes. Componentes visuais globais ficam em `components`, e primitivas shadcn em `components/ui`.
 
-Pastas com o mesmo nome em páginas diferentes representam escopos independentes; não devem conter cópias de recursos compartilhados. Não se criam camadas vazias: o login possui apenas a view e seu viewmodel enquanto não houver autenticação.
+Hooks descrevem comportamentos reais, como filtros e formulários. Dados estáticos e funções puras não passam por ViewModels ou services de repasse. As composições Tailwind extensas ficam junto da funcionalidade. O Design System editorial e a lógica de parallax/SVG permanecem preservados.
 
-Fluxo de dados: `view/components → viewmodels → service → model/constants`. Tipos são importados pelas camadas que precisam deles. Imagens permanecem em `public/images`.
+Consultar [as regras para desenvolvimento](AGENTS.md) e [a documentação arquitetural](docs/architecture.md) antes de criar ou mover arquivos.
 
-## Conteúdo a completar
+## Verificar
 
-Apenas o endereço da unidade de Andaraí foi informado. As demais unidades aparecem com “Endereço em atualização” para não inventar dados. Substitua depois pelas informações oficiais e, quando tiver as fotos reais da igreja, troque os arquivos em `public/images` mantendo os mesmos nomes ou atualize os caminhos no código.
+```bash
+npm run lint
+npm run typecheck
+npm run check:architecture
+npm test
+npm run build
+```
 
-A tela de login é apenas a interface inicial do fluxo. Para produção, conecte-a ao provedor de autenticação escolhido e proteja `/lideres/dashboard` no servidor/middleware.
+`lint` e `typecheck` executam `tsc --noEmit`. O verificador de arquitetura valida isolamento, dependências e alcançabilidade das fontes. Os testes usam Node e TypeScript já instalados, sem biblioteca adicional, e geram arquivos temporários em `tmp/`.
+
+O build usa `next/font/google` para Geist e pode precisar de acesso ao Google Fonts em um ambiente limpo. Comparações visuais e resultados da refatoração estão em `artifacts/architecture-refactor/`.

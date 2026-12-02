@@ -1,0 +1,49 @@
+{
+  "results": [
+    {
+      "name": "campus query, selection, cookie and cross-page navigation",
+      "passed": true
+    },
+    {
+      "name": "invalid campus resolves to a valid selection with a notice",
+      "passed": true
+    },
+    {
+      "name": "campus picker search, empty state, selection and dialog keyboard dismissal",
+      "passed": true
+    },
+    {
+      "name": "agenda filters preserve URL and reset when campus changes",
+      "passed": true
+    },
+    {
+      "name": "unit search and details modal keep campus-specific links",
+      "passed": true
+    },
+    {
+      "name": "UGroups category selection and empty state",
+      "passed": true
+    },
+    {
+      "name": "school FAQ uses the installed accessible accordion",
+      "passed": true
+    },
+    {
+      "name": "login validation, password visibility and existing demonstration navigation",
+      "passed": true
+    },
+    {
+      "name": "recovery validates input and honestly reports the missing endpoint",
+      "passed": true
+    },
+    {
+      "name": "mobile navigation, focus and responsive layout",
+      "passed": true
+    },
+    {
+      "name": "home motion preference, parallax variables and reduced motion toggle",
+      "passed": true
+    }
+  ],
+  "errors": []
+}

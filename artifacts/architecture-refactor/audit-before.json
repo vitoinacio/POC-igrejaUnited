@@ -1,0 +1,2637 @@
+{
+  "files": 157,
+  "css": [
+    {
+      "file": "src/app/(public)/(site)/(home)/view/home.css",
+      "rules": 213,
+      "decls": 610
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/view/schools.css",
+      "rules": 123,
+      "decls": 322
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/view/agenda.css",
+      "rules": 64,
+      "decls": 143
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/view/about.css",
+      "rules": 70,
+      "decls": 166
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/view/ugroups.css",
+      "rules": 97,
+      "decls": 257
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/view/units.css",
+      "rules": 103,
+      "decls": 294
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/view/volunteer.css",
+      "rules": 43,
+      "decls": 104
+    },
+    {
+      "file": "src/app/globals.css",
+      "rules": 28,
+      "decls": 52
+    },
+    {
+      "file": "src/components/campuses/campuses.css",
+      "rules": 83,
+      "decls": 261
+    },
+    {
+      "file": "src/components/editorial/continuity.css",
+      "rules": 31,
+      "decls": 62
+    },
+    {
+      "file": "src/components/editorial/editorial.css",
+      "rules": 208,
+      "decls": 738
+    }
+  ],
+  "unusedFiles": [
+    "src/components/event-card/EventCard.tsx",
+    "src/components/image-card/ImageCard.tsx",
+    "src/components/page-hero/PageHero.tsx",
+    "src/components/private-navigation/PrivateHeader.tsx",
+    "src/components/private-navigation/PrivateSidebar.tsx",
+    "src/components/section-heading/SectionHeading.tsx",
+    "src/components/site-brand/SiteBrand.tsx",
+    "src/components/site-footer/SiteFooter.tsx",
+    "src/components/site-header/SiteHeader.tsx",
+    "src/components/social-links/SocialLinks.tsx",
+    "src/components/ui/badge.tsx",
+    "src/components/ui/sidebar.tsx",
+    "src/constants/navigation.ts"
+  ],
+  "large": [
+    {
+      "file": "src/app/(public)/(site)/(home)/utils/home-motion.ts",
+      "lines": 184,
+      "names": []
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/components/AgendaResults.tsx",
+      "lines": 137,
+      "names": [
+        "AgendaResults"
+      ]
+    },
+    {
+      "file": "src/components/campuses/campus-photo.ts",
+      "lines": 123,
+      "names": []
+    },
+    {
+      "file": "src/components/campuses/SeriesCarousel.tsx",
+      "lines": 142,
+      "names": [
+        "SeriesCarousel"
+      ]
+    },
+    {
+      "file": "src/components/ui/sheet.tsx",
+      "lines": 139,
+      "names": [
+        "Sheet",
+        "SheetTrigger",
+        "SheetClose",
+        "SheetPortal",
+        "SheetOverlay",
+        "SheetContent",
+        "SheetHeader",
+        "SheetFooter",
+        "SheetTitle",
+        "SheetDescription"
+      ]
+    },
+    {
+      "file": "src/components/ui/sidebar.tsx",
+      "lines": 724,
+      "names": [
+        "SidebarProvider",
+        "Sidebar",
+        "SidebarTrigger",
+        "SidebarRail",
+        "SidebarInset",
+        "SidebarInput",
+        "SidebarHeader",
+        "SidebarFooter",
+        "SidebarSeparator",
+        "SidebarContent",
+        "SidebarGroup",
+        "SidebarGroupLabel",
+        "SidebarGroupAction",
+        "SidebarGroupContent",
+        "SidebarMenu",
+        "SidebarMenuItem",
+        "SidebarMenuButton",
+        "SidebarMenuAction",
+        "SidebarMenuBadge",
+        "SidebarMenuSkeleton",
+        "SidebarMenuSub",
+        "SidebarMenuSubItem",
+        "SidebarMenuSubButton"
+      ]
+    },
+    {
+      "file": "src/services/campuses/campus.data.ts",
+      "lines": 404,
+      "names": []
+    },
+    {
+      "file": "src/services/campuses/campus.service.ts",
+      "lines": 135,
+      "names": []
+    }
+  ],
+  "multiple": [],
+  "imports": [
+    {
+      "file": "src/app/(private)/dashboard/dashboard.data.ts",
+      "value": "./dashboard.types"
+    },
+    {
+      "file": "src/app/(private)/dashboard/page.tsx",
+      "value": "next"
+    },
+    {
+      "file": "src/app/(private)/dashboard/page.tsx",
+      "value": "./view/dashboard-view"
+    },
+    {
+      "file": "src/app/(private)/dashboard/view/dashboard-view.tsx",
+      "value": "../viewmodels/dashboard.viewmodel"
+    },
+    {
+      "file": "src/app/(private)/dashboard/view/dashboard-view.tsx",
+      "value": "@/components/ui/card"
+    },
+    {
+      "file": "src/app/(private)/dashboard/viewmodels/dashboard.viewmodel.ts",
+      "value": "lucide-react"
+    },
+    {
+      "file": "src/app/(private)/dashboard/viewmodels/dashboard.viewmodel.ts",
+      "value": "../dashboard.data"
+    },
+    {
+      "file": "src/app/(private)/layout.tsx",
+      "value": "react"
+    },
+    {
+      "file": "src/app/(private)/layout.tsx",
+      "value": "@/components/private-navigation"
+    },
+    {
+      "file": "src/app/(private)/layout.tsx",
+      "value": "@/lib/utils"
+    },
+    {
+      "file": "src/app/(public)/(auth)/layout.tsx",
+      "value": "@/components/auth/AuthShell"
+    },
+    {
+      "file": "src/app/(public)/(auth)/login/components/LoginForm.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/app/(public)/(auth)/login/components/LoginForm.tsx",
+      "value": "lucide-react"
+    },
+    {
+      "file": "src/app/(public)/(auth)/login/components/LoginForm.tsx",
+      "value": "@/components/auth/AuthField"
+    },
+    {
+      "file": "src/app/(public)/(auth)/login/components/LoginForm.tsx",
+      "value": "@/components/auth/auth-styles"
+    },
+    {
+      "file": "src/app/(public)/(auth)/login/components/LoginForm.tsx",
+      "value": "@/components/ui/button"
+    },
+    {
+      "file": "src/app/(public)/(auth)/login/components/LoginForm.tsx",
+      "value": "../viewmodels/use-login-viewmodel"
+    },
+    {
+      "file": "src/app/(public)/(auth)/login/components/LoginForm.tsx",
+      "value": "./PasswordField"
+    },
+    {
+      "file": "src/app/(public)/(auth)/login/components/PasswordField.tsx",
+      "value": "react"
+    },
+    {
+      "file": "src/app/(public)/(auth)/login/components/PasswordField.tsx",
+      "value": "lucide-react"
+    },
+    {
+      "file": "src/app/(public)/(auth)/login/components/PasswordField.tsx",
+      "value": "@/components/auth/AuthField"
+    },
+    {
+      "file": "src/app/(public)/(auth)/login/page.tsx",
+      "value": "./view/login-view"
+    },
+    {
+      "file": "src/app/(public)/(auth)/login/page.tsx",
+      "value": "next"
+    },
+    {
+      "file": "src/app/(public)/(auth)/login/view/login-view.tsx",
+      "value": "lucide-react"
+    },
+    {
+      "file": "src/app/(public)/(auth)/login/view/login-view.tsx",
+      "value": "@/components/auth/AuthFormHeading"
+    },
+    {
+      "file": "src/app/(public)/(auth)/login/view/login-view.tsx",
+      "value": "../components/LoginForm"
+    },
+    {
+      "file": "src/app/(public)/(auth)/login/viewmodels/use-login-viewmodel.ts",
+      "value": "next/navigation"
+    },
+    {
+      "file": "src/app/(public)/(auth)/login/viewmodels/use-login-viewmodel.ts",
+      "value": "react"
+    },
+    {
+      "file": "src/app/(public)/(auth)/login/viewmodels/use-login-viewmodel.ts",
+      "value": "@/components/auth/use-auth-validation"
+    },
+    {
+      "file": "src/app/(public)/(auth)/recuperar-senha/components/RecoveryForm.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/app/(public)/(auth)/recuperar-senha/components/RecoveryForm.tsx",
+      "value": "react"
+    },
+    {
+      "file": "src/app/(public)/(auth)/recuperar-senha/components/RecoveryForm.tsx",
+      "value": "lucide-react"
+    },
+    {
+      "file": "src/app/(public)/(auth)/recuperar-senha/components/RecoveryForm.tsx",
+      "value": "@/components/auth/AuthField"
+    },
+    {
+      "file": "src/app/(public)/(auth)/recuperar-senha/components/RecoveryForm.tsx",
+      "value": "@/components/auth/auth-styles"
+    },
+    {
+      "file": "src/app/(public)/(auth)/recuperar-senha/components/RecoveryForm.tsx",
+      "value": "@/components/ui/button"
+    },
+    {
+      "file": "src/app/(public)/(auth)/recuperar-senha/components/RecoveryForm.tsx",
+      "value": "../viewmodels/use-recovery-viewmodel"
+    },
+    {
+      "file": "src/app/(public)/(auth)/recuperar-senha/components/RecoveryForm.tsx",
+      "value": "./RecoverySuccess"
+    },
+    {
+      "file": "src/app/(public)/(auth)/recuperar-senha/components/RecoverySuccess.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/app/(public)/(auth)/recuperar-senha/components/RecoverySuccess.tsx",
+      "value": "lucide-react"
+    },
+    {
+      "file": "src/app/(public)/(auth)/recuperar-senha/components/RecoverySuccess.tsx",
+      "value": "@/components/auth/AuthFormHeading"
+    },
+    {
+      "file": "src/app/(public)/(auth)/recuperar-senha/components/RecoverySuccess.tsx",
+      "value": "@/components/auth/auth-styles"
+    },
+    {
+      "file": "src/app/(public)/(auth)/recuperar-senha/components/RecoverySuccess.tsx",
+      "value": "@/components/ui/button"
+    },
+    {
+      "file": "src/app/(public)/(auth)/recuperar-senha/page.tsx",
+      "value": "next"
+    },
+    {
+      "file": "src/app/(public)/(auth)/recuperar-senha/page.tsx",
+      "value": "./view/RecoveryView"
+    },
+    {
+      "file": "src/app/(public)/(auth)/recuperar-senha/view/RecoveryView.tsx",
+      "value": "lucide-react"
+    },
+    {
+      "file": "src/app/(public)/(auth)/recuperar-senha/view/RecoveryView.tsx",
+      "value": "@/components/auth/AuthFormHeading"
+    },
+    {
+      "file": "src/app/(public)/(auth)/recuperar-senha/view/RecoveryView.tsx",
+      "value": "../components/RecoveryForm"
+    },
+    {
+      "file": "src/app/(public)/(auth)/recuperar-senha/viewmodels/use-recovery-viewmodel.ts",
+      "value": "react"
+    },
+    {
+      "file": "src/app/(public)/(auth)/recuperar-senha/viewmodels/use-recovery-viewmodel.ts",
+      "value": "@/components/auth/use-auth-validation"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/ChurchStory.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/ChurchStory.tsx",
+      "value": "@/components/editorial/PaperWave"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/ChurchStory.tsx",
+      "value": "@/components/apostles-story/ApostlesCollage"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/ChurchStory.tsx",
+      "value": "@/components/apostles-story/RioBackdrop"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/ChurchStory.tsx",
+      "value": "@/constants/church"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/FinalCtaSection.tsx",
+      "value": "next/image"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/FinalCtaSection.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/FinalCtaSection.tsx",
+      "value": "@/components/editorial/GoldOrbit"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/HomeHero.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/HomeHero.tsx",
+      "value": "@/constants/church"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/HomeHero.tsx",
+      "value": "@/components/editorial/GoldOrbit"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/HomeHero.tsx",
+      "value": "@/components/editorial/PaperWave"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/HomeMotion.tsx",
+      "value": "react"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/HomeMotion.tsx",
+      "value": "@/components/editorial/use-motion-preference"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/HomeMotion.tsx",
+      "value": "../utils/home-motion"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/LocationsSection.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/LocationsSection.tsx",
+      "value": "@/components/campuses/CampusFeature"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/LocationsSection.tsx",
+      "value": "@/components/campuses/CampusDetails"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/LocationsSection.tsx",
+      "value": "@/components/campuses/campus-context"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/LocationsSection.tsx",
+      "value": "@/services/campuses/campus.data"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/LocationsSection.tsx",
+      "value": "@/services/campuses/campus.service"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/LocationsSection.tsx",
+      "value": "@/components/editorial/PaperWave"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/NextStepsSection.tsx",
+      "value": "@/components/editorial/PaperWave"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/NextStepsSection.tsx",
+      "value": "../home.data"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/NextStepsSection.tsx",
+      "value": "./ParticipationCard"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/ParticipationCard.tsx",
+      "value": "next/image"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/ParticipationCard.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/ParticipationCard.tsx",
+      "value": "@/components/campuses/campus-context"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/ParticipationCard.tsx",
+      "value": "@/services/campuses/campus.service"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/ParticipationCard.tsx",
+      "value": "../home.data"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/UpcomingEventsSection.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/UpcomingEventsSection.tsx",
+      "value": "@/components/campuses/CampusSelector"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/UpcomingEventsSection.tsx",
+      "value": "@/components/campuses/CampusFeature"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/UpcomingEventsSection.tsx",
+      "value": "@/components/campuses/WeeklySchedule"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/UpcomingEventsSection.tsx",
+      "value": "@/components/campuses/SeriesCarousel"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/UpcomingEventsSection.tsx",
+      "value": "@/components/campuses/campus-context"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/UpcomingEventsSection.tsx",
+      "value": "@/services/campuses/campus.service"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/WorshipForeground.tsx",
+      "value": "next/image"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/page.tsx",
+      "value": "@/components/campuses/CampusPage"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/page.tsx",
+      "value": "./view/home-view"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/view/home-view.tsx",
+      "value": "../components/HomeHero"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/view/home-view.tsx",
+      "value": "../components/WorshipForeground"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/view/home-view.tsx",
+      "value": "../components/ChurchStory"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/view/home-view.tsx",
+      "value": "../components/NextStepsSection"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/view/home-view.tsx",
+      "value": "../components/UpcomingEventsSection"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/view/home-view.tsx",
+      "value": "../components/LocationsSection"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/view/home-view.tsx",
+      "value": "../components/FinalCtaSection"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/view/home-view.tsx",
+      "value": "../components/HomeMotion"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/view/home-view.tsx",
+      "value": "./home.css"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/PrayerServiceBanner.tsx",
+      "value": "@/components/editorial/Invitation"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/PrayerServiceBanner.tsx",
+      "value": "@/components/campuses/campus-context"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/PrayerServiceBanner.tsx",
+      "value": "@/services/campuses/campus.service"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/PrayerServiceBanner.tsx",
+      "value": "@/services/campuses/campus.data"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/SchoolAvailability.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/SchoolAvailability.tsx",
+      "value": "@/components/campuses/CampusSelector"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/SchoolAvailability.tsx",
+      "value": "@/components/editorial/EmptyState"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/SchoolAvailability.tsx",
+      "value": "@/components/campuses/campus-context"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/SchoolAvailability.tsx",
+      "value": "@/services/campuses/campus.service"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/SchoolAvailability.tsx",
+      "value": "../schools.data"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/SchoolBenefits.tsx",
+      "value": "@/components/editorial/SectionTransition"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/SchoolBenefits.tsx",
+      "value": "lucide-react"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/SchoolBenefits.tsx",
+      "value": "../schools.data"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/SchoolCard.tsx",
+      "value": "next/image"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/SchoolCard.tsx",
+      "value": "@/components/detail-dialog/DetailDialog"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/SchoolCard.tsx",
+      "value": "@/components/campuses/campus-context"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/SchoolCard.tsx",
+      "value": "@/services/campuses/campus.service"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/SchoolCard.tsx",
+      "value": "../schools.types"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/SchoolFaq.tsx",
+      "value": "@/components/ui/accordion"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/SchoolFaq.tsx",
+      "value": "../schools.data"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/SchoolTrail.tsx",
+      "value": "@/components/editorial/SectionTransition"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/SchoolTrail.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/SchoolTrail.tsx",
+      "value": "../schools.data"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/SchoolTrail.tsx",
+      "value": "./SchoolCard"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/page.tsx",
+      "value": "next"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/page.tsx",
+      "value": "@/components/campuses/CampusPage"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/page.tsx",
+      "value": "./view/escolas-view"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/schools.data.ts",
+      "value": "./schools.types"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/schools.types.ts",
+      "value": "@/services/campuses/campus.types"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/view/escolas-view.tsx",
+      "value": "@/components/editorial/SectionTransition"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/view/escolas-view.tsx",
+      "value": "next/image"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/view/escolas-view.tsx",
+      "value": "@/components/page-hero"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/view/escolas-view.tsx",
+      "value": "@/components/editorial/Invitation"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/view/escolas-view.tsx",
+      "value": "../components/SchoolTrail"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/view/escolas-view.tsx",
+      "value": "../components/PrayerServiceBanner"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/view/escolas-view.tsx",
+      "value": "../components/SchoolBenefits"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/view/escolas-view.tsx",
+      "value": "../components/SchoolFaq"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/view/escolas-view.tsx",
+      "value": "../components/SchoolAvailability"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/view/escolas-view.tsx",
+      "value": "./schools.css"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/components/AgendaDashboard.tsx",
+      "value": "@/components/editorial/SectionTransition"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/components/AgendaDashboard.tsx",
+      "value": "lucide-react"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/components/AgendaDashboard.tsx",
+      "value": "@/components/campuses/CampusSelector"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/components/AgendaDashboard.tsx",
+      "value": "@/components/campuses/CampusFeature"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/components/AgendaDashboard.tsx",
+      "value": "@/components/campuses/WeeklySchedule"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/components/AgendaDashboard.tsx",
+      "value": "@/components/campuses/SeriesCarousel"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/components/AgendaDashboard.tsx",
+      "value": "@/components/campuses/campus-context"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/components/AgendaDashboard.tsx",
+      "value": "./AgendaResults"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/components/AgendaResults.tsx",
+      "value": "react"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/components/AgendaResults.tsx",
+      "value": "@/components/campuses/campus-context"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/components/AgendaResults.tsx",
+      "value": "@/components/campuses/WeeklySchedule"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/components/AgendaResults.tsx",
+      "value": "@/components/campuses/SeriesCarousel"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/components/AgendaResults.tsx",
+      "value": "@/components/editorial/EmptyState"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/components/AgendaResults.tsx",
+      "value": "@/components/detail-dialog/DetailDialog"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/components/AgendaResults.tsx",
+      "value": "@/services/campuses/campus.service"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/components/PrayerServiceNotice.tsx",
+      "value": "@/components/editorial/SectionTransition"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/components/PrayerServiceNotice.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/components/PrayerServiceNotice.tsx",
+      "value": "@/components/campuses/campus-context"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/components/PrayerServiceNotice.tsx",
+      "value": "@/services/campuses/campus.service"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/components/PrayerServiceNotice.tsx",
+      "value": "@/services/campuses/campus.data"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/page.tsx",
+      "value": "next"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/page.tsx",
+      "value": "@/components/campuses/CampusPage"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/page.tsx",
+      "value": "./view/eventos-view"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/view/eventos-view.tsx",
+      "value": "@/components/page-hero"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/view/eventos-view.tsx",
+      "value": "@/components/editorial/Invitation"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/view/eventos-view.tsx",
+      "value": "../components/AgendaDashboard"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/view/eventos-view.tsx",
+      "value": "../components/PrayerServiceNotice"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/view/eventos-view.tsx",
+      "value": "./agenda.css"
+    },
+    {
+      "file": "src/app/(public)/(site)/layout.tsx",
+      "value": "@/components/site-header"
+    },
+    {
+      "file": "src/app/(public)/(site)/layout.tsx",
+      "value": "@/components/site-footer"
+    },
+    {
+      "file": "src/app/(public)/(site)/layout.tsx",
+      "value": "@/components/editorial/editorial.css"
+    },
+    {
+      "file": "src/app/(public)/(site)/layout.tsx",
+      "value": "@/components/campuses/campuses.css"
+    },
+    {
+      "file": "src/app/(public)/(site)/layout.tsx",
+      "value": "@/components/editorial/continuity.css"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/components/HistorySection.tsx",
+      "value": "@/components/editorial/SectionTransition"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/components/HistorySection.tsx",
+      "value": "@/components/apostles-story/ApostlesCollage"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/components/HistorySection.tsx",
+      "value": "@/components/apostles-story/RioBackdrop"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/components/HistorySection.tsx",
+      "value": "@/constants/church"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/components/LeadershipSection.tsx",
+      "value": "@/components/editorial/SectionTransition"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/components/LeadershipSection.tsx",
+      "value": "next/image"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/components/PurposeSection.tsx",
+      "value": "@/components/editorial/SectionTransition"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/components/PurposeSection.tsx",
+      "value": "lucide-react"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/components/PurposeSection.tsx",
+      "value": "@/constants/church"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/components/PurposeSection.tsx",
+      "value": "../about.data"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/components/TimelineSection.tsx",
+      "value": "@/components/editorial/SectionTransition"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/components/TimelineSection.tsx",
+      "value": "next/image"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/components/TimelineSection.tsx",
+      "value": "../about.data"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/components/TimelineSection.tsx",
+      "value": "@/components/apostles-story/RioBackdrop"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/page.tsx",
+      "value": "next"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/page.tsx",
+      "value": "@/components/campuses/CampusPage"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/page.tsx",
+      "value": "./view/sobre-view"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/view/sobre-view.tsx",
+      "value": "@/components/page-hero"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/view/sobre-view.tsx",
+      "value": "@/components/editorial/Invitation"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/view/sobre-view.tsx",
+      "value": "../components/HistorySection"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/view/sobre-view.tsx",
+      "value": "../components/PurposeSection"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/view/sobre-view.tsx",
+      "value": "../components/TimelineSection"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/view/sobre-view.tsx",
+      "value": "../components/LeadershipSection"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/view/sobre-view.tsx",
+      "value": "./about.css"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/components/CommunitySection.tsx",
+      "value": "@/components/editorial/SectionTransition"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/components/CommunitySection.tsx",
+      "value": "next/image"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/components/GroupCard.tsx",
+      "value": "next/image"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/components/GroupCard.tsx",
+      "value": "@/components/detail-dialog/DetailDialog"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/components/GroupCard.tsx",
+      "value": "@/services/campuses/campus.types"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/components/GroupCard.tsx",
+      "value": "@/services/campuses/campus.service"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/components/GroupProcess.tsx",
+      "value": "lucide-react"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/components/GroupProcess.tsx",
+      "value": "../ugroups.data"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/components/GroupResults.tsx",
+      "value": "@/components/editorial/SectionTransition"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/components/GroupResults.tsx",
+      "value": "react"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/components/GroupResults.tsx",
+      "value": "next/image"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/components/GroupResults.tsx",
+      "value": "@/components/editorial/EmptyState"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/components/GroupResults.tsx",
+      "value": "@/components/campuses/campus-context"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/components/GroupResults.tsx",
+      "value": "@/services/campuses/campus.data"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/components/GroupResults.tsx",
+      "value": "@/services/campuses/campus.service"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/components/GroupResults.tsx",
+      "value": "./GroupCard"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/components/ugroup-explorer.tsx",
+      "value": "@/components/editorial/SectionTransition"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/components/ugroup-explorer.tsx",
+      "value": "@/components/campuses/CampusSelector"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/components/ugroup-explorer.tsx",
+      "value": "@/components/campuses/campus-context"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/components/ugroup-explorer.tsx",
+      "value": "./GroupResults"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/page.tsx",
+      "value": "next"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/page.tsx",
+      "value": "@/components/campuses/CampusPage"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/page.tsx",
+      "value": "./view/ugroups-view"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/view/ugroups-view.tsx",
+      "value": "@/components/editorial/SectionTransition"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/view/ugroups-view.tsx",
+      "value": "next/image"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/view/ugroups-view.tsx",
+      "value": "@/components/page-hero"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/view/ugroups-view.tsx",
+      "value": "@/components/editorial/Invitation"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/view/ugroups-view.tsx",
+      "value": "../components/ugroup-explorer"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/view/ugroups-view.tsx",
+      "value": "../components/GroupProcess"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/view/ugroups-view.tsx",
+      "value": "../components/CommunitySection"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/view/ugroups-view.tsx",
+      "value": "./ugroups.css"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/ExpansionSection.tsx",
+      "value": "@/components/editorial/SectionTransition"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitCard.tsx",
+      "value": "@/components/campuses/campus-photo"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitCard.tsx",
+      "value": "next/image"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitCard.tsx",
+      "value": "@/components/campuses/CampusDetails"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitCard.tsx",
+      "value": "@/services/campuses/campus.types"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitCard.tsx",
+      "value": "@/services/campuses/campus.service"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitExplorer.tsx",
+      "value": "@/components/editorial/SectionTransition"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitExplorer.tsx",
+      "value": "react"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitExplorer.tsx",
+      "value": "lucide-react"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitExplorer.tsx",
+      "value": "@/services/campuses/campus.data"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitExplorer.tsx",
+      "value": "@/services/campuses/campus.service"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitExplorer.tsx",
+      "value": "@/components/campuses/campus-context"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitExplorer.tsx",
+      "value": "@/components/editorial/EmptyState"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitExplorer.tsx",
+      "value": "./UnitCard"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitExplorer.tsx",
+      "value": "./UnitSpotlight"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitExplorer.tsx",
+      "value": "./UnitSchedules"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitExplorer.tsx",
+      "value": "./ExpansionSection"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitScheduleRail.tsx",
+      "value": "react"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitSchedules.tsx",
+      "value": "./UnitScheduleRail"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitSchedules.tsx",
+      "value": "@/components/editorial/SectionTransition"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitSchedules.tsx",
+      "value": "@/services/campuses/campus.types"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitSchedules.tsx",
+      "value": "@/services/campuses/campus.service"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitSpotlight.tsx",
+      "value": "@/components/campuses/campus-photo"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitSpotlight.tsx",
+      "value": "next/image"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitSpotlight.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitSpotlight.tsx",
+      "value": "lucide-react"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitSpotlight.tsx",
+      "value": "@/components/campuses/CampusDetails"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitSpotlight.tsx",
+      "value": "@/components/editorial/SectionTransition"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitSpotlight.tsx",
+      "value": "@/services/campuses/campus.types"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitSpotlight.tsx",
+      "value": "@/services/campuses/campus.service"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/page.tsx",
+      "value": "next"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/page.tsx",
+      "value": "@/components/campuses/CampusPage"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/page.tsx",
+      "value": "./view/unidades-view"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/view/unidades-view.tsx",
+      "value": "@/components/page-hero"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/view/unidades-view.tsx",
+      "value": "@/components/editorial/Invitation"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/view/unidades-view.tsx",
+      "value": "../components/UnitExplorer"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/view/unidades-view.tsx",
+      "value": "./units.css"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/components/VolunteerCatalog.tsx",
+      "value": "@/components/editorial/SectionTransition"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/components/VolunteerCatalog.tsx",
+      "value": "@/components/campuses/CampusSelector"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/components/VolunteerCatalog.tsx",
+      "value": "@/components/campuses/campus-context"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/components/VolunteerCatalog.tsx",
+      "value": "../volunteer.data"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/components/VolunteerCatalog.tsx",
+      "value": "./VolunteerTeamCard"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/components/VolunteerProcess.tsx",
+      "value": "@/components/editorial/SectionTransition"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/components/VolunteerProcess.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/components/VolunteerProcess.tsx",
+      "value": "../volunteer.data"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/components/VolunteerTeamCard.tsx",
+      "value": "next/image"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/components/VolunteerTeamCard.tsx",
+      "value": "lucide-react"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/components/VolunteerTeamCard.tsx",
+      "value": "@/components/detail-dialog/DetailDialog"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/components/VolunteerTeamCard.tsx",
+      "value": "@/components/campuses/campus-context"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/components/VolunteerTeamCard.tsx",
+      "value": "@/services/campuses/campus.service"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/components/VolunteerTeamCard.tsx",
+      "value": "@/components/editorial/photo-treatment"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/components/VolunteerTeamCard.tsx",
+      "value": "../volunteer.types"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/page.tsx",
+      "value": "next"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/page.tsx",
+      "value": "@/components/campuses/CampusPage"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/page.tsx",
+      "value": "./view/voluntariado-view"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/view/voluntariado-view.tsx",
+      "value": "@/components/page-hero"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/view/voluntariado-view.tsx",
+      "value": "@/components/editorial/Invitation"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/view/voluntariado-view.tsx",
+      "value": "../components/VolunteerCatalog"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/view/voluntariado-view.tsx",
+      "value": "../components/VolunteerProcess"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/view/voluntariado-view.tsx",
+      "value": "./volunteer.css"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/volunteer.data.ts",
+      "value": "./volunteer.types"
+    },
+    {
+      "file": "src/app/layout.tsx",
+      "value": "next"
+    },
+    {
+      "file": "src/app/layout.tsx",
+      "value": "./globals.css"
+    },
+    {
+      "file": "src/app/layout.tsx",
+      "value": "next/font/google"
+    },
+    {
+      "file": "src/app/layout.tsx",
+      "value": "@/lib/utils"
+    },
+    {
+      "file": "src/components/apostles-story/ApostlesCollage.tsx",
+      "value": "next/image"
+    },
+    {
+      "file": "src/components/apostles-story/RioBackdrop.tsx",
+      "value": "next/image"
+    },
+    {
+      "file": "src/components/auth/AuthEditorialPanel.tsx",
+      "value": "next/image"
+    },
+    {
+      "file": "src/components/auth/AuthEditorialPanel.tsx",
+      "value": "./AuthGeometry"
+    },
+    {
+      "file": "src/components/auth/AuthField.tsx",
+      "value": "react"
+    },
+    {
+      "file": "src/components/auth/AuthField.tsx",
+      "value": "lucide-react"
+    },
+    {
+      "file": "src/components/auth/AuthField.tsx",
+      "value": "@/components/ui/input"
+    },
+    {
+      "file": "src/components/auth/AuthField.tsx",
+      "value": "@/components/ui/label"
+    },
+    {
+      "file": "src/components/auth/AuthField.tsx",
+      "value": "@/lib/utils"
+    },
+    {
+      "file": "src/components/auth/AuthFormHeading.tsx",
+      "value": "lucide-react"
+    },
+    {
+      "file": "src/components/auth/AuthHeader.tsx",
+      "value": "next/image"
+    },
+    {
+      "file": "src/components/auth/AuthHeader.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/components/auth/AuthHeader.tsx",
+      "value": "lucide-react"
+    },
+    {
+      "file": "src/components/auth/AuthMotion.tsx",
+      "value": "react"
+    },
+    {
+      "file": "src/components/auth/AuthMotion.tsx",
+      "value": "next/navigation"
+    },
+    {
+      "file": "src/components/auth/AuthMotion.tsx",
+      "value": "@/components/editorial/use-motion-preference"
+    },
+    {
+      "file": "src/components/auth/AuthShell.tsx",
+      "value": "./AuthEditorialPanel"
+    },
+    {
+      "file": "src/components/auth/AuthShell.tsx",
+      "value": "./AuthFooter"
+    },
+    {
+      "file": "src/components/auth/AuthShell.tsx",
+      "value": "./AuthHeader"
+    },
+    {
+      "file": "src/components/auth/AuthShell.tsx",
+      "value": "./AuthMotion"
+    },
+    {
+      "file": "src/components/auth/use-auth-validation.ts",
+      "value": "react"
+    },
+    {
+      "file": "src/components/campuses/campus-context.ts",
+      "value": "react"
+    },
+    {
+      "file": "src/components/campuses/campus-context.ts",
+      "value": "@/services/campuses/campus.types"
+    },
+    {
+      "file": "src/components/campuses/campus-photo.ts",
+      "value": "react"
+    },
+    {
+      "file": "src/components/campuses/CampusDetails.tsx",
+      "value": "react"
+    },
+    {
+      "file": "src/components/campuses/CampusDetails.tsx",
+      "value": "@/components/detail-dialog/DetailDialog"
+    },
+    {
+      "file": "src/components/campuses/CampusDetails.tsx",
+      "value": "@/services/campuses/campus.types"
+    },
+    {
+      "file": "src/components/campuses/CampusDetails.tsx",
+      "value": "@/services/campuses/campus.service"
+    },
+    {
+      "file": "src/components/campuses/CampusFeature.tsx",
+      "value": "next/image"
+    },
+    {
+      "file": "src/components/campuses/CampusFeature.tsx",
+      "value": "./campus-context"
+    },
+    {
+      "file": "src/components/campuses/CampusFeature.tsx",
+      "value": "./CampusDetails"
+    },
+    {
+      "file": "src/components/campuses/CampusFeature.tsx",
+      "value": "./campus-photo"
+    },
+    {
+      "file": "src/components/campuses/CampusPage.tsx",
+      "value": "next/headers"
+    },
+    {
+      "file": "src/components/campuses/CampusPage.tsx",
+      "value": "@/services/campuses/campus.service"
+    },
+    {
+      "file": "src/components/campuses/CampusPage.tsx",
+      "value": "./CampusProvider"
+    },
+    {
+      "file": "src/components/campuses/CampusPicker.tsx",
+      "value": "react"
+    },
+    {
+      "file": "src/components/campuses/CampusPicker.tsx",
+      "value": "@base-ui/react/dialog"
+    },
+    {
+      "file": "src/components/campuses/CampusPicker.tsx",
+      "value": "@/services/campuses/campus.data"
+    },
+    {
+      "file": "src/components/campuses/CampusPicker.tsx",
+      "value": "@/services/campuses/campus.service"
+    },
+    {
+      "file": "src/components/campuses/CampusPicker.tsx",
+      "value": "./campus-context"
+    },
+    {
+      "file": "src/components/campuses/CampusProvider.tsx",
+      "value": "react"
+    },
+    {
+      "file": "src/components/campuses/CampusProvider.tsx",
+      "value": "@/services/campuses/campus.service"
+    },
+    {
+      "file": "src/components/campuses/CampusProvider.tsx",
+      "value": "./campus-context"
+    },
+    {
+      "file": "src/components/campuses/CampusSelector.tsx",
+      "value": "lucide-react"
+    },
+    {
+      "file": "src/components/campuses/CampusSelector.tsx",
+      "value": "@/services/campuses/campus.data"
+    },
+    {
+      "file": "src/components/campuses/CampusSelector.tsx",
+      "value": "./campus-context"
+    },
+    {
+      "file": "src/components/campuses/CampusSelector.tsx",
+      "value": "./CampusPicker"
+    },
+    {
+      "file": "src/components/campuses/SeriesCarousel.tsx",
+      "value": "react"
+    },
+    {
+      "file": "src/components/campuses/SeriesCarousel.tsx",
+      "value": "next/image"
+    },
+    {
+      "file": "src/components/campuses/SeriesCarousel.tsx",
+      "value": "@/components/detail-dialog/DetailDialog"
+    },
+    {
+      "file": "src/components/campuses/SeriesCarousel.tsx",
+      "value": "@/services/campuses/campus.types"
+    },
+    {
+      "file": "src/components/campuses/SeriesCarousel.tsx",
+      "value": "@/services/campuses/campus.service"
+    },
+    {
+      "file": "src/components/campuses/WeeklySchedule.tsx",
+      "value": "lucide-react"
+    },
+    {
+      "file": "src/components/campuses/WeeklySchedule.tsx",
+      "value": "@/components/detail-dialog/DetailDialog"
+    },
+    {
+      "file": "src/components/campuses/WeeklySchedule.tsx",
+      "value": "@/components/editorial/EmptyState"
+    },
+    {
+      "file": "src/components/campuses/WeeklySchedule.tsx",
+      "value": "@/services/campuses/campus.types"
+    },
+    {
+      "file": "src/components/campuses/WeeklySchedule.tsx",
+      "value": "@/services/campuses/campus.service"
+    },
+    {
+      "file": "src/components/detail-dialog/DetailDialog.tsx",
+      "value": "@base-ui/react/dialog"
+    },
+    {
+      "file": "src/components/detail-dialog/DetailDialog.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/components/detail-dialog/DetailDialog.tsx",
+      "value": "next/image"
+    },
+    {
+      "file": "src/components/detail-dialog/DetailDialog.tsx",
+      "value": "react"
+    },
+    {
+      "file": "src/components/editorial/EmptyState.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/components/editorial/IntroMotion.tsx",
+      "value": "react"
+    },
+    {
+      "file": "src/components/editorial/IntroMotion.tsx",
+      "value": "next/navigation"
+    },
+    {
+      "file": "src/components/editorial/IntroMotion.tsx",
+      "value": "./use-motion-preference"
+    },
+    {
+      "file": "src/components/editorial/Invitation.tsx",
+      "value": "next/image"
+    },
+    {
+      "file": "src/components/editorial/Invitation.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/components/editorial/Invitation.tsx",
+      "value": "react"
+    },
+    {
+      "file": "src/components/editorial/Invitation.tsx",
+      "value": "./GoldOrbit"
+    },
+    {
+      "file": "src/components/editorial/Invitation.tsx",
+      "value": "./SectionTransition"
+    },
+    {
+      "file": "src/components/editorial/Invitation.tsx",
+      "value": "./photo-treatment"
+    },
+    {
+      "file": "src/components/editorial/MotionToggle.tsx",
+      "value": "./use-motion-preference"
+    },
+    {
+      "file": "src/components/editorial/PaperWave.tsx",
+      "value": "./wave-paths"
+    },
+    {
+      "file": "src/components/editorial/photo-treatment.ts",
+      "value": "react"
+    },
+    {
+      "file": "src/components/editorial/SectionTransition.tsx",
+      "value": "react"
+    },
+    {
+      "file": "src/components/editorial/SectionTransition.tsx",
+      "value": "./wave-paths"
+    },
+    {
+      "file": "src/components/editorial/use-motion-preference.ts",
+      "value": "react"
+    },
+    {
+      "file": "src/components/event-card/event-card.types.ts",
+      "value": "react"
+    },
+    {
+      "file": "src/components/event-card/EventCard.tsx",
+      "value": "next/image"
+    },
+    {
+      "file": "src/components/event-card/EventCard.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/components/event-card/EventCard.tsx",
+      "value": "lucide-react"
+    },
+    {
+      "file": "src/components/event-card/EventCard.tsx",
+      "value": "@/components/ui/card"
+    },
+    {
+      "file": "src/components/event-card/EventCard.tsx",
+      "value": "./event-card.types"
+    },
+    {
+      "file": "src/components/image-card/ImageCard.tsx",
+      "value": "next/image"
+    },
+    {
+      "file": "src/components/image-card/ImageCard.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/components/image-card/ImageCard.tsx",
+      "value": "lucide-react"
+    },
+    {
+      "file": "src/components/image-card/ImageCard.tsx",
+      "value": "@/components/ui/card"
+    },
+    {
+      "file": "src/components/image-card/ImageCard.tsx",
+      "value": "./image-card.types"
+    },
+    {
+      "file": "src/components/page-hero/page-hero.types.ts",
+      "value": "react"
+    },
+    {
+      "file": "src/components/page-hero/PageHero.tsx",
+      "value": "@/components/editorial/photo-treatment"
+    },
+    {
+      "file": "src/components/page-hero/PageHero.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/components/page-hero/PageHero.tsx",
+      "value": "@/components/editorial/IntroMotion"
+    },
+    {
+      "file": "src/components/page-hero/PageHero.tsx",
+      "value": "@/components/editorial/GoldOrbit"
+    },
+    {
+      "file": "src/components/page-hero/PageHero.tsx",
+      "value": "./page-hero.types"
+    },
+    {
+      "file": "src/components/private-navigation/PrivateHeader.tsx",
+      "value": "react"
+    },
+    {
+      "file": "src/components/private-navigation/PrivateHeader.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/components/private-navigation/PrivateHeader.tsx",
+      "value": "lucide-react"
+    },
+    {
+      "file": "src/components/private-navigation/PrivateHeader.tsx",
+      "value": "@/lib/utils"
+    },
+    {
+      "file": "src/components/private-navigation/PrivateSidebar.tsx",
+      "value": "react"
+    },
+    {
+      "file": "src/components/private-navigation/PrivateSidebar.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/components/private-navigation/PrivateSidebar.tsx",
+      "value": "next/navigation"
+    },
+    {
+      "file": "src/components/private-navigation/PrivateSidebar.tsx",
+      "value": "@/lib/utils"
+    },
+    {
+      "file": "src/components/private-navigation/PrivateSidebar.tsx",
+      "value": "lucide-react"
+    },
+    {
+      "file": "src/components/private-navigation/PrivateSidebar.tsx",
+      "value": "@/components/ui/button"
+    },
+    {
+      "file": "src/components/section-heading/SectionHeading.tsx",
+      "value": "./section-heading.types"
+    },
+    {
+      "file": "src/components/section-heading/SectionHeading.tsx",
+      "value": "@/lib/utils"
+    },
+    {
+      "file": "src/components/site-brand/SiteBrand.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/components/site-brand/SiteBrand.tsx",
+      "value": "@/lib/utils"
+    },
+    {
+      "file": "src/components/site-footer/SiteFooter.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/components/site-footer/SiteFooter.tsx",
+      "value": "@/components/site-brand"
+    },
+    {
+      "file": "src/components/site-footer/SiteFooter.tsx",
+      "value": "@/components/editorial/MotionToggle"
+    },
+    {
+      "file": "src/components/site-footer/SiteFooter.tsx",
+      "value": "@/constants/church"
+    },
+    {
+      "file": "src/components/site-header/DesktopNavigation.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/components/site-header/DesktopNavigation.tsx",
+      "value": "./ParticipationDropdown"
+    },
+    {
+      "file": "src/components/site-header/MobileNavigation.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/components/site-header/MobileNavigation.tsx",
+      "value": "@/components/ui/sheet"
+    },
+    {
+      "file": "src/components/site-header/MobileNavigation.tsx",
+      "value": "./participation-navigation"
+    },
+    {
+      "file": "src/components/site-header/participation-navigation.ts",
+      "value": "lucide-react"
+    },
+    {
+      "file": "src/components/site-header/ParticipationDropdown.tsx",
+      "value": "next/link"
+    },
+    {
+      "file": "src/components/site-header/ParticipationDropdown.tsx",
+      "value": "react"
+    },
+    {
+      "file": "src/components/site-header/ParticipationDropdown.tsx",
+      "value": "@base-ui/react/popover"
+    },
+    {
+      "file": "src/components/site-header/ParticipationDropdown.tsx",
+      "value": "./participation-navigation"
+    },
+    {
+      "file": "src/components/site-header/SiteHeader.tsx",
+      "value": "@/components/site-brand"
+    },
+    {
+      "file": "src/components/site-header/SiteHeader.tsx",
+      "value": "@/lib/utils"
+    },
+    {
+      "file": "src/components/site-header/SiteHeader.tsx",
+      "value": "./DesktopNavigation"
+    },
+    {
+      "file": "src/components/site-header/SiteHeader.tsx",
+      "value": "./MobileNavigation"
+    },
+    {
+      "file": "src/components/site-header/SiteHeader.tsx",
+      "value": "./viewmodels/use-site-header-viewmodel"
+    },
+    {
+      "file": "src/components/site-header/viewmodels/use-site-header-viewmodel.ts",
+      "value": "react"
+    },
+    {
+      "file": "src/components/site-header/viewmodels/use-site-header-viewmodel.ts",
+      "value": "next/navigation"
+    },
+    {
+      "file": "src/components/ui/accordion.tsx",
+      "value": "@base-ui/react/accordion"
+    },
+    {
+      "file": "src/components/ui/accordion.tsx",
+      "value": "cn"
+    },
+    {
+      "file": "src/components/ui/accordion.tsx",
+      "value": "lucide-react"
+    },
+    {
+      "file": "src/components/ui/badge.tsx",
+      "value": "@base-ui/react/merge-props"
+    },
+    {
+      "file": "src/components/ui/badge.tsx",
+      "value": "@base-ui/react/use-render"
+    },
+    {
+      "file": "src/components/ui/badge.tsx",
+      "value": "class-variance-authority"
+    },
+    {
+      "file": "src/components/ui/badge.tsx",
+      "value": "cn"
+    },
+    {
+      "file": "src/components/ui/button.tsx",
+      "value": "react"
+    },
+    {
+      "file": "src/components/ui/button.tsx",
+      "value": "@radix-ui/react-slot"
+    },
+    {
+      "file": "src/components/ui/button.tsx",
+      "value": "class-variance-authority"
+    },
+    {
+      "file": "src/components/ui/button.tsx",
+      "value": "@/lib/utils"
+    },
+    {
+      "file": "src/components/ui/card.tsx",
+      "value": "react"
+    },
+    {
+      "file": "src/components/ui/card.tsx",
+      "value": "cn"
+    },
+    {
+      "file": "src/components/ui/input.tsx",
+      "value": "react"
+    },
+    {
+      "file": "src/components/ui/input.tsx",
+      "value": "@base-ui/react/input"
+    },
+    {
+      "file": "src/components/ui/input.tsx",
+      "value": "cn"
+    },
+    {
+      "file": "src/components/ui/label.tsx",
+      "value": "react"
+    },
+    {
+      "file": "src/components/ui/label.tsx",
+      "value": "@/lib/utils"
+    },
+    {
+      "file": "src/components/ui/separator.tsx",
+      "value": "@base-ui/react/separator"
+    },
+    {
+      "file": "src/components/ui/separator.tsx",
+      "value": "cn"
+    },
+    {
+      "file": "src/components/ui/sheet.tsx",
+      "value": "react"
+    },
+    {
+      "file": "src/components/ui/sheet.tsx",
+      "value": "@base-ui/react/dialog"
+    },
+    {
+      "file": "src/components/ui/sheet.tsx",
+      "value": "@/lib/utils"
+    },
+    {
+      "file": "src/components/ui/sheet.tsx",
+      "value": "@/components/ui/button"
+    },
+    {
+      "file": "src/components/ui/sheet.tsx",
+      "value": "lucide-react"
+    },
+    {
+      "file": "src/components/ui/sidebar.tsx",
+      "value": "react"
+    },
+    {
+      "file": "src/components/ui/sidebar.tsx",
+      "value": "@base-ui/react/merge-props"
+    },
+    {
+      "file": "src/components/ui/sidebar.tsx",
+      "value": "@base-ui/react/use-render"
+    },
+    {
+      "file": "src/components/ui/sidebar.tsx",
+      "value": "class-variance-authority"
+    },
+    {
+      "file": "src/components/ui/sidebar.tsx",
+      "value": "cn"
+    },
+    {
+      "file": "src/components/ui/sidebar.tsx",
+      "value": "@/hooks/use-mobile"
+    },
+    {
+      "file": "src/components/ui/sidebar.tsx",
+      "value": "@/components/ui/button"
+    },
+    {
+      "file": "src/components/ui/sidebar.tsx",
+      "value": "@/components/ui/input"
+    },
+    {
+      "file": "src/components/ui/sidebar.tsx",
+      "value": "@/components/ui/separator"
+    },
+    {
+      "file": "src/components/ui/sidebar.tsx",
+      "value": "@/components/ui/sheet"
+    },
+    {
+      "file": "src/components/ui/sidebar.tsx",
+      "value": "@/components/ui/skeleton"
+    },
+    {
+      "file": "src/components/ui/sidebar.tsx",
+      "value": "@/components/ui/tooltip"
+    },
+    {
+      "file": "src/components/ui/sidebar.tsx",
+      "value": "lucide-react"
+    },
+    {
+      "file": "src/components/ui/skeleton.tsx",
+      "value": "cn"
+    },
+    {
+      "file": "src/components/ui/tooltip.tsx",
+      "value": "@base-ui/react/tooltip"
+    },
+    {
+      "file": "src/components/ui/tooltip.tsx",
+      "value": "cn"
+    },
+    {
+      "file": "src/constants/navigation.ts",
+      "value": "@/types/navigation.types"
+    },
+    {
+      "file": "src/hooks/use-mobile.ts",
+      "value": "react"
+    },
+    {
+      "file": "src/lib/utils.ts",
+      "value": "clsx"
+    },
+    {
+      "file": "src/lib/utils.ts",
+      "value": "tailwind-merge"
+    },
+    {
+      "file": "src/services/campuses/campus.data.ts",
+      "value": "./campus.types"
+    },
+    {
+      "file": "src/services/campuses/campus.service.ts",
+      "value": "./campus.data"
+    },
+    {
+      "file": "src/services/campuses/campus.service.ts",
+      "value": "./campus.types"
+    }
+  ],
+  "exports": [
+    {
+      "file": "src/app/(private)/dashboard/dashboard.types.ts",
+      "name": "DashboardCard"
+    },
+    {
+      "file": "src/app/(private)/dashboard/page.tsx",
+      "name": "Page"
+    },
+    {
+      "file": "src/app/(private)/dashboard/view/dashboard-view.tsx",
+      "name": "DashboardView"
+    },
+    {
+      "file": "src/app/(private)/dashboard/viewmodels/dashboard.viewmodel.ts",
+      "name": "getDashboardViewModel"
+    },
+    {
+      "file": "src/app/(private)/layout.tsx",
+      "name": "PrivateLayout"
+    },
+    {
+      "file": "src/app/(public)/(auth)/layout.tsx",
+      "name": "AuthLayout"
+    },
+    {
+      "file": "src/app/(public)/(auth)/login/components/LoginForm.tsx",
+      "name": "LoginForm"
+    },
+    {
+      "file": "src/app/(public)/(auth)/login/components/PasswordField.tsx",
+      "name": "PasswordField"
+    },
+    {
+      "file": "src/app/(public)/(auth)/login/page.tsx",
+      "name": "LoginPage"
+    },
+    {
+      "file": "src/app/(public)/(auth)/login/view/login-view.tsx",
+      "name": "LoginView"
+    },
+    {
+      "file": "src/app/(public)/(auth)/login/viewmodels/use-login-viewmodel.ts",
+      "name": "useLoginViewModel"
+    },
+    {
+      "file": "src/app/(public)/(auth)/recuperar-senha/components/RecoveryForm.tsx",
+      "name": "RecoveryForm"
+    },
+    {
+      "file": "src/app/(public)/(auth)/recuperar-senha/components/RecoverySuccess.tsx",
+      "name": "RecoverySuccess"
+    },
+    {
+      "file": "src/app/(public)/(auth)/recuperar-senha/page.tsx",
+      "name": "RecoveryPage"
+    },
+    {
+      "file": "src/app/(public)/(auth)/recuperar-senha/view/RecoveryView.tsx",
+      "name": "RecoveryView"
+    },
+    {
+      "file": "src/app/(public)/(auth)/recuperar-senha/viewmodels/use-recovery-viewmodel.ts",
+      "name": "useRecoveryViewModel"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/ChurchStory.tsx",
+      "name": "ChurchStory"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/FinalCtaSection.tsx",
+      "name": "FinalCtaSection"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/HomeHero.tsx",
+      "name": "HomeHero"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/HomeMotion.tsx",
+      "name": "HomeMotion"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/LocationsSection.tsx",
+      "name": "LocationsSection"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/NextStepsSection.tsx",
+      "name": "NextStepsSection"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/ParticipationCard.tsx",
+      "name": "ParticipationCard"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/UpcomingEventsSection.tsx",
+      "name": "UpcomingEventsSection"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/components/WorshipForeground.tsx",
+      "name": "WorshipForeground"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/page.tsx",
+      "name": "Page"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/utils/home-motion.ts",
+      "name": "startHomeMotion"
+    },
+    {
+      "file": "src/app/(public)/(site)/(home)/view/home-view.tsx",
+      "name": "HomeView"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/PrayerServiceBanner.tsx",
+      "name": "PrayerServiceBanner"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/SchoolAvailability.tsx",
+      "name": "SchoolAvailability"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/SchoolBenefits.tsx",
+      "name": "SchoolBenefits"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/SchoolCard.tsx",
+      "name": "SchoolCard"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/SchoolFaq.tsx",
+      "name": "SchoolFaq"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/components/SchoolTrail.tsx",
+      "name": "SchoolTrail"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/page.tsx",
+      "name": "Page"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/schools.types.ts",
+      "name": "School"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/schools.types.ts",
+      "name": "FaqItem"
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/view/escolas-view.tsx",
+      "name": "EscolasView"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/components/AgendaDashboard.tsx",
+      "name": "AgendaDashboard"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/components/AgendaResults.tsx",
+      "name": "AgendaResults"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/components/PrayerServiceNotice.tsx",
+      "name": "PrayerServiceNotice"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/page.tsx",
+      "name": "Page"
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/view/eventos-view.tsx",
+      "name": "EventosView"
+    },
+    {
+      "file": "src/app/(public)/(site)/layout.tsx",
+      "name": "PublicLayout"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/components/HistorySection.tsx",
+      "name": "HistorySection"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/components/LeadershipSection.tsx",
+      "name": "LeadershipSection"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/components/PurposeSection.tsx",
+      "name": "PurposeSection"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/components/TimelineSection.tsx",
+      "name": "TimelineSection"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/page.tsx",
+      "name": "Page"
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/view/sobre-view.tsx",
+      "name": "SobreView"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/components/CommunitySection.tsx",
+      "name": "CommunitySection"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/components/GroupCard.tsx",
+      "name": "GroupCard"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/components/GroupProcess.tsx",
+      "name": "GroupProcess"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/components/GroupResults.tsx",
+      "name": "GroupResults"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/components/ugroup-explorer.tsx",
+      "name": "UGroupExplorer"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/page.tsx",
+      "name": "Page"
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/view/ugroups-view.tsx",
+      "name": "UGroupsView"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/ExpansionSection.tsx",
+      "name": "ExpansionSection"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitCard.tsx",
+      "name": "UnitCard"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitExplorer.tsx",
+      "name": "UnitExplorer"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitScheduleRail.tsx",
+      "name": "UnitScheduleRail"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitSchedules.tsx",
+      "name": "UnitSchedules"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/components/UnitSpotlight.tsx",
+      "name": "UnitSpotlight"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/page.tsx",
+      "name": "Page"
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/view/unidades-view.tsx",
+      "name": "UnidadesView"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/components/VolunteerCatalog.tsx",
+      "name": "VolunteerCatalog"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/components/VolunteerProcess.tsx",
+      "name": "VolunteerProcess"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/components/VolunteerTeamCard.tsx",
+      "name": "VolunteerTeamCard"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/page.tsx",
+      "name": "Page"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/view/voluntariado-view.tsx",
+      "name": "VoluntariadoView"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/volunteer.types.ts",
+      "name": "VolunteerTeam"
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/volunteer.types.ts",
+      "name": "VolunteerStep"
+    },
+    {
+      "file": "src/app/layout.tsx",
+      "name": "RootLayout"
+    },
+    {
+      "file": "src/components/apostles-story/ApostlesCollage.tsx",
+      "name": "ApostlesCollage"
+    },
+    {
+      "file": "src/components/apostles-story/RioBackdrop.tsx",
+      "name": "RioBackdrop"
+    },
+    {
+      "file": "src/components/auth/AuthEditorialPanel.tsx",
+      "name": "AuthEditorialPanel"
+    },
+    {
+      "file": "src/components/auth/AuthField.tsx",
+      "name": "AuthField"
+    },
+    {
+      "file": "src/components/auth/AuthFooter.tsx",
+      "name": "AuthFooter"
+    },
+    {
+      "file": "src/components/auth/AuthFormHeading.tsx",
+      "name": "AuthFormHeading"
+    },
+    {
+      "file": "src/components/auth/AuthGeometry.tsx",
+      "name": "AuthGeometry"
+    },
+    {
+      "file": "src/components/auth/AuthHeader.tsx",
+      "name": "AuthHeader"
+    },
+    {
+      "file": "src/components/auth/AuthMotion.tsx",
+      "name": "AuthMotion"
+    },
+    {
+      "file": "src/components/auth/AuthShell.tsx",
+      "name": "AuthShell"
+    },
+    {
+      "file": "src/components/auth/use-auth-validation.ts",
+      "name": "useAuthValidation"
+    },
+    {
+      "file": "src/components/campuses/campus-context.ts",
+      "name": "CampusContextValue"
+    },
+    {
+      "file": "src/components/campuses/campus-context.ts",
+      "name": "useCampus"
+    },
+    {
+      "file": "src/components/campuses/campus-photo.ts",
+      "name": "campusPhotoTreatment"
+    },
+    {
+      "file": "src/components/campuses/CampusDetails.tsx",
+      "name": "CampusDetails"
+    },
+    {
+      "file": "src/components/campuses/CampusFeature.tsx",
+      "name": "CampusFeature"
+    },
+    {
+      "file": "src/components/campuses/CampusPage.tsx",
+      "name": "CampusSearchParams"
+    },
+    {
+      "file": "src/components/campuses/CampusPage.tsx",
+      "name": "CampusPage"
+    },
+    {
+      "file": "src/components/campuses/CampusPicker.tsx",
+      "name": "CampusPicker"
+    },
+    {
+      "file": "src/components/campuses/CampusProvider.tsx",
+      "name": "CampusProvider"
+    },
+    {
+      "file": "src/components/campuses/CampusSelector.tsx",
+      "name": "CampusSelector"
+    },
+    {
+      "file": "src/components/campuses/SeriesCarousel.tsx",
+      "name": "SeriesCarousel"
+    },
+    {
+      "file": "src/components/campuses/WeeklySchedule.tsx",
+      "name": "WeeklySchedule"
+    },
+    {
+      "file": "src/components/detail-dialog/DetailDialog.tsx",
+      "name": "DetailDialog"
+    },
+    {
+      "file": "src/components/editorial/EmptyState.tsx",
+      "name": "EmptyState"
+    },
+    {
+      "file": "src/components/editorial/GoldOrbit.tsx",
+      "name": "GoldOrbit"
+    },
+    {
+      "file": "src/components/editorial/IntroMotion.tsx",
+      "name": "IntroMotion"
+    },
+    {
+      "file": "src/components/editorial/Invitation.tsx",
+      "name": "Invitation"
+    },
+    {
+      "file": "src/components/editorial/MotionToggle.tsx",
+      "name": "MotionToggle"
+    },
+    {
+      "file": "src/components/editorial/PaperWave.tsx",
+      "name": "PaperWave"
+    },
+    {
+      "file": "src/components/editorial/photo-treatment.ts",
+      "name": "photoStyle"
+    },
+    {
+      "file": "src/components/editorial/SectionTransition.tsx",
+      "name": "SectionTransition"
+    },
+    {
+      "file": "src/components/editorial/use-motion-preference.ts",
+      "name": "useMotionPreference"
+    },
+    {
+      "file": "src/components/event-card/event-card.types.ts",
+      "name": "EventCardProps"
+    },
+    {
+      "file": "src/components/event-card/EventCard.tsx",
+      "name": "EventCard"
+    },
+    {
+      "file": "src/components/image-card/image-card.types.ts",
+      "name": "ImageCardProps"
+    },
+    {
+      "file": "src/components/image-card/ImageCard.tsx",
+      "name": "ImageCard"
+    },
+    {
+      "file": "src/components/page-hero/page-hero.types.ts",
+      "name": "PageHeroProps"
+    },
+    {
+      "file": "src/components/page-hero/PageHero.tsx",
+      "name": "PageHero"
+    },
+    {
+      "file": "src/components/private-navigation/PrivateHeader.tsx",
+      "name": "PrivateHeader"
+    },
+    {
+      "file": "src/components/private-navigation/PrivateSidebar.tsx",
+      "name": "PrivateSidebar"
+    },
+    {
+      "file": "src/components/section-heading/section-heading.types.ts",
+      "name": "SectionHeadingProps"
+    },
+    {
+      "file": "src/components/section-heading/SectionHeading.tsx",
+      "name": "SectionHeading"
+    },
+    {
+      "file": "src/components/site-brand/SiteBrand.tsx",
+      "name": "SiteBrand"
+    },
+    {
+      "file": "src/components/site-footer/SiteFooter.tsx",
+      "name": "SiteFooter"
+    },
+    {
+      "file": "src/components/site-header/DesktopNavigation.tsx",
+      "name": "DesktopNavigation"
+    },
+    {
+      "file": "src/components/site-header/MobileNavigation.tsx",
+      "name": "MobileNavigation"
+    },
+    {
+      "file": "src/components/site-header/ParticipationDropdown.tsx",
+      "name": "ParticipationDropdown"
+    },
+    {
+      "file": "src/components/site-header/SiteHeader.tsx",
+      "name": "SiteHeader"
+    },
+    {
+      "file": "src/components/site-header/viewmodels/use-site-header-viewmodel.ts",
+      "name": "useSiteHeaderViewModel"
+    },
+    {
+      "file": "src/components/social-links/SocialLinks.tsx",
+      "name": "SocialLinks"
+    },
+    {
+      "file": "src/components/ui/button.tsx",
+      "name": "ButtonProps"
+    },
+    {
+      "file": "src/components/ui/button.tsx",
+      "name": "Button"
+    },
+    {
+      "file": "src/components/ui/label.tsx",
+      "name": "LabelProps"
+    },
+    {
+      "file": "src/components/ui/label.tsx",
+      "name": "Label"
+    },
+    {
+      "file": "src/hooks/use-mobile.ts",
+      "name": "useIsMobile"
+    },
+    {
+      "file": "src/lib/utils.ts",
+      "name": "cn"
+    },
+    {
+      "file": "src/services/campuses/campus.service.ts",
+      "name": "findCampus"
+    },
+    {
+      "file": "src/services/campuses/campus.service.ts",
+      "name": "campusHref"
+    },
+    {
+      "file": "src/services/campuses/campus.service.ts",
+      "name": "getWeeklyGatherings"
+    },
+    {
+      "file": "src/services/campuses/campus.service.ts",
+      "name": "getCampusGroups"
+    },
+    {
+      "file": "src/services/campuses/campus.service.ts",
+      "name": "getCampusSeries"
+    },
+    {
+      "file": "src/services/campuses/campus.service.ts",
+      "name": "getCampusEvents"
+    },
+    {
+      "file": "src/services/campuses/campus.service.ts",
+      "name": "getSchoolOfferings"
+    },
+    {
+      "file": "src/services/campuses/campus.service.ts",
+      "name": "publicAddress"
+    },
+    {
+      "file": "src/services/campuses/campus.service.ts",
+      "name": "campusContact"
+    },
+    {
+      "file": "src/services/campuses/campus.service.ts",
+      "name": "formatCampusDate"
+    },
+    {
+      "file": "src/services/campuses/campus.types.ts",
+      "name": "PublicationStatus"
+    },
+    {
+      "file": "src/services/campuses/campus.types.ts",
+      "name": "DataSource"
+    },
+    {
+      "file": "src/services/campuses/campus.types.ts",
+      "name": "Campus"
+    },
+    {
+      "file": "src/services/campuses/campus.types.ts",
+      "name": "GatheringType"
+    },
+    {
+      "file": "src/services/campuses/campus.types.ts",
+      "name": "WeeklyGathering"
+    },
+    {
+      "file": "src/services/campuses/campus.types.ts",
+      "name": "CampusEvent"
+    },
+    {
+      "file": "src/services/campuses/campus.types.ts",
+      "name": "CampusSeries"
+    },
+    {
+      "file": "src/services/campuses/campus.types.ts",
+      "name": "GroupCategory"
+    },
+    {
+      "file": "src/services/campuses/campus.types.ts",
+      "name": "CampusGroup"
+    },
+    {
+      "file": "src/services/campuses/campus.types.ts",
+      "name": "SchoolId"
+    },
+    {
+      "file": "src/services/campuses/campus.types.ts",
+      "name": "SchoolOffering"
+    },
+    {
+      "file": "src/types/navigation.types.ts",
+      "name": "NavigationItem"
+    }
+  ]
+}

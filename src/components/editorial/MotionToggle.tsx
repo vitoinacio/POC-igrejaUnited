@@ -1,5 +1,5 @@
 "use client";
-import { useMotionPreference } from "./use-motion-preference";
+import { useMotionPreference } from "@/hooks/use-motion-preference";
 export function MotionToggle() {
   const { reduced, toggle } = useMotionPreference();
   return (

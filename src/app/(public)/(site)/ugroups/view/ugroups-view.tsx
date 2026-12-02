@@ -1,3 +1,6 @@
+import { ugroupsStyles } from "../styles/ugroups.styles";
+import { continuityStyles } from "@/components/editorial/continuity.styles";
+import { cn } from "@/lib/utils";
 import { SectionTransition } from "@/components/editorial/SectionTransition";
 import Image from "next/image";
 import { PageHero } from "@/components/page-hero";
@@ -5,10 +8,15 @@ import { Invitation } from "@/components/editorial/Invitation";
 import { UGroupExplorer } from "../components/ugroup-explorer";
 import { GroupProcess } from "../components/GroupProcess";
 import { CommunitySection } from "../components/CommunitySection";
-import "./ugroups.css";
 export function UGroupsView() {
   return (
-    <div className="ed-page ugroups-view">
+    <div
+      className={cn(
+        "ed-page ugroups-view",
+        ugroupsStyles.ugroupsView,
+        continuityStyles.edPage,
+      )}
+    >
       <PageHero
         eyebrow="UGROUPS"
         title={
@@ -28,7 +36,10 @@ export function UGroupsView() {
         }}
         secondary={{ href: "#sobre-ugroups", label: "Saiba mais" }}
       />
-      <section id="sobre-ugroups" className="ed-band ugroups-intro">
+      <section
+        id="sobre-ugroups"
+        className={cn("ed-band ugroups-intro", ugroupsStyles.ugroupsIntro)}
+      >
         <SectionTransition />
         <div>
           <p className="px-eyebrow">UGROUPS POR UNIDADE</p>
@@ -43,7 +54,7 @@ export function UGroupsView() {
           horários específicos de cada região. Escolha a sua unidade para ver os
           grupos disponíveis.
         </p>
-        <div className="ugroups-art">
+        <div className={cn("ugroups-art", ugroupsStyles.ugroupsArt)}>
           <Image
             unoptimized
             src="/images/editorial-official/ugroups.webp"

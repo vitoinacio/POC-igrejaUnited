@@ -1,0 +1,20 @@
+[
+  "src/app/(private)/dashboard/viewmodels",
+  "src/app/(public)/(auth)/login/viewmodels",
+  "src/app/(public)/(auth)/recuperar-senha/viewmodels",
+  "src/app/(public)/(site)/(home)/viewmodels",
+  "src/app/(public)/login/view",
+  "src/app/(public)/login/viewmodels",
+  "src/app/(public)/login",
+  "src/components/auth",
+  "src/components/campuses",
+  "src/components/event-card",
+  "src/components/image-card",
+  "src/components/private-navigation",
+  "src/components/section-heading",
+  "src/components/site-header/viewmodels",
+  "src/components/social-links",
+  "src/services/campuses",
+  "src/services",
+  "src/types"
+]

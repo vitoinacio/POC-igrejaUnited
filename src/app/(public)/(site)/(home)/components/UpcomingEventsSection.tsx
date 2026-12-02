@@ -1,11 +1,17 @@
 "use client";
+import { homeStyles } from "../styles/home.styles";
+import { campusesStyles } from "@/shared/campuses/styles";
+import { cn } from "@/lib/utils";
 import Link from "next/link";
-import { CampusSelector } from "@/components/campuses/CampusSelector";
-import { CampusFeature } from "@/components/campuses/CampusFeature";
-import { WeeklySchedule } from "@/components/campuses/WeeklySchedule";
-import { SeriesCarousel } from "@/components/campuses/SeriesCarousel";
-import { useCampus } from "@/components/campuses/campus-context";
-import { campusHref } from "@/services/campuses/campus.service";
+import {
+  CampusSelector,
+  CampusFeature,
+  WeeklySchedule,
+  SeriesCarousel,
+  useCampus,
+} from "@/shared/campuses";
+
+import { campusHref } from "@/shared/campuses/model";
 export function UpcomingEventsSection() {
   const { campus } = useCampus();
   return (
@@ -14,7 +20,7 @@ export function UpcomingEventsSection() {
       className="px-agenda home-campus-agenda"
       aria-labelledby="agenda-title"
     >
-      <div className="home-agenda-heading">
+      <div className={cn("home-agenda-heading", homeStyles.homeAgendaHeading)}>
         <p className="px-eyebrow">AGENDA POR CAMPUS</p>
         <h2 id="agenda-title">
           Cada campus,
@@ -30,13 +36,24 @@ export function UpcomingEventsSection() {
         <CampusSelector />
         <div
           key={campus.id}
-          className="home-agenda-grid campus-panel"
+          className={cn(
+            "home-agenda-grid campus-panel",
+            homeStyles.homeAgendaGrid,
+            campusesStyles.campusPanel,
+          )}
           aria-label={"Agenda de " + campus.shortName}
         >
-          <div className="home-agenda-feature">
+          <div
+            className={cn("home-agenda-feature", homeStyles.homeAgendaFeature)}
+          >
             <CampusFeature agenda />
           </div>
-          <div className="home-agenda-schedule">
+          <div
+            className={cn(
+              "home-agenda-schedule",
+              homeStyles.homeAgendaSchedule,
+            )}
+          >
             <p className="px-eyebrow">{campus.name}</p>
             <WeeklySchedule campus={campus} compact />
             <Link

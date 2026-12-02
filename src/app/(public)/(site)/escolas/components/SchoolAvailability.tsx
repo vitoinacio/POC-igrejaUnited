@@ -1,18 +1,24 @@
 "use client";
+import { schoolsStyles } from "../styles/schools.styles";
+import { campusesStyles } from "@/shared/campuses/styles";
+import { cn } from "@/lib/utils";
 import Link from "next/link";
-import { CampusSelector } from "@/components/campuses/CampusSelector";
+import { CampusSelector, useCampus } from "@/shared/campuses";
 import { EmptyState } from "@/components/editorial/EmptyState";
-import { useCampus } from "@/components/campuses/campus-context";
-import {
-  campusContact,
-  getSchoolOfferings,
-} from "@/services/campuses/campus.service";
+
+import { campusContact, getSchoolOfferings } from "@/shared/campuses/model";
 import { schools } from "../schools.data";
 export function SchoolAvailability() {
   const { campus } = useCampus();
   const offerings = getSchoolOfferings(campus.id);
   return (
-    <section id="turmas" className="ed-band school-availability">
+    <section
+      id="turmas"
+      className={cn(
+        "ed-band school-availability",
+        schoolsStyles.schoolAvailability,
+      )}
+    >
       <div>
         <p className="px-eyebrow">DISPONIBILIDADE POR UNIDADE</p>
         <h2>
@@ -24,7 +30,10 @@ export function SchoolAvailability() {
       </div>
       <div>
         <CampusSelector />
-        <div className="campus-panel" key={campus.id}>
+        <div
+          className={cn("campus-panel", campusesStyles.campusPanel)}
+          key={campus.id}
+        >
           <h3>Turmas de {campus.shortName}</h3>
           {offerings.length ? (
             offerings.map((offering) => (

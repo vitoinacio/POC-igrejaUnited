@@ -1,19 +1,28 @@
 "use client";
-import { campusPhotoTreatment } from "@/components/campuses/campus-photo";
-import Image from "next/image";
-import { CampusDetails } from "@/components/campuses/CampusDetails";
-import type { Campus } from "@/services/campuses/campus.types";
+import { unitsStyles } from "../styles/units.styles";
+import { cn } from "@/lib/utils";
 import {
+  campusPhotoTreatment,
   getWeeklyGatherings,
   weekdayShort,
-} from "@/services/campuses/campus.service";
+} from "@/shared/campuses/model";
+import Image from "next/image";
+import { CampusDetails } from "@/shared/campuses";
+import type { Campus } from "@/shared/campuses/model";
+
 export function UnitCard({ campus }: { campus: Campus }) {
   const rows = getWeeklyGatherings(campus.id);
   const photo = campusPhotoTreatment(campus.photo, campus.focalPoint);
   return (
-    <CampusDetails campus={campus} className="unit-card">
+    <CampusDetails
+      campus={campus}
+      className={cn("unit-card", unitsStyles.unitCard)}
+    >
       <span
-        className={"unit-card-photo" + (photo.portrait ? " is-portrait" : "")}
+        className={cn(
+          "unit-card-photo" + (photo.portrait ? " is-portrait" : ""),
+          unitsStyles.unitCardPhoto,
+        )}
         style={photo.style}
       >
         <Image
@@ -25,7 +34,7 @@ export function UnitCard({ campus }: { campus: Campus }) {
           style={{ objectPosition: campus.focalPoint }}
         />
       </span>
-      <span className="unit-card-info">
+      <span className={cn("unit-card-info", unitsStyles.unitCardInfo)}>
         <span role="heading" aria-level={3}>
           {campus.name}
         </span>
@@ -33,7 +42,9 @@ export function UnitCard({ campus }: { campus: Campus }) {
         {campus.source.status === "pending" && (
           <small>Cadastro em confirmação</small>
         )}
-        <span className="unit-card-schedule">
+        <span
+          className={cn("unit-card-schedule", unitsStyles.unitCardSchedule)}
+        >
           {rows.slice(0, 2).map((row) => (
             <span key={row.id}>
               {weekdayShort[row.weekday]}{" "}

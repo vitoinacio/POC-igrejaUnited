@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Eye, EyeOff, Lock } from "lucide-react";
-import { AuthField } from "@/components/auth/AuthField";
+import { AuthField } from "@/shared/auth";
 
 export function PasswordField({ error }: { error?: string }) {
   const [visible, setVisible] = useState(false);

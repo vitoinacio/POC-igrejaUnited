@@ -1,0 +1,104 @@
+{
+  "report": [
+    {
+      "file": "src/app/(public)/(site)/(home)/view/home.css",
+      "styleFile": "src/app/(public)/(site)/(home)/styles/home.styles.ts",
+      "compositions": 40,
+      "missing": [
+        "px-orbit",
+        "px-orbit-path",
+        "px-orbit-point",
+        "px-wave",
+        "px-closing-orbit"
+      ]
+    },
+    {
+      "file": "src/app/(public)/(site)/escolas/view/schools.css",
+      "styleFile": "src/app/(public)/(site)/escolas/styles/schools.styles.ts",
+      "compositions": 16,
+      "missing": []
+    },
+    {
+      "file": "src/app/(public)/(site)/eventos/view/agenda.css",
+      "styleFile": "src/app/(public)/(site)/eventos/styles/agenda.styles.ts",
+      "compositions": 8,
+      "missing": []
+    },
+    {
+      "file": "src/app/(public)/(site)/sobre-nos/view/about.css",
+      "styleFile": "src/app/(public)/(site)/sobre-nos/styles/about.styles.ts",
+      "compositions": 7,
+      "missing": []
+    },
+    {
+      "file": "src/app/(public)/(site)/ugroups/view/ugroups.css",
+      "styleFile": "src/app/(public)/(site)/ugroups/styles/ugroups.styles.ts",
+      "compositions": 17,
+      "missing": []
+    },
+    {
+      "file": "src/app/(public)/(site)/unidades/view/units.css",
+      "styleFile": "src/app/(public)/(site)/unidades/styles/units.styles.ts",
+      "compositions": 17,
+      "missing": []
+    },
+    {
+      "file": "src/app/(public)/(site)/voluntariado/view/volunteer.css",
+      "styleFile": "src/app/(public)/(site)/voluntariado/styles/volunteer.styles.ts",
+      "compositions": 7,
+      "missing": []
+    },
+    {
+      "file": "src/components/editorial/continuity.css",
+      "styleFile": "src/components/editorial/continuity.styles.ts",
+      "compositions": 3,
+      "missing": []
+    },
+    {
+      "file": "src/shared/campuses/campuses.css",
+      "styleFile": "src/shared/campuses/styles.ts",
+      "compositions": 30,
+      "missing": []
+    }
+  ],
+  "retained": [
+    {
+      "selector": ":root:has(.ed-page)",
+      "conditions": [],
+      "decls": "--public-header-top: 1.05vw;--public-header-height: clamp(48px, 3.95vw, 66px);--hero-safe-gap: 24px;--hero-safe-top: calc(\n    var(--public-header-top) + var(--public-header-height) +\n      var(--hero-safe-gap)\n  )"
+    },
+    {
+      "selector": "html:has(.ed-page)",
+      "conditions": [],
+      "decls": "scroll-padding-top: var(--hero-safe-top)"
+    },
+    {
+      "selector": ":root:has(.ed-page)",
+      "conditions": [
+        "[@media(min-width:_741px)_and_(max-width:_1000px)]:"
+      ],
+      "decls": "--public-header-height: 52px"
+    },
+    {
+      "selector": "html:has(.ed-page)",
+      "conditions": [
+        "[@media(min-width:_741px)_and_(max-width:_1000px)]:"
+      ],
+      "decls": "scroll-padding-top: var(--hero-safe-top)"
+    },
+    {
+      "selector": ":root:has(.ed-page)",
+      "conditions": [
+        "[@media(max-width:_740px)]:"
+      ],
+      "decls": "--public-header-top: calc(12px + env(safe-area-inset-top, 0px));--public-header-height: 52px;--hero-safe-gap: 18px"
+    },
+    {
+      "selector": "html:has(.ed-page)",
+      "conditions": [
+        "[@media(max-width:_740px)]:"
+      ],
+      "decls": "scroll-padding-top: var(--hero-safe-top)"
+    }
+  ]
+}

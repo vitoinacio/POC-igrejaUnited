@@ -1,10 +1,11 @@
+import { continuityStyles } from "@/components/editorial/continuity.styles";
+import { cn } from "@/lib/utils";
 import { PageHero } from "@/components/page-hero";
 import { Invitation } from "@/components/editorial/Invitation";
 import { UnitExplorer } from "../components/UnitExplorer";
-import "./units.css";
 export function UnidadesView() {
   return (
-    <div className="ed-page units-view">
+    <div className={cn("ed-page units-view", continuityStyles.edPage)}>
       <PageHero
         eyebrow="UNIDADES"
         title={

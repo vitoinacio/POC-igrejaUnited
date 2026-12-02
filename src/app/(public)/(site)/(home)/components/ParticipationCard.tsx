@@ -1,8 +1,10 @@
 "use client";
+import { homeStyles } from "../styles/home.styles";
+import { cn } from "@/lib/utils";
 import Image from "next/image";
 import Link from "next/link";
-import { useCampus } from "@/components/campuses/campus-context";
-import { campusHref } from "@/services/campuses/campus.service";
+import { useCampus } from "@/shared/campuses";
+import { campusHref } from "@/shared/campuses/model";
 import { participationSteps } from "../home.data";
 export function ParticipationCard({
   step,
@@ -15,20 +17,20 @@ export function ParticipationCard({
   return (
     <Link
       href={campusHref(step.href, campus)}
-      className={"px-card px-card-" + index}
+      className={cn("px-card px-card-" + index, homeStyles.pxCard)}
     >
-      <div className="px-card-photo">
+      <div className={cn("px-card-photo", homeStyles.pxCardPhoto)}>
         <Image
           unoptimized
-          className="px-depth"
+          className={cn("px-depth", homeStyles.pxDepth)}
           src={step.image}
           alt={step.imageAlt}
           fill
           sizes="(max-width:740px) 170px, 18vw"
         />
       </div>
-      <div className="px-card-overlay" />
-      <div className="px-card-copy">
+      <div className={cn("px-card-overlay", homeStyles.pxCardOverlay)} />
+      <div className={cn("px-card-copy", homeStyles.pxCardCopy)}>
         <h3>{step.title}</h3>
         <p>{step.description}</p>
       </div>

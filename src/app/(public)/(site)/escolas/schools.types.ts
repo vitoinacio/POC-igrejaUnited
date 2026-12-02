@@ -1,4 +1,4 @@
-import type { SchoolId } from "@/services/campuses/campus.types";
+import type { SchoolId } from "@/shared/campuses/model";
 export interface School {
   id: SchoolId;
   title: string;

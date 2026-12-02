@@ -1,17 +1,18 @@
+import { unitsStyles } from "../styles/units.styles";
+import { cn } from "@/lib/utils";
 import { UnitScheduleRail } from "./UnitScheduleRail";
 import { SectionTransition } from "@/components/editorial/SectionTransition";
-import type { Campus } from "@/services/campuses/campus.types";
-import {
-  getWeeklyGatherings,
-  weekdayNames,
-} from "@/services/campuses/campus.service";
+import type { Campus } from "@/shared/campuses/model";
+import { getWeeklyGatherings, weekdayNames } from "@/shared/campuses/model";
 export function UnitSchedules({ campuses }: { campuses: readonly Campus[] }) {
   const scheduled = campuses.filter(
     (campus) => getWeeklyGatherings(campus.id).length,
   );
   if (!scheduled.length) return null;
   return (
-    <section className="ed-band unit-schedules">
+    <section
+      className={cn("ed-band unit-schedules", unitsStyles.unitSchedules)}
+    >
       <SectionTransition />
       <div>
         <p className="px-eyebrow">HORÁRIOS POR UNIDADE</p>

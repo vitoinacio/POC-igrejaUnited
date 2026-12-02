@@ -1,0 +1,455 @@
+{
+  "captures": 50,
+  "summaries": [
+    {
+      "file": "before/dashboard-1280.json",
+      "title": "Dashboard | Igreja United",
+      "h1": [
+        "Olá, liderança."
+      ],
+      "overflow": false,
+      "nodes": 125
+    },
+    {
+      "file": "before/dashboard-1920.json",
+      "title": "Dashboard | Igreja United",
+      "h1": [
+        "Olá, liderança."
+      ],
+      "overflow": false,
+      "nodes": 125
+    },
+    {
+      "file": "before/dashboard-320.json",
+      "title": "Dashboard | Igreja United",
+      "h1": [
+        "Olá, liderança."
+      ],
+      "overflow": false,
+      "nodes": 125
+    },
+    {
+      "file": "before/dashboard-390.json",
+      "title": "Dashboard | Igreja United",
+      "h1": [
+        "Olá, liderança."
+      ],
+      "overflow": false,
+      "nodes": 125
+    },
+    {
+      "file": "before/dashboard-768.json",
+      "title": "Dashboard | Igreja United",
+      "h1": [
+        "Olá, liderança."
+      ],
+      "overflow": false,
+      "nodes": 125
+    },
+    {
+      "file": "before/escolas-1280.json",
+      "title": "Escolas | Igreja United",
+      "h1": [
+        "Formação paraviver o propósito de Deus.Escolas"
+      ],
+      "overflow": false,
+      "nodes": 268
+    },
+    {
+      "file": "before/escolas-1920.json",
+      "title": "Escolas | Igreja United",
+      "h1": [
+        "Formação paraviver o propósito de Deus.Escolas"
+      ],
+      "overflow": false,
+      "nodes": 268
+    },
+    {
+      "file": "before/escolas-320.json",
+      "title": "Escolas | Igreja United",
+      "h1": [
+        "Formação paraviver o propósito de Deus.Escolas"
+      ],
+      "overflow": false,
+      "nodes": 268
+    },
+    {
+      "file": "before/escolas-390.json",
+      "title": "Escolas | Igreja United",
+      "h1": [
+        "Formação paraviver o propósito de Deus.Escolas"
+      ],
+      "overflow": false,
+      "nodes": 268
+    },
+    {
+      "file": "before/escolas-768.json",
+      "title": "Escolas | Igreja United",
+      "h1": [
+        "Formação paraviver o propósito de Deus.Escolas"
+      ],
+      "overflow": false,
+      "nodes": 268
+    },
+    {
+      "file": "before/eventos-1280.json",
+      "title": "Agenda | Igreja United",
+      "h1": [
+        "Cada campus,uma agenda única.Agenda daIgreja United."
+      ],
+      "overflow": false,
+      "nodes": 251
+    },
+    {
+      "file": "before/eventos-1920.json",
+      "title": "Agenda | Igreja United",
+      "h1": [
+        "Cada campus,uma agenda única.Agenda daIgreja United."
+      ],
+      "overflow": false,
+      "nodes": 251
+    },
+    {
+      "file": "before/eventos-320.json",
+      "title": "Agenda | Igreja United",
+      "h1": [
+        "Cada campus,uma agenda única.Agenda daIgreja United."
+      ],
+      "overflow": false,
+      "nodes": 251
+    },
+    {
+      "file": "before/eventos-390.json",
+      "title": "Agenda | Igreja United",
+      "h1": [
+        "Cada campus,uma agenda única.Agenda daIgreja United."
+      ],
+      "overflow": false,
+      "nodes": 251
+    },
+    {
+      "file": "before/eventos-768.json",
+      "title": "Agenda | Igreja United",
+      "h1": [
+        "Cada campus,uma agenda única.Agenda daIgreja United."
+      ],
+      "overflow": false,
+      "nodes": 251
+    },
+    {
+      "file": "before/home-1280.json",
+      "title": "Igreja United",
+      "h1": [
+        "Uma casa paracaminhar junto."
+      ],
+      "overflow": false,
+      "nodes": 289
+    },
+    {
+      "file": "before/home-1920.json",
+      "title": "Igreja United",
+      "h1": [
+        "Uma casa paracaminhar junto."
+      ],
+      "overflow": false,
+      "nodes": 289
+    },
+    {
+      "file": "before/home-320.json",
+      "title": "Igreja United",
+      "h1": [
+        "Uma casa paracaminhar junto."
+      ],
+      "overflow": false,
+      "nodes": 289
+    },
+    {
+      "file": "before/home-390.json",
+      "title": "Igreja United",
+      "h1": [
+        "Uma casa paracaminhar junto."
+      ],
+      "overflow": false,
+      "nodes": 289
+    },
+    {
+      "file": "before/home-768.json",
+      "title": "Igreja United",
+      "h1": [
+        "Uma casa paracaminhar junto."
+      ],
+      "overflow": false,
+      "nodes": 289
+    },
+    {
+      "file": "before/login-1280.json",
+      "title": "United Team | Igreja United | Igreja United",
+      "h1": [
+        "Acesse o United Team"
+      ],
+      "overflow": false,
+      "nodes": 94
+    },
+    {
+      "file": "before/login-1920.json",
+      "title": "United Team | Igreja United | Igreja United",
+      "h1": [
+        "Acesse o United Team"
+      ],
+      "overflow": false,
+      "nodes": 94
+    },
+    {
+      "file": "before/login-320.json",
+      "title": "United Team | Igreja United | Igreja United",
+      "h1": [
+        "Acesse o United Team"
+      ],
+      "overflow": false,
+      "nodes": 94
+    },
+    {
+      "file": "before/login-390.json",
+      "title": "United Team | Igreja United | Igreja United",
+      "h1": [
+        "Acesse o United Team"
+      ],
+      "overflow": false,
+      "nodes": 94
+    },
+    {
+      "file": "before/login-768.json",
+      "title": "United Team | Igreja United | Igreja United",
+      "h1": [
+        "Acesse o United Team"
+      ],
+      "overflow": false,
+      "nodes": 94
+    },
+    {
+      "file": "before/recuperar-senha-1280.json",
+      "title": "Recuperar senha | United Team | Igreja United",
+      "h1": [
+        "Recuperar senha"
+      ],
+      "overflow": false,
+      "nodes": 70
+    },
+    {
+      "file": "before/recuperar-senha-1920.json",
+      "title": "Recuperar senha | United Team | Igreja United",
+      "h1": [
+        "Recuperar senha"
+      ],
+      "overflow": false,
+      "nodes": 70
+    },
+    {
+      "file": "before/recuperar-senha-320.json",
+      "title": "Recuperar senha | United Team | Igreja United",
+      "h1": [
+        "Recuperar senha"
+      ],
+      "overflow": false,
+      "nodes": 70
+    },
+    {
+      "file": "before/recuperar-senha-390.json",
+      "title": "Recuperar senha | United Team | Igreja United",
+      "h1": [
+        "Recuperar senha"
+      ],
+      "overflow": false,
+      "nodes": 70
+    },
+    {
+      "file": "before/recuperar-senha-768.json",
+      "title": "Recuperar senha | United Team | Igreja United",
+      "h1": [
+        "Recuperar senha"
+      ],
+      "overflow": false,
+      "nodes": 70
+    },
+    {
+      "file": "before/sobre-nos-1280.json",
+      "title": "Sobre nós | Igreja United",
+      "h1": [
+        "Uma históriaguiada por Deus."
+      ],
+      "overflow": false,
+      "nodes": 179
+    },
+    {
+      "file": "before/sobre-nos-1920.json",
+      "title": "Sobre nós | Igreja United",
+      "h1": [
+        "Uma históriaguiada por Deus."
+      ],
+      "overflow": false,
+      "nodes": 179
+    },
+    {
+      "file": "before/sobre-nos-320.json",
+      "title": "Sobre nós | Igreja United",
+      "h1": [
+        "Uma históriaguiada por Deus."
+      ],
+      "overflow": false,
+      "nodes": 179
+    },
+    {
+      "file": "before/sobre-nos-390.json",
+      "title": "Sobre nós | Igreja United",
+      "h1": [
+        "Uma históriaguiada por Deus."
+      ],
+      "overflow": false,
+      "nodes": 179
+    },
+    {
+      "file": "before/sobre-nos-768.json",
+      "title": "Sobre nós | Igreja United",
+      "h1": [
+        "Uma históriaguiada por Deus."
+      ],
+      "overflow": false,
+      "nodes": 179
+    },
+    {
+      "file": "before/ugroups-1280.json",
+      "title": "UGroups | Igreja United",
+      "h1": [
+        "Vida emcomunidade."
+      ],
+      "overflow": false,
+      "nodes": 191
+    },
+    {
+      "file": "before/ugroups-1920.json",
+      "title": "UGroups | Igreja United",
+      "h1": [
+        "Vida emcomunidade."
+      ],
+      "overflow": false,
+      "nodes": 191
+    },
+    {
+      "file": "before/ugroups-320.json",
+      "title": "UGroups | Igreja United",
+      "h1": [
+        "Vida emcomunidade."
+      ],
+      "overflow": false,
+      "nodes": 191
+    },
+    {
+      "file": "before/ugroups-390.json",
+      "title": "UGroups | Igreja United",
+      "h1": [
+        "Vida emcomunidade."
+      ],
+      "overflow": false,
+      "nodes": 191
+    },
+    {
+      "file": "before/ugroups-768.json",
+      "title": "UGroups | Igreja United",
+      "h1": [
+        "Vida emcomunidade."
+      ],
+      "overflow": false,
+      "nodes": 191
+    },
+    {
+      "file": "before/unidades-1280.json",
+      "title": "Unidades | Igreja United",
+      "h1": [
+        "Uma igreja.Muitos lugares."
+      ],
+      "overflow": false,
+      "nodes": 441
+    },
+    {
+      "file": "before/unidades-1920.json",
+      "title": "Unidades | Igreja United",
+      "h1": [
+        "Uma igreja.Muitos lugares."
+      ],
+      "overflow": false,
+      "nodes": 441
+    },
+    {
+      "file": "before/unidades-320.json",
+      "title": "Unidades | Igreja United",
+      "h1": [
+        "Uma igreja.Muitos lugares."
+      ],
+      "overflow": false,
+      "nodes": 441
+    },
+    {
+      "file": "before/unidades-390.json",
+      "title": "Unidades | Igreja United",
+      "h1": [
+        "Uma igreja.Muitos lugares."
+      ],
+      "overflow": false,
+      "nodes": 441
+    },
+    {
+      "file": "before/unidades-768.json",
+      "title": "Unidades | Igreja United",
+      "h1": [
+        "Uma igreja.Muitos lugares."
+      ],
+      "overflow": false,
+      "nodes": 441
+    },
+    {
+      "file": "before/voluntariado-1280.json",
+      "title": "Voluntariado | Igreja United",
+      "h1": [
+        "Sirva compropósito."
+      ],
+      "overflow": false,
+      "nodes": 277
+    },
+    {
+      "file": "before/voluntariado-1920.json",
+      "title": "Voluntariado | Igreja United",
+      "h1": [
+        "Sirva compropósito."
+      ],
+      "overflow": false,
+      "nodes": 277
+    },
+    {
+      "file": "before/voluntariado-320.json",
+      "title": "Voluntariado | Igreja United",
+      "h1": [
+        "Sirva compropósito."
+      ],
+      "overflow": false,
+      "nodes": 277
+    },
+    {
+      "file": "before/voluntariado-390.json",
+      "title": "Voluntariado | Igreja United",
+      "h1": [
+        "Sirva compropósito."
+      ],
+      "overflow": false,
+      "nodes": 277
+    },
+    {
+      "file": "before/voluntariado-768.json",
+      "title": "Voluntariado | Igreja United",
+      "h1": [
+        "Sirva compropósito."
+      ],
+      "overflow": false,
+      "nodes": 277
+    }
+  ]
+}

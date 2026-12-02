@@ -1,7 +1,7 @@
 "use client";
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
-import { useMotionPreference } from "./use-motion-preference";
+import { useMotionPreference } from "@/hooks/use-motion-preference";
 export function IntroMotion() {
   const { reduced } = useMotionPreference();
   const pathname = usePathname();

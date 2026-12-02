@@ -1,4 +1,6 @@
 "use client";
+import { unitsStyles } from "../styles/units.styles";
+import { cn } from "@/lib/utils";
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 export function UnitScheduleRail({ children }: { children: ReactNode }) {
   const ref = useRef<HTMLDivElement>(null);
@@ -36,7 +38,7 @@ export function UnitScheduleRail({ children }: { children: ReactNode }) {
       <div
         id={id}
         ref={ref}
-        className="unit-schedule-rail"
+        className={cn("unit-schedule-rail", unitsStyles.unitScheduleRail)}
         tabIndex={0}
         role="region"
         aria-label="Horários das unidades; use as setas para navegar"
@@ -54,7 +56,12 @@ export function UnitScheduleRail({ children }: { children: ReactNode }) {
       >
         {children}
       </div>
-      <div className="unit-schedule-controls">
+      <div
+        className={cn(
+          "unit-schedule-controls",
+          unitsStyles.unitScheduleControls,
+        )}
+      >
         <p>Deslize para consultar todas as unidades</p>
         <div>
           <button

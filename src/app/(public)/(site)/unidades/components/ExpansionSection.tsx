@@ -1,7 +1,14 @@
+import { unitsStyles } from "../styles/units.styles";
+import { cn } from "@/lib/utils";
 import { SectionTransition } from "@/components/editorial/SectionTransition";
 export function ExpansionSection() {
   return (
-    <section className="ed-band ed-teal unit-expansion">
+    <section
+      className={cn(
+        "ed-band ed-teal unit-expansion",
+        unitsStyles.unitExpansion,
+      )}
+    >
       <SectionTransition />
       <div>
         <p className="px-eyebrow">ESTAMOS EM EXPANSÃO</p>

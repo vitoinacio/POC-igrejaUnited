@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-02",
+  "timezone": "America/Sao_Paulo",
+  "versions": {
+    "node": "24.20.0",
+    "npm": "11.19.0",
+    "next": "16.3.5",
+    "react": "19.3.0",
+    "typescript": "6.0.3",
+    "tailwind": "4.3.3"
+  },
+  "sourceFiles": {
+    "before": 168,
+    "after": 153,
+    "byExtension": {
+      ".tsx": 105,
+      ".ts": 46,
+      ".css": 2
+    }
+  },
+  "technicalChecks": [
+    {
+      "script": "lint",
+      "exitCode": 0,
+      "log": "artifacts/architecture-refactor/lint.log"
+    },
+    {
+      "script": "typecheck",
+      "exitCode": 0,
+      "log": "artifacts/architecture-refactor/typecheck.log"
+    },
+    {
+      "script": "check:architecture",
+      "exitCode": 0,
+      "log": "artifacts/architecture-refactor/check-architecture.log"
+    },
+    {
+      "script": "test",
+      "exitCode": 0,
+      "log": "artifacts/architecture-refactor/test.log"
+    }
+  ],
+  "build": {
+    "command": "npm run build",
+    "exitCode": 0,
+    "routes": 10
+  },
+  "architecture": {
+    "routes": 10,
+    "sourceFiles": 153,
+    "references": 389,
+    "unreachable": [],
+    "issues": []
+  },
+  "functional": {
+    "passed": 11,
+    "errors": []
+  },
+  "visual": {
+    "scenarios": 50,
+    "matchedGeometryAndComparedStyles": 50,
+    "screenshotPairs": 23,
+    "pixelmatch": {
+      "threshold": 0.1,
+      "includeAA": false,
+      "changedPairs": 0
+    },
+    "httpStatuses": [
+      200
+    ],
+    "horizontalOverflows": 0,
+    "browserErrors": 0,
+    "titlesPreserved": true,
+    "h1Preserved": true
+  },
+  "stress": [
+    {
+      "width": 320,
+      "longUnbrokenDialogTitle": "passed",
+      "longSearchAndEmptyState": "passed",
+      "escape": "passed"
+    },
+    {
+      "width": 390,
+      "longUnbrokenDialogTitle": "passed",
+      "longSearchAndEmptyState": "passed",
+      "escape": "passed"
+    },
+    {
+      "width": 768,
+      "longUnbrokenDialogTitle": "passed",
+      "longSearchAndEmptyState": "passed",
+      "escape": "passed"
+    },
+    {
+      "width": 1280,
+      "longUnbrokenDialogTitle": "passed",
+      "longSearchAndEmptyState": "passed",
+      "escape": "passed"
+    },
+    {
+      "width": 1920,
+      "longUnbrokenDialogTitle": "passed",
+      "longSearchAndEmptyState": "passed",
+      "escape": "passed"
+    }
+  ],
+  "removedEmptyDirectories": 18,
+  "sourceDataPreserved": true,
+  "snapshotArchive": "snapshots.json.gz",
+  "limits": [
+    "Login demonstrativo; não há provedor de autenticação/autorização de servidor ou endpoint de recuperação nesta base.",
+    "Módulos administrativos referenciados por links, mas não implementados, não foram criados.",
+    "Lighthouse/CWV, axe, leitor de tela, validadores externos de SEO e Firefox/WebKit não executados.",
+    "Eventos datados, séries e ofertas sem dados publicados não foram preenchidos com conteúdo inventado.",
+    "Pré-execução Synapos referencia o template engineer ausente; executadas diretamente as cinco etapas autorizadas."
+  ]
+}

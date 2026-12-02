@@ -1,4 +1,7 @@
 "use client";
+import { dialogStyles } from "@/components/detail-dialog/dialog.styles";
+import { continuityStyles } from "@/components/editorial/continuity.styles";
+import { cn } from "@/lib/utils";
 import { Dialog } from "@base-ui/react/dialog";
 import Link from "next/link";
 import Image from "next/image";
@@ -37,8 +40,16 @@ export function DetailDialog({
     <Dialog.Root>
       <Dialog.Trigger className={className}>{children}</Dialog.Trigger>
       <Dialog.Portal>
-        <Dialog.Backdrop className="editorial-backdrop" />
-        <Dialog.Popup className="editorial-dialog">
+        <Dialog.Backdrop
+          className={cn("editorial-backdrop", dialogStyles.editorialBackdrop)}
+        />
+        <Dialog.Popup
+          className={cn(
+            "editorial-dialog min-w-0 [overflow-wrap:anywhere]",
+            continuityStyles.editorialDialog,
+            dialogStyles.editorialDialog,
+          )}
+        >
           <Dialog.Close aria-label="Fechar detalhes" className="dialog-close">
             ×
           </Dialog.Close>

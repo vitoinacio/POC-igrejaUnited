@@ -1,0 +1,23 @@
+[
+  "src/components/event-card/event-card.types.ts",
+  "src/components/event-card/EventCard.tsx",
+  "src/components/event-card/index.ts",
+  "src/components/image-card/image-card.types.ts",
+  "src/components/image-card/ImageCard.tsx",
+  "src/components/image-card/index.ts",
+  "src/components/section-heading/index.ts",
+  "src/components/section-heading/section-heading.types.ts",
+  "src/components/section-heading/SectionHeading.tsx",
+  "src/components/social-links/index.ts",
+  "src/components/social-links/SocialLinks.tsx",
+  "src/components/ui/badge.tsx",
+  "src/components/ui/separator.tsx",
+  "src/components/ui/sidebar.tsx",
+  "src/components/ui/skeleton.tsx",
+  "src/components/ui/tooltip.tsx",
+  "src/constants/navigation.ts",
+  "src/hooks/use-mobile.ts",
+  "src/types/navigation.types.ts",
+  "public/icons/instagram.svg",
+  "public/icons/youtube.svg"
+]

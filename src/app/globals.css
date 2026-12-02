@@ -1,5 +1,54 @@
-@import "tailwindcss";
+@layer theme, base, components, utilities;
+@import "../components/editorial/editorial.css";
+@import "tailwindcss" source("../");
 @import "tw-animate-css";
+
+/* Inclusive breakpoints retain the approved layouts, ordered from broad to narrow. */
+@custom-variant united-tablet-down {
+  @media (max-width: 1000px) {
+    @slot;
+  }
+}
+@custom-variant united-tablet {
+  @media (min-width: 741px) and (max-width: 1000px) {
+    @slot;
+  }
+}
+@custom-variant united-tablet-wide {
+  @media (min-width: 741px) and (max-width: 1100px) {
+    @slot;
+  }
+}
+@custom-variant united-laptop {
+  @media (min-width: 1001px) and (max-width: 1279px) {
+    @slot;
+  }
+}
+@custom-variant united-desktop {
+  @media (min-width: 1001px) {
+    @slot;
+  }
+}
+@custom-variant united-mobile {
+  @media (max-width: 740px) {
+    @slot;
+  }
+}
+@custom-variant united-mobile-wide {
+  @media (min-width: 600px) and (max-width: 740px) {
+    @slot;
+  }
+}
+@custom-variant united-mobile-small {
+  @media (max-width: 365px) {
+    @slot;
+  }
+}
+@custom-variant united-mobile-narrow {
+  @media (max-width: 359px) {
+    @slot;
+  }
+}
 
 /* =========================================================
    DESIGN TOKENS - Original HSL values preserved
@@ -53,7 +102,7 @@
   --color-primary-light: #e1eff1;
   --radius-xl: 1.25rem;
   --radius-2xl: 1.75rem;
-  --shadow-soft: 0 18px 55px rgba(16, 58, 67, 0.10);
+  --shadow-soft: 0 18px 55px rgba(16, 58, 67, 0.1);
   --shadow-gathering: 0 16px 40px rgba(16, 47, 56, 0.08);
 }
 
@@ -91,37 +140,8 @@
   .display-title {
     @apply font-serif text-4xl leading-[0.95] tracking-[-0.03em] sm:text-5xl lg:text-6xl;
   }
-  .section-title {
-    @apply font-serif text-3xl leading-tight tracking-[-0.02em] sm:text-4xl;
-  }
   .body-copy {
     @apply text-sm leading-6 text-muted-foreground sm:text-base sm:leading-7;
-  }
-  .surface {
-    @apply rounded-2xl border border-white/80 bg-white shadow-soft;
-  }
-  .image-overlay {
-    background: linear-gradient(
-      90deg,
-      rgba(7, 28, 35, 0.84) 0%,
-      rgba(7, 28, 35, 0.42) 48%,
-      rgba(7, 28, 35, 0.08) 100%
-    );
-  }
-  .public-container {
-    @apply mx-auto w-full max-w-[1264px] px-5 sm:px-8;
-  }
-  .public-focus {
-    @apply outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-4;
-  }
-  .public-nav-link {
-    @apply inline-flex min-h-11 items-center rounded-sm text-sm font-medium text-foreground outline-none transition-colors hover:text-primary focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-4;
-  }
-  .public-nav-link[aria-current="page"], .public-nav-link[data-active] {
-    @apply text-primary underline decoration-primary/40 underline-offset-8;
-  }
-  .public-text-link {
-    @apply inline-flex min-h-11 items-center gap-2 rounded-sm font-semibold text-primary underline-offset-4 outline-none hover:underline focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-4;
   }
   .public-skip-link {
     @apply fixed left-4 top-4 z-[100] -translate-y-24 rounded-lg bg-white px-5 py-3 font-medium text-primary shadow-soft outline-none focus:translate-y-0 focus:ring-2 focus:ring-primary;
@@ -129,33 +149,77 @@
 }
 
 /* These compositions override the utility-based variants of the Button primitive. */
-.public-button {
-  @apply h-auto min-h-12 whitespace-normal px-6 py-3 text-center text-sm leading-5 transition-[color,background-color,box-shadow] duration-200;
-}
-.public-button:hover {
-  @apply bg-primary-hover text-white;
-}
-.public-button:active {
-  @apply bg-primary-dark;
-}
-.public-button-inverse {
-  @apply border-white/70 bg-transparent text-white focus-visible:ring-white;
-}
-.public-button-inverse:hover {
-  @apply border-white bg-white/15 text-white;
-}
-.public-button-white {
-  @apply bg-white text-primary focus-visible:ring-white;
-}
-.public-button-white:hover {
-  @apply bg-primary-light text-primary;
-}
-.public-site :target { scroll-margin-top: 120px; }
 @media (prefers-reduced-motion: reduce) {
-  .public-site *, .public-site *::before, .public-site *::after {
+  .public-site *,
+  .public-site *::before,
+  .public-site *::after {
     scroll-behavior: auto !important;
     transition-duration: 0s !important;
     animation-duration: 0s !important;
   }
-  html:has(.public-site) { scroll-behavior: auto; }
+  html:has(.public-site) {
+    scroll-behavior: auto;
+  }
+}
+
+/* Shared motion keyframes and document-level geometry. */
+@keyframes px-title-in {
+  from {
+    transform: translateY(105%);
+    opacity: 0.25;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+@keyframes campus-fade {
+  from {
+    opacity: 0.4;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes series-fade {
+  from {
+    opacity: 0.5;
+  }
+  to {
+    opacity: 1;
+  }
+}
+:root:has(.ed-page) {
+  --public-header-top: 1.05vw;
+  --public-header-height: clamp(48px, 3.95vw, 66px);
+  --hero-safe-gap: 24px;
+  --hero-safe-top: calc(
+    var(--public-header-top) + var(--public-header-height) +
+      var(--hero-safe-gap)
+  );
+}
+html:has(.ed-page) {
+  scroll-padding-top: var(--hero-safe-top);
+}
+@media (min-width: 741px) and (max-width: 1000px) {
+  :root:has(.ed-page) {
+    --public-header-height: 52px;
+  }
+}
+@media (min-width: 741px) and (max-width: 1000px) {
+  html:has(.ed-page) {
+    scroll-padding-top: var(--hero-safe-top);
+  }
+}
+@media (max-width: 740px) {
+  :root:has(.ed-page) {
+    --public-header-top: calc(12px + env(safe-area-inset-top, 0px));
+    --public-header-height: 52px;
+    --hero-safe-gap: 18px;
+  }
+}
+@media (max-width: 740px) {
+  html:has(.ed-page) {
+    scroll-padding-top: var(--hero-safe-top);
+  }
 }

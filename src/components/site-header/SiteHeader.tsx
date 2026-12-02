@@ -4,11 +4,10 @@ import { SiteBrand } from "@/components/site-brand";
 import { cn } from "@/lib/utils";
 import { DesktopNavigation } from "./DesktopNavigation";
 import { MobileNavigation } from "./MobileNavigation";
-import { useSiteHeaderViewModel } from "./viewmodels/use-site-header-viewmodel";
+import { useSiteNavigation } from "./hooks/use-site-navigation";
 
 export function SiteHeader() {
-  const { pathname, open, setOpen, closeMenu, scrolled } =
-    useSiteHeaderViewModel();
+  const { pathname, open, setOpen, closeMenu, scrolled } = useSiteNavigation();
 
   return (
     <header className="editorial-header">

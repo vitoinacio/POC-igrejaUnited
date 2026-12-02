@@ -1,0 +1,22 @@
+name: fullstack-001
+domain: fullstack
+displayName: "Squad Fullstack"
+description: "Auditoria e refatoração arquitetural preservando UI e comportamento"
+status: completed
+mode: solo
+execution_mode: complex
+created_at: 2026-12-02
+feature: refatoracao-arquitetural
+session: refatoracao-arquitetural
+roles: [coordenacao, arquitetura-frontend, frontend, arquitetura-backend, backend, revisao]
+agents: [carlos-coordenador, ana-arquitetura-fe, rodrigo-react, bruno-base, alexandre-api, renata-revisao-fe]
+pipeline:
+  default: integration-feature
+  file: pipeline/pipeline.yaml
+pre_pipeline:
+  available: false
+  agent: carlos-coordenador
+# O template instalado referencia steps de engineer ausentes. A execução desta sessão segue as cinco etapas autorizadas pelo usuário.
+project_context:
+  company: docs/_memory/company.md
+  session: docs/.squads/sessions/refatoracao-arquitetural

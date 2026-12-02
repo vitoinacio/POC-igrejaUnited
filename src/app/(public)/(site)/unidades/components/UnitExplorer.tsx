@@ -1,10 +1,12 @@
 "use client";
+import { unitsStyles } from "../styles/units.styles";
+import { cn } from "@/lib/utils";
 import { SectionTransition } from "@/components/editorial/SectionTransition";
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import { Search } from "lucide-react";
-import { campuses } from "@/services/campuses/campus.data";
-import { normalizeSearch } from "@/services/campuses/campus.service";
-import { useCampus } from "@/components/campuses/campus-context";
+import { campuses, normalizeSearch } from "@/shared/campuses/model";
+
+import { useCampus } from "@/shared/campuses";
 import { EmptyState } from "@/components/editorial/EmptyState";
 import { UnitCard } from "./UnitCard";
 import { UnitSpotlight } from "./UnitSpotlight";
@@ -15,17 +17,13 @@ export function UnitExplorer() {
   const [query, setQuery] = useState("");
   const [region, setRegion] = useState("Todas");
   const regions = ["Todas", ...new Set(campuses.map((c) => c.region))];
-  const results = useMemo(
-    () =>
-      campuses.filter(
-        (c) =>
-          c.active &&
-          (region === "Todas" || c.region === region) &&
-          normalizeSearch(
-            c.name + " " + c.city + " " + c.address + " " + c.region,
-          ).includes(normalizeSearch(query)),
-      ),
-    [query, region],
+  const results = campuses.filter(
+    (c) =>
+      c.active &&
+      (region === "Todas" || c.region === region) &&
+      normalizeSearch(
+        c.name + " " + c.city + " " + c.address + " " + c.region,
+      ).includes(normalizeSearch(query)),
   );
   const featured =
     results.find((c) => c.id === campus.id) ??
@@ -37,7 +35,10 @@ export function UnitExplorer() {
   };
   return (
     <>
-      <section id="encontrar-unidade" className="ed-band unit-finder">
+      <section
+        id="encontrar-unidade"
+        className={cn("ed-band unit-finder", unitsStyles.unitFinder)}
+      >
         <SectionTransition />
         <div>
           <p className="px-eyebrow">ENCONTRE UMA UNIDADE</p>
@@ -48,7 +49,7 @@ export function UnitExplorer() {
           </h2>
         </div>
         <div>
-          <label className="unit-search">
+          <label className={cn("unit-search", unitsStyles.unitSearch)}>
             <Search size={18} aria-hidden="true" />
             <span className="sr-only">
               Busque por bairro, cidade ou unidade
@@ -79,9 +80,16 @@ export function UnitExplorer() {
         </div>
       </section>
       {featured && <UnitSpotlight campus={featured} />}
-      <section className="ed-band unit-directory">
+      <section
+        className={cn("ed-band unit-directory", unitsStyles.unitDirectory)}
+      >
         {featured && <SectionTransition />}
-        <div className="unit-directory-heading">
+        <div
+          className={cn(
+            "unit-directory-heading",
+            unitsStyles.unitDirectoryHeading,
+          )}
+        >
           <p className="px-eyebrow">NOSSAS UNIDADES</p>
           <h2>
             Conheça as
@@ -96,7 +104,7 @@ export function UnitExplorer() {
           </p>
         </div>
         {results.length ? (
-          <div className="unit-grid">
+          <div className={cn("unit-grid", unitsStyles.unitGrid)}>
             {results.map((unit) => (
               <UnitCard key={unit.id} campus={unit} />
             ))}

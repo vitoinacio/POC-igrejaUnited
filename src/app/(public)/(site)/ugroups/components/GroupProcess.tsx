@@ -1,9 +1,13 @@
+import { ugroupsStyles } from "../styles/ugroups.styles";
+import { cn } from "@/lib/utils";
 import { MapPin, UsersRound, Sprout } from "lucide-react";
 import { participationProcess } from "../ugroups.data";
 const icons = { MapPin, UsersRound, Sprout };
 export function GroupProcess() {
   return (
-    <section className="ed-band ugroups-process">
+    <section
+      className={cn("ed-band ugroups-process", ugroupsStyles.ugroupsProcess)}
+    >
       <div>
         <p className="px-eyebrow">COMO FUNCIONA</p>
         <h2>

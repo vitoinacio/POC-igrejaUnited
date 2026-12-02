@@ -1,0 +1,743 @@
+[
+  {
+    "file": "dashboard-1280.json",
+    "nodesBefore": 125,
+    "nodesAfter": 125,
+    "changed": 0,
+    "changes": [],
+    "pixels": {
+      "before": [
+        1280,
+        901
+      ],
+      "after": [
+        1280,
+        901
+      ],
+      "differentAbove10RGB": 0,
+      "exactDifferent": 0,
+      "pixelmatch": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "different": 0
+      }
+    }
+  },
+  {
+    "file": "dashboard-1920.json",
+    "nodesBefore": 125,
+    "nodesAfter": 125,
+    "changed": 0,
+    "changes": []
+  },
+  {
+    "file": "dashboard-320.json",
+    "nodesBefore": 125,
+    "nodesAfter": 125,
+    "changed": 0,
+    "changes": []
+  },
+  {
+    "file": "dashboard-390.json",
+    "nodesBefore": 125,
+    "nodesAfter": 125,
+    "changed": 0,
+    "changes": [],
+    "pixels": {
+      "before": [
+        390,
+        983
+      ],
+      "after": [
+        390,
+        983
+      ],
+      "differentAbove10RGB": 0,
+      "exactDifferent": 0,
+      "pixelmatch": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "different": 0
+      }
+    }
+  },
+  {
+    "file": "dashboard-768.json",
+    "nodesBefore": 125,
+    "nodesAfter": 125,
+    "changed": 0,
+    "changes": []
+  },
+  {
+    "file": "escolas-1280.json",
+    "nodesBefore": 268,
+    "nodesAfter": 268,
+    "changed": 0,
+    "changes": [],
+    "pixels": {
+      "before": [
+        1280,
+        1954
+      ],
+      "after": [
+        1280,
+        1954
+      ],
+      "differentAbove10RGB": 0,
+      "exactDifferent": 0,
+      "pixelmatch": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "different": 0
+      }
+    }
+  },
+  {
+    "file": "escolas-1920.json",
+    "nodesBefore": 268,
+    "nodesAfter": 268,
+    "changed": 0,
+    "changes": []
+  },
+  {
+    "file": "escolas-320.json",
+    "nodesBefore": 268,
+    "nodesAfter": 268,
+    "changed": 0,
+    "changes": []
+  },
+  {
+    "file": "escolas-390.json",
+    "nodesBefore": 268,
+    "nodesAfter": 268,
+    "changed": 0,
+    "changes": [],
+    "pixels": {
+      "before": [
+        390,
+        3267
+      ],
+      "after": [
+        390,
+        3267
+      ],
+      "differentAbove10RGB": 0,
+      "exactDifferent": 0,
+      "pixelmatch": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "different": 0
+      }
+    }
+  },
+  {
+    "file": "escolas-768.json",
+    "nodesBefore": 268,
+    "nodesAfter": 268,
+    "changed": 0,
+    "changes": []
+  },
+  {
+    "file": "eventos-1280.json",
+    "nodesBefore": 251,
+    "nodesAfter": 251,
+    "changed": 0,
+    "changes": [],
+    "pixels": {
+      "before": [
+        1280,
+        1441
+      ],
+      "after": [
+        1280,
+        1441
+      ],
+      "differentAbove10RGB": 0,
+      "exactDifferent": 0,
+      "pixelmatch": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "different": 0
+      }
+    }
+  },
+  {
+    "file": "eventos-1920.json",
+    "nodesBefore": 251,
+    "nodesAfter": 251,
+    "changed": 0,
+    "changes": []
+  },
+  {
+    "file": "eventos-320.json",
+    "nodesBefore": 251,
+    "nodesAfter": 251,
+    "changed": 0,
+    "changes": []
+  },
+  {
+    "file": "eventos-390.json",
+    "nodesBefore": 251,
+    "nodesAfter": 251,
+    "changed": 0,
+    "changes": [],
+    "pixels": {
+      "before": [
+        390,
+        1949
+      ],
+      "after": [
+        390,
+        1949
+      ],
+      "differentAbove10RGB": 0,
+      "exactDifferent": 0,
+      "pixelmatch": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "different": 0
+      }
+    }
+  },
+  {
+    "file": "eventos-768.json",
+    "nodesBefore": 251,
+    "nodesAfter": 251,
+    "changed": 0,
+    "changes": []
+  },
+  {
+    "file": "home-1280.json",
+    "nodesBefore": 289,
+    "nodesAfter": 289,
+    "changed": 0,
+    "changes": [],
+    "pixels": {
+      "before": [
+        1280,
+        1647
+      ],
+      "after": [
+        1280,
+        1647
+      ],
+      "differentAbove10RGB": 1,
+      "exactDifferent": 131532,
+      "pixelmatch": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "different": 0
+      }
+    }
+  },
+  {
+    "file": "home-1920.json",
+    "nodesBefore": 289,
+    "nodesAfter": 289,
+    "changed": 0,
+    "changes": [],
+    "pixels": {
+      "before": [
+        1920,
+        2073
+      ],
+      "after": [
+        1920,
+        2073
+      ],
+      "differentAbove10RGB": 0,
+      "exactDifferent": 734,
+      "pixelmatch": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "different": 0
+      }
+    }
+  },
+  {
+    "file": "home-320.json",
+    "nodesBefore": 289,
+    "nodesAfter": 289,
+    "changed": 0,
+    "changes": [],
+    "pixels": {
+      "before": [
+        320,
+        3089
+      ],
+      "after": [
+        320,
+        3089
+      ],
+      "differentAbove10RGB": 0,
+      "exactDifferent": 0,
+      "pixelmatch": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "different": 0
+      }
+    }
+  },
+  {
+    "file": "home-390.json",
+    "nodesBefore": 289,
+    "nodesAfter": 289,
+    "changed": 0,
+    "changes": [],
+    "pixels": {
+      "before": [
+        390,
+        2833
+      ],
+      "after": [
+        390,
+        2833
+      ],
+      "differentAbove10RGB": 0,
+      "exactDifferent": 0,
+      "pixelmatch": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "different": 0
+      }
+    }
+  },
+  {
+    "file": "home-768.json",
+    "nodesBefore": 289,
+    "nodesAfter": 289,
+    "changed": 0,
+    "changes": [],
+    "pixels": {
+      "before": [
+        768,
+        1758
+      ],
+      "after": [
+        768,
+        1758
+      ],
+      "differentAbove10RGB": 0,
+      "exactDifferent": 0,
+      "pixelmatch": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "different": 0
+      }
+    }
+  },
+  {
+    "file": "login-1280.json",
+    "nodesBefore": 94,
+    "nodesAfter": 94,
+    "changed": 0,
+    "changes": [],
+    "pixels": {
+      "before": [
+        1280,
+        900
+      ],
+      "after": [
+        1280,
+        900
+      ],
+      "differentAbove10RGB": 0,
+      "exactDifferent": 0,
+      "pixelmatch": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "different": 0
+      }
+    }
+  },
+  {
+    "file": "login-1920.json",
+    "nodesBefore": 94,
+    "nodesAfter": 94,
+    "changed": 0,
+    "changes": []
+  },
+  {
+    "file": "login-320.json",
+    "nodesBefore": 94,
+    "nodesAfter": 94,
+    "changed": 0,
+    "changes": []
+  },
+  {
+    "file": "login-390.json",
+    "nodesBefore": 94,
+    "nodesAfter": 94,
+    "changed": 0,
+    "changes": [],
+    "pixels": {
+      "before": [
+        390,
+        1100
+      ],
+      "after": [
+        390,
+        1100
+      ],
+      "differentAbove10RGB": 0,
+      "exactDifferent": 0,
+      "pixelmatch": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "different": 0
+      }
+    }
+  },
+  {
+    "file": "login-768.json",
+    "nodesBefore": 94,
+    "nodesAfter": 94,
+    "changed": 0,
+    "changes": []
+  },
+  {
+    "file": "recuperar-senha-1280.json",
+    "nodesBefore": 70,
+    "nodesAfter": 70,
+    "changed": 0,
+    "changes": [],
+    "pixels": {
+      "before": [
+        1280,
+        900
+      ],
+      "after": [
+        1280,
+        900
+      ],
+      "differentAbove10RGB": 0,
+      "exactDifferent": 0,
+      "pixelmatch": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "different": 0
+      }
+    }
+  },
+  {
+    "file": "recuperar-senha-1920.json",
+    "nodesBefore": 70,
+    "nodesAfter": 70,
+    "changed": 0,
+    "changes": []
+  },
+  {
+    "file": "recuperar-senha-320.json",
+    "nodesBefore": 70,
+    "nodesAfter": 70,
+    "changed": 0,
+    "changes": []
+  },
+  {
+    "file": "recuperar-senha-390.json",
+    "nodesBefore": 70,
+    "nodesAfter": 70,
+    "changed": 0,
+    "changes": [],
+    "pixels": {
+      "before": [
+        390,
+        914
+      ],
+      "after": [
+        390,
+        914
+      ],
+      "differentAbove10RGB": 0,
+      "exactDifferent": 0,
+      "pixelmatch": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "different": 0
+      }
+    }
+  },
+  {
+    "file": "recuperar-senha-768.json",
+    "nodesBefore": 70,
+    "nodesAfter": 70,
+    "changed": 0,
+    "changes": []
+  },
+  {
+    "file": "sobre-nos-1280.json",
+    "nodesBefore": 179,
+    "nodesAfter": 179,
+    "changed": 0,
+    "changes": [],
+    "pixels": {
+      "before": [
+        1280,
+        1731
+      ],
+      "after": [
+        1280,
+        1731
+      ],
+      "differentAbove10RGB": 0,
+      "exactDifferent": 0,
+      "pixelmatch": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "different": 0
+      }
+    }
+  },
+  {
+    "file": "sobre-nos-1920.json",
+    "nodesBefore": 179,
+    "nodesAfter": 179,
+    "changed": 0,
+    "changes": []
+  },
+  {
+    "file": "sobre-nos-320.json",
+    "nodesBefore": 179,
+    "nodesAfter": 179,
+    "changed": 0,
+    "changes": []
+  },
+  {
+    "file": "sobre-nos-390.json",
+    "nodesBefore": 179,
+    "nodesAfter": 179,
+    "changed": 0,
+    "changes": [],
+    "pixels": {
+      "before": [
+        390,
+        2262
+      ],
+      "after": [
+        390,
+        2262
+      ],
+      "differentAbove10RGB": 0,
+      "exactDifferent": 0,
+      "pixelmatch": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "different": 0
+      }
+    }
+  },
+  {
+    "file": "sobre-nos-768.json",
+    "nodesBefore": 179,
+    "nodesAfter": 179,
+    "changed": 0,
+    "changes": []
+  },
+  {
+    "file": "ugroups-1280.json",
+    "nodesBefore": 191,
+    "nodesAfter": 191,
+    "changed": 0,
+    "changes": [],
+    "pixels": {
+      "before": [
+        1280,
+        1711
+      ],
+      "after": [
+        1280,
+        1711
+      ],
+      "differentAbove10RGB": 0,
+      "exactDifferent": 0,
+      "pixelmatch": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "different": 0
+      }
+    }
+  },
+  {
+    "file": "ugroups-1920.json",
+    "nodesBefore": 191,
+    "nodesAfter": 191,
+    "changed": 0,
+    "changes": []
+  },
+  {
+    "file": "ugroups-320.json",
+    "nodesBefore": 191,
+    "nodesAfter": 191,
+    "changed": 0,
+    "changes": []
+  },
+  {
+    "file": "ugroups-390.json",
+    "nodesBefore": 191,
+    "nodesAfter": 191,
+    "changed": 0,
+    "changes": [],
+    "pixels": {
+      "before": [
+        390,
+        2401
+      ],
+      "after": [
+        390,
+        2401
+      ],
+      "differentAbove10RGB": 0,
+      "exactDifferent": 0,
+      "pixelmatch": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "different": 0
+      }
+    }
+  },
+  {
+    "file": "ugroups-768.json",
+    "nodesBefore": 191,
+    "nodesAfter": 191,
+    "changed": 0,
+    "changes": []
+  },
+  {
+    "file": "unidades-1280.json",
+    "nodesBefore": 441,
+    "nodesAfter": 441,
+    "changed": 0,
+    "changes": [],
+    "pixels": {
+      "before": [
+        1280,
+        2356
+      ],
+      "after": [
+        1280,
+        2356
+      ],
+      "differentAbove10RGB": 0,
+      "exactDifferent": 3731,
+      "pixelmatch": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "different": 0
+      }
+    }
+  },
+  {
+    "file": "unidades-1920.json",
+    "nodesBefore": 441,
+    "nodesAfter": 441,
+    "changed": 0,
+    "changes": []
+  },
+  {
+    "file": "unidades-320.json",
+    "nodesBefore": 441,
+    "nodesAfter": 441,
+    "changed": 0,
+    "changes": []
+  },
+  {
+    "file": "unidades-390.json",
+    "nodesBefore": 441,
+    "nodesAfter": 441,
+    "changed": 0,
+    "changes": [],
+    "pixels": {
+      "before": [
+        390,
+        3279
+      ],
+      "after": [
+        390,
+        3279
+      ],
+      "differentAbove10RGB": 0,
+      "exactDifferent": 0,
+      "pixelmatch": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "different": 0
+      }
+    }
+  },
+  {
+    "file": "unidades-768.json",
+    "nodesBefore": 441,
+    "nodesAfter": 441,
+    "changed": 0,
+    "changes": []
+  },
+  {
+    "file": "voluntariado-1280.json",
+    "nodesBefore": 277,
+    "nodesAfter": 277,
+    "changed": 0,
+    "changes": [],
+    "pixels": {
+      "before": [
+        1280,
+        2048
+      ],
+      "after": [
+        1280,
+        2048
+      ],
+      "differentAbove10RGB": 0,
+      "exactDifferent": 0,
+      "pixelmatch": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "different": 0
+      }
+    }
+  },
+  {
+    "file": "voluntariado-1920.json",
+    "nodesBefore": 277,
+    "nodesAfter": 277,
+    "changed": 0,
+    "changes": []
+  },
+  {
+    "file": "voluntariado-320.json",
+    "nodesBefore": 277,
+    "nodesAfter": 277,
+    "changed": 0,
+    "changes": []
+  },
+  {
+    "file": "voluntariado-390.json",
+    "nodesBefore": 277,
+    "nodesAfter": 277,
+    "changed": 0,
+    "changes": [],
+    "pixels": {
+      "before": [
+        390,
+        4096
+      ],
+      "after": [
+        390,
+        4096
+      ],
+      "differentAbove10RGB": 0,
+      "exactDifferent": 0,
+      "pixelmatch": {
+        "threshold": 0.1,
+        "includeAA": false,
+        "different": 0
+      }
+    }
+  },
+  {
+    "file": "voluntariado-768.json",
+    "nodesBefore": 277,
+    "nodesAfter": 277,
+    "changed": 0,
+    "changes": []
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "width": 320,
+    "longUnbrokenDialogTitle": "passed",
+    "longSearchAndEmptyState": "passed",
+    "escape": "passed"
+  },
+  {
+    "width": 390,
+    "longUnbrokenDialogTitle": "passed",
+    "longSearchAndEmptyState": "passed",
+    "escape": "passed"
+  },
+  {
+    "width": 768,
+    "longUnbrokenDialogTitle": "passed",
+    "longSearchAndEmptyState": "passed",
+    "escape": "passed"
+  },
+  {
+    "width": 1280,
+    "longUnbrokenDialogTitle": "passed",
+    "longSearchAndEmptyState": "passed",
+    "escape": "passed"
+  },
+  {
+    "width": 1920,
+    "longUnbrokenDialogTitle": "passed",
+    "longSearchAndEmptyState": "passed",
+    "escape": "passed"
+  }
+]

@@ -1,12 +1,19 @@
+import { schoolsStyles } from "../styles/schools.styles";
+import { cn } from "@/lib/utils";
 import { SectionTransition } from "@/components/editorial/SectionTransition";
 import Link from "next/link";
 import { schools } from "../schools.data";
 import { SchoolCard } from "./SchoolCard";
 export function SchoolTrail() {
   return (
-    <section id="trilha" className="ed-band school-trail">
+    <section
+      id="trilha"
+      className={cn("ed-band school-trail", schoolsStyles.schoolTrail)}
+    >
       <SectionTransition />
-      <div className="school-trail-heading">
+      <div
+        className={cn("school-trail-heading", schoolsStyles.schoolTrailHeading)}
+      >
         <p className="px-eyebrow">CAMINHO RECOMENDADO</p>
         <h2>
           Sua jornada de
@@ -18,14 +25,14 @@ export function SchoolTrail() {
           conhecimento e desenvolver seus dons.
         </p>
       </div>
-      <ol className="school-trail-cards">
+      <ol className={cn("school-trail-cards", schoolsStyles.schoolTrailCards)}>
         {schools.map((school, index) => (
           <li key={school.id}>
             <SchoolCard school={school} index={index} />
           </li>
         ))}
       </ol>
-      <div className="school-trail-note">
+      <div className={cn("school-trail-note", schoolsStyles.schoolTrailNote)}>
         <p>
           <strong>Comece agora a sua jornada.</strong>
           <span>

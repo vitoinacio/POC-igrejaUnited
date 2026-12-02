@@ -1,11 +1,10 @@
 "use client";
+import { ugroupsStyles } from "../styles/ugroups.styles";
+import { cn } from "@/lib/utils";
 import Image from "next/image";
 import { DetailDialog } from "@/components/detail-dialog/DetailDialog";
-import type { Campus, CampusGroup } from "@/services/campuses/campus.types";
-import {
-  campusContact,
-  weekdayNames,
-} from "@/services/campuses/campus.service";
+import type { Campus, CampusGroup } from "@/shared/campuses/model";
+import { campusContact, weekdayNames } from "@/shared/campuses/model";
 export function GroupCard({
   group,
   campus,
@@ -34,9 +33,9 @@ export function GroupCard({
           ? { href: contact, label: "Quero participar", external: true }
           : undefined
       }
-      className="ugroup-card"
+      className={cn("ugroup-card", ugroupsStyles.ugroupCard)}
     >
-      <span className="ugroup-photo">
+      <span className={cn("ugroup-photo", ugroupsStyles.ugroupPhoto)}>
         <Image
           unoptimized
           src={group.photo ?? "/images/editorial-official/ugroups.webp"}
@@ -49,9 +48,13 @@ export function GroupCard({
           sizes="(max-width:740px) 40vw, 25vw"
         />
       </span>
-      <span className="ugroup-card-body">
+      <span className={cn("ugroup-card-body", ugroupsStyles.ugroupCardBody)}>
         <small>{group.category}</small>
-        <span className="ugroup-title" role="heading" aria-level={3}>
+        <span
+          className={cn("ugroup-title", ugroupsStyles.ugroupTitle)}
+          role="heading"
+          aria-level={3}
+        >
           {group.name}
         </span>
         {details.map((detail) => (

@@ -1,7 +1,7 @@
 ---
 domain: frontend
-scanned_at: 2026-11-28
-sources: [AGENTS.md, package.json, src/app/, src/components/, src/services/campuses/, artifacts/global-refinement/]
+scanned_at: 2026-12-02
+sources: [AGENTS.md, package.json, src/app/, src/components/, src/shared/campuses/, src/shared/auth/, src/hooks/, artifacts/architecture-refactor/]
 coverage: [sete páginas públicas, campus, fontes oficiais, navegação, motion, preservação da área privada]
 skills: [sites]
 ---
@@ -28,13 +28,13 @@ Next.js App Router, TypeScript, Tailwind 4 e Base UI existentes. Nenhuma depend�
 
 ## Propriedade e contexto
 
-- src/services/campuses contém contratos, fontes/estados, cadastros e consultas por campus. É global porque páginas independentes dependem desse domínio.
-- src/components/campuses contém CampusPage de servidor, Provider/contexto client, seletor/picker, detalhes, fotografia, programação e séries.
+- src/shared/campuses/model contém contratos, fontes/estados, cadastros e consultas por campus. É global porque páginas independentes dependem desse domínio.
+- src/shared/campuses contém CampusPage de servidor, Provider/contexto client, seletor/picker, detalhes, fotografia, programação e séries.
 - CampusPage resolve URL válida → cookie de seleção explícita → default andarai; o HTML inicial já traz o campus correto. Cookie de 30 dias; sessionStorage recebe registro, mas o cookie sustenta a persistência SSR.
 - Troca local usa history.replaceState; preserva hash/outros parâmetros e rolagem; remove tipo/perfil dependentes. Sem geolocalização implícita.
-- src/components/editorial reúne tokens públicos, ondas A/B, órbita, convite, vazio, preferência e IntroMotion.
+- src/components/editorial reúne tokens públicos, ondas A/B, órbita, convite, vazio e IntroMotion; preferência compartilhada em src/hooks/use-motion-preference.ts.
 - apostles-story reúne colagem oficial e paisagem decorativa do Rio. page-hero é fullbleed nas internas. detail-dialog usa Base UI e bottom sheet mobile.
-- Cada página mantém seus componentes, CSS e dados exclusivos. Não importar internals de outra página. ViewModels de simples repasse foram removidos.
+- Cada página mantém seus componentes, composições Tailwind e dados exclusivos. Não importar internals de outra página. ViewModels de simples repasse foram removidos.
 
 Páginas públicas usam SSR por demanda para o campus. Não há API, banco, autenticação, envio ou matrícula novos. Não simular loading/retry sem fonte assíncrona.
 
@@ -69,7 +69,11 @@ SectionTransition usa os caminhos A/B originais de PaperWave. A seção seguinte
 
 UGroups: máscara progressiva no Hero e passos no papel; comunidade teal contínua com convite. Escolas: PP→EU→EDM, nota no papel, oração com recorte alto e CTA para agenda/campus. Agenda: entrada sage no culto especial, sem faixa teal intermediária. Voluntariado:13 cards balanceados em3x3+2x2 no desktop; diálogo Base UI existente. Unidades: grade4/3/2/1, fotos retrato preservadas em enquadramento completo e trilho de horários com controles, teclado e toque.
 
-Metadados fotográficos reutilizados em src/components/campuses/campus-photo.ts e src/components/editorial/photo-treatment.ts. Não inventar fachadas ou imagens de equipes. As fontes oficiais e pendências continuam em artifacts/global-refinement/DADOS-E-PENDENCIAS.md.
+Metadados fotográficos reutilizados em src/shared/campuses/model/campus-photo.ts e src/components/editorial/photo-treatment.ts. Não inventar fachadas ou imagens de equipes. As fontes oficiais e pendências continuam em artifacts/global-refinement/DADOS-E-PENDENCIAS.md.
 
 Evidências desta entrega: artifacts/editorial-continuity/RELATORIO.md, before/after, recortes de bordas, comparações da Home e testes específicos. A comparação inicial cobre páginas inteiras em1432/1440/390; cenários de movimento/reflow são verificados por geometria e comportamento, sem afirmar equivalência pixel a pixel em estados que não tiveram baseline controlada.
 
+
+## Refatoração arquitetural — 2026-12-02
+
+Regras atuais em AGENTS.md e docs/architecture.md. Campus reúne modelo, componentes e hooks em shared/campuses, com entrada de servidor separada em server.ts. O shell e a validação de login/recuperação ficam em shared/auth. Navegação administrativa pertence a app/(private)/components. Hooks específicos substituem ViewModels; dashboard usa dados diretamente. Os sete CSS de páginas, campus e continuidade viraram composições Tailwind. O CSS editorial existente permanece como infraestrutura compartilhada do Design System. Evidências desta refatoração: artifacts/architecture-refactor/.

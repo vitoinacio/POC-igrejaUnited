@@ -1,11 +1,12 @@
+import { continuityStyles } from "@/components/editorial/continuity.styles";
+import { cn } from "@/lib/utils";
 import { PageHero } from "@/components/page-hero";
 import { Invitation } from "@/components/editorial/Invitation";
 import { AgendaDashboard } from "../components/AgendaDashboard";
 import { PrayerServiceNotice } from "../components/PrayerServiceNotice";
-import "./agenda.css";
 export function EventosView({ initialType }: { initialType?: string }) {
   return (
-    <div className="ed-page agenda-view">
+    <div className={cn("ed-page agenda-view", continuityStyles.edPage)}>
       <PageHero
         eyebrow="AGENDA"
         title={

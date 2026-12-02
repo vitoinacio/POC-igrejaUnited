@@ -7,10 +7,13 @@ const geist = Geist({ subsets: ["latin"], variable: "--font-sans" });
 
 export const metadata: Metadata = {
   title: { default: "Igreja United", template: "%s | Igreja United" },
-  description: "Alcançar, construir e empoderar vidas através da palavra transformadora de Jesus Cristo.",
+  description:
+    "Alcançar, construir e empoderar vidas através da palavra transformadora de Jesus Cristo.",
 };
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+export default function RootLayout({
+  children,
+}: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="pt-BR" className={cn("font-sans", geist.variable)}>
       <body className="min-h-screen antialiased">{children}</body>

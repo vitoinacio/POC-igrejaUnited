@@ -2,14 +2,14 @@
 
 import Link from "next/link";
 import { ArrowRight, KeyRound, LoaderCircle, Mail } from "lucide-react";
-import { AuthField } from "@/components/auth/AuthField";
-import { authButtonClass, authLinkClass } from "@/components/auth/auth-styles";
+import { AuthField, authButtonClass, authLinkClass } from "@/shared/auth";
+
 import { Button } from "@/components/ui/button";
-import { useLoginViewModel } from "../viewmodels/use-login-viewmodel";
+import { useLoginForm } from "../hooks/use-login-form";
 import { PasswordField } from "./PasswordField";
 
 export function LoginForm() {
-  const { errors, error, pending, onSubmit, onInput } = useLoginViewModel();
+  const { errors, error, pending, onSubmit, onInput } = useLoginForm();
   return (
     <>
       <form
@@ -49,14 +49,24 @@ export function LoginForm() {
           </Link>
         </div>
         {error && (
-          <p role="alert" className="mt-3 text-[13px] leading-5 text-editorial-error">
+          <p
+            role="alert"
+            className="mt-3 text-[13px] leading-5 text-editorial-error"
+          >
             {error}
           </p>
         )}
-        <Button type="submit" disabled={pending} className={`${authButtonClass} mt-5 min-[68.75rem]:mt-6`}>
+        <Button
+          type="submit"
+          disabled={pending}
+          className={`${authButtonClass} mt-5 min-[68.75rem]:mt-6`}
+        >
           {pending ? (
             <>
-              <LoaderCircle aria-hidden="true" className="animate-spin motion-reduce:animate-none" />{" "}
+              <LoaderCircle
+                aria-hidden="true"
+                className="animate-spin motion-reduce:animate-none"
+              />{" "}
               Entrando...
             </>
           ) : (

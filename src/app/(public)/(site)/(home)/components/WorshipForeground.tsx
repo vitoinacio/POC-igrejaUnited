@@ -1,7 +1,9 @@
+import { homeStyles } from "../styles/home.styles";
+import { cn } from "@/lib/utils";
 import Image from "next/image";
 export function WorshipForeground() {
   return (
-    <div className="px-worship" aria-hidden="true">
+    <div className={cn("px-worship", homeStyles.pxWorship)} aria-hidden="true">
       <Image
         unoptimized
         className="px-frame-bg"
@@ -18,7 +20,7 @@ export function WorshipForeground() {
         fill
         sizes="22vw"
       />
-      <div className="px-frame-light" />
+      <div className={cn("px-frame-light", homeStyles.pxFrameLight)} />
     </div>
   );
 }

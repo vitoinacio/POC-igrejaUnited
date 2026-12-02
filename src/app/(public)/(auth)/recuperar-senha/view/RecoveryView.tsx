@@ -1,10 +1,15 @@
 import { LockKeyhole } from "lucide-react";
-import { AuthFormHeading } from "@/components/auth/AuthFormHeading";
+import { AuthFormHeading } from "@/shared/auth";
 import { RecoveryForm } from "../components/RecoveryForm";
 
 export function RecoveryView() {
   return (
-    <section id="united-team-form" aria-labelledby="auth-title" tabIndex={-1} className="outline-none">
+    <section
+      id="united-team-form"
+      aria-labelledby="auth-title"
+      tabIndex={-1}
+      className="outline-none"
+    >
       <RecoveryForm
         heading={
           <AuthFormHeading

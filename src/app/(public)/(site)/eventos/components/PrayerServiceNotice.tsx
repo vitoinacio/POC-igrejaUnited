@@ -1,14 +1,22 @@
 "use client";
+import { agendaStyles } from "../styles/agenda.styles";
+import { cn } from "@/lib/utils";
 import { SectionTransition } from "@/components/editorial/SectionTransition";
 import Link from "next/link";
-import { useCampus } from "@/components/campuses/campus-context";
-import { campusContact } from "@/services/campuses/campus.service";
-import { prayerService } from "@/services/campuses/campus.data";
+import { useCampus } from "@/shared/campuses";
+import { campusContact, prayerService } from "@/shared/campuses/model";
+
 export function PrayerServiceNotice() {
   const { campus } = useCampus();
   const contact = campusContact(campus);
   return (
-    <section id="culto-especial" className="ed-band prayer-service-notice">
+    <section
+      id="culto-especial"
+      className={cn(
+        "ed-band prayer-service-notice",
+        agendaStyles.prayerServiceNotice,
+      )}
+    >
       <SectionTransition />
       <div>
         <p className="px-eyebrow">CULTO ESPECIAL DE TERÇA-FEIRA</p>

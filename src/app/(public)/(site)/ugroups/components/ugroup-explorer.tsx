@@ -1,13 +1,20 @@
 "use client";
+import { ugroupsStyles } from "../styles/ugroups.styles";
+import { cn } from "@/lib/utils";
 import { SectionTransition } from "@/components/editorial/SectionTransition";
-import { CampusSelector } from "@/components/campuses/CampusSelector";
-import { useCampus } from "@/components/campuses/campus-context";
+import { CampusSelector, useCampus } from "@/shared/campuses";
+
 import { GroupResults } from "./GroupResults";
 export function UGroupExplorer() {
   const { campus } = useCampus();
   return (
     <>
-      <div className="ed-band ugroups-campus ed-teal">
+      <div
+        className={cn(
+          "ed-band ugroups-campus ed-teal",
+          ugroupsStyles.ugroupsCampus,
+        )}
+      >
         <SectionTransition />
         <CampusSelector
           id="selecionar-campus"

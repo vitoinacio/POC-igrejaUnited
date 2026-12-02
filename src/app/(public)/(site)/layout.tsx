@@ -1,14 +1,13 @@
+import { continuityStyles } from "@/components/editorial/continuity.styles";
+import { cn } from "@/lib/utils";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
-import "@/components/editorial/editorial.css";
-import "@/components/campuses/campuses.css";
-import "@/components/editorial/continuity.css";
 
 export default function PublicLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <div className="public-site">
+    <div className={cn("public-site", continuityStyles.publicSite)}>
       <a href="#conteudo-principal" className="public-skip-link">
         Pular para o conteúdo
       </a>

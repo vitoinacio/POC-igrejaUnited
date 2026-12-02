@@ -1,61 +1,25 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
-import { useCampus } from "@/components/campuses/campus-context";
-import { WeeklySchedule } from "@/components/campuses/WeeklySchedule";
-import { SeriesCarousel } from "@/components/campuses/SeriesCarousel";
+import { agendaStyles } from "../styles/agenda.styles";
+import { campusesStyles } from "@/shared/campuses/styles";
+import { cn } from "@/lib/utils";
+import { WeeklySchedule, SeriesCarousel } from "@/shared/campuses";
+
 import { EmptyState } from "@/components/editorial/EmptyState";
 import { DetailDialog } from "@/components/detail-dialog/DetailDialog";
-import {
-  campusContact,
-  formatCampusDate,
-  getCampusEvents,
-} from "@/services/campuses/campus.service";
-const filters = [
-  { id: "todos", label: "Todos" },
-  { id: "weekly", label: "Semanais" },
-  { id: "special_service", label: "Cultos especiais" },
-  { id: "event", label: "Eventos" },
-  { id: "series", label: "Séries" },
-] as const;
+import { campusContact, formatCampusDate } from "@/shared/campuses/model";
+import { useAgendaFilters } from "../hooks/use-agenda-filters";
 export function AgendaResults({
   initialType = "todos",
 }: {
   initialType?: string;
 }) {
-  const { campus } = useCampus();
-  const [type, setType] = useState(
-    filters.some((f) => f.id === initialType) ? initialType : "todos",
-  );
-  const previous = useRef(campus.id);
-  useEffect(() => {
-    if (previous.current !== campus.id) {
-      previous.current = campus.id;
-      setType("todos");
-    }
-  }, [campus.id]);
-  useEffect(() => {
-    const pop = () => {
-      const value = new URLSearchParams(location.search).get("tipo");
-      setType(filters.some((filter) => filter.id === value) ? value! : "todos");
-    };
-    window.addEventListener("popstate", pop);
-    return () => window.removeEventListener("popstate", pop);
-  }, []);
-  const events = getCampusEvents(campus).filter(
-    (event) =>
-      type === "todos" ||
-      (type === "event" && event.type === "event") ||
-      (type === "special_service" && event.type === "special_service"),
-  );
-  const select = (value: string) => {
-    setType(value);
-    const url = new URL(location.href);
-    if (value === "todos") url.searchParams.delete("tipo");
-    else url.searchParams.set("tipo", value);
-    history.replaceState(history.state, "", url);
-  };
+  const { campus, type, filters, events, select } =
+    useAgendaFilters(initialType);
   return (
-    <div id="agenda-local" className="agenda-results">
+    <div
+      id="agenda-local"
+      className={cn("agenda-results", agendaStyles.agendaResults)}
+    >
       <p className="px-eyebrow">
         {type === "weekly" ? "PROGRAMAÇÃO SEMANAL" : "PRÓXIMOS ENCONTROS"} ·{" "}
         {campus.shortName}
@@ -74,7 +38,7 @@ export function AgendaResults({
       </div>
       <div
         key={campus.id + "-" + type}
-        className="campus-panel"
+        className={cn("campus-panel", campusesStyles.campusPanel)}
         aria-live="polite"
       >
         {type === "weekly" ? (
@@ -84,7 +48,12 @@ export function AgendaResults({
         ) : (
           <>
             {type === "todos" && (
-              <div className="agenda-weekly-mobile">
+              <div
+                className={cn(
+                  "agenda-weekly-mobile",
+                  agendaStyles.agendaWeeklyMobile,
+                )}
+              >
                 <h3>Programação semanal</h3>
                 <WeeklySchedule campus={campus} />
               </div>
@@ -94,19 +63,21 @@ export function AgendaResults({
                 {events.map((event) => (
                   <DetailDialog
                     key={event.id}
-                    className={
+                    className={cn(
                       "agenda-event-row" +
-                      (event.type === "special_service" ? " is-special" : "")
-                    }
+                        (event.type === "special_service" ? " is-special" : ""),
+                      agendaStyles.agendaEventRow,
+                      campusesStyles.agendaEventRow,
+                    )}
                     title={event.title}
                     eyebrow={campus.name}
                     description={event.description}
                     details={[
-                      formatCampusDate(event.start!, campus),
+                      formatCampusDate(event.start, campus),
                       "Horário local: " + campus.timezone,
                     ]}
                   >
-                    <span>{formatCampusDate(event.start!, campus)}</span>
+                    <span>{formatCampusDate(event.start, campus)}</span>
                     <span>
                       <span role="heading" aria-level={3}>
                         {event.title}

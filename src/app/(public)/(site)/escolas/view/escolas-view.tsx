@@ -1,3 +1,6 @@
+import { continuityStyles } from "@/components/editorial/continuity.styles";
+import { schoolsStyles } from "../styles/schools.styles";
+import { cn } from "@/lib/utils";
 import { SectionTransition } from "@/components/editorial/SectionTransition";
 import Image from "next/image";
 import { PageHero } from "@/components/page-hero";
@@ -7,10 +10,9 @@ import { PrayerServiceBanner } from "../components/PrayerServiceBanner";
 import { SchoolBenefits } from "../components/SchoolBenefits";
 import { SchoolFaq } from "../components/SchoolFaq";
 import { SchoolAvailability } from "../components/SchoolAvailability";
-import "./schools.css";
 export function EscolasView() {
   return (
-    <div className="ed-page schools-view">
+    <div className={cn("ed-page schools-view", continuityStyles.edPage)}>
       <PageHero
         eyebrow="ESCOLAS UNITED"
         title={
@@ -27,9 +29,14 @@ export function EscolasView() {
         focalPoint="right bottom"
         primary={{ href: "#trilha", label: "Inicie o caminho" }}
         secondary={{ href: "#como-participar", label: "Como participar" }}
-        className="schools-hero"
+        className={cn("schools-hero", schoolsStyles.schoolsHero)}
       />
-      <section className="ed-band school-mobile-intro">
+      <section
+        className={cn(
+          "ed-band school-mobile-intro",
+          schoolsStyles.schoolMobileIntro,
+        )}
+      >
         <SectionTransition />
         <div>
           <p className="px-eyebrow">SOBRE AS ESCOLAS</p>
@@ -43,7 +50,9 @@ export function EscolasView() {
             conhecimento da Palavra e preparar você para servir com propósito.
           </p>
         </div>
-        <div className="school-intro-photo">
+        <div
+          className={cn("school-intro-photo", schoolsStyles.schoolIntroPhoto)}
+        >
           <Image
             unoptimized
             src="/images/editorial-official/worship.webp"

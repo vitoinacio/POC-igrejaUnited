@@ -1,29 +1,36 @@
 "use client";
-import { campusPhotoTreatment } from "@/components/campuses/campus-photo";
-import Image from "next/image";
-import Link from "next/link";
-import { CalendarDays, UsersRound, MapPin } from "lucide-react";
-import { CampusDetails } from "@/components/campuses/CampusDetails";
-import { SectionTransition } from "@/components/editorial/SectionTransition";
-import type { Campus } from "@/services/campuses/campus.types";
+import { unitsStyles } from "../styles/units.styles";
+import { cn } from "@/lib/utils";
 import {
+  campusPhotoTreatment,
   campusHref,
   getWeeklyGatherings,
   publicAddress,
   weekdayShort,
-} from "@/services/campuses/campus.service";
+} from "@/shared/campuses/model";
+import Image from "next/image";
+import Link from "next/link";
+import { CalendarDays, UsersRound, MapPin } from "lucide-react";
+import { CampusDetails } from "@/shared/campuses";
+import { SectionTransition } from "@/components/editorial/SectionTransition";
+import type { Campus } from "@/shared/campuses/model";
+
 export function UnitSpotlight({ campus }: { campus: Campus }) {
   const schedules = getWeeklyGatherings(campus.id);
   const photo = campusPhotoTreatment(campus.photo, campus.focalPoint);
   return (
     <section
-      className={
+      className={cn(
         "ed-band ed-teal unit-spotlight" +
-        (photo.portrait ? " is-portrait" : " is-wide")
-      }
+          (photo.portrait ? " is-portrait" : " is-wide"),
+        unitsStyles.unitSpotlight,
+      )}
     >
       <SectionTransition shape="a">
-        <div className="unit-spotlight-photo" style={photo.style}>
+        <div
+          className={cn("unit-spotlight-photo", unitsStyles.unitSpotlightPhoto)}
+          style={photo.style}
+        >
           <Image
             unoptimized
             src={campus.photo}
@@ -34,7 +41,7 @@ export function UnitSpotlight({ campus }: { campus: Campus }) {
           />
         </div>
       </SectionTransition>
-      <div className="unit-spotlight-copy">
+      <div className={cn("unit-spotlight-copy", unitsStyles.unitSpotlightCopy)}>
         <p className="px-eyebrow">UNIDADE EM DESTAQUE</p>
         <h2>
           <em>{campus.name}</em>
@@ -45,7 +52,7 @@ export function UnitSpotlight({ campus }: { campus: Campus }) {
           Conheça a unidade<span aria-hidden="true">→</span>
         </CampusDetails>
       </div>
-      <div className="unit-spotlight-info">
+      <div className={cn("unit-spotlight-info", unitsStyles.unitSpotlightInfo)}>
         <div>
           <CalendarDays aria-hidden="true" />
           <p>
